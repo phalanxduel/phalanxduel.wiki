@@ -1,17 +1,26 @@
 # Run and Test Playbook
 
-This page is the fast operational loop for contributors.
+Fast operational loop for contributors.
+
+Canonical sources:
+- [README.md](https://github.com/just3ws/phalanx/blob/main/README.md)
+- [HOWTOPLAY.md](https://github.com/just3ws/phalanx/blob/main/docs/HOWTOPLAY.md)
+- [CONTRIBUTING.md](https://github.com/just3ws/phalanx/blob/main/docs/CONTRIBUTING.md)
+Audience: contributors and playtest facilitators
+Last verified: 2026-02-19
 
 ## Daily Dev Loop
 
 ```bash
-cd ~/github.com/just3ws/phalanx
 pnpm dev:server
 pnpm dev:client
 ```
 
-- Server default: `http://localhost:3001`
-- Client default: `http://localhost:5173`
+Defaults:
+
+- Server: `http://localhost:3001`
+- Client: `http://localhost:5173`
+- WS path: same-origin `/ws` from client with Vite proxy to server in dev
 
 Health check:
 
@@ -29,16 +38,14 @@ pnpm schema:check
 pnpm rules:check
 ```
 
-## End-to-End Manual Gameplay QA
+## Manual Gameplay QA
 
-Use two browser tabs:
-
+- Use two browser tabs
 - Tab 1 creates match
 - Tab 2 joins match via match ID
+- Play through deployment, combat, reinforcement, and game end
 
-Play through deployment, combat, reinforcement, and game end.
-
-Automation helper:
+Optional helper:
 
 ```bash
 ./bin/phalanx-qa.zsh
@@ -46,19 +53,15 @@ Automation helper:
 
 ## Rule Change Loop (TDD-first)
 
-1. Update rule in `docs/RULES.md`.
-1. Add/adjust mapping in `docs/TESTPLAN.md`.
-1. Write failing test first.
-1. Implement minimum code.
-1. Run full gates.
+1. Update rule in `docs/RULES.md`
+2. Update mapping in `docs/TESTPLAN.md`
+3. Write failing test first
+4. Implement minimal code
+5. Run full quality gates
 
-## Quick Troubleshooting
+## Known Dev Caveat
 
-- Reconnect/blank client: verify server is running first.
-- Match not found: server restart clears in-memory matches.
-- Port conflict: set `PORT=...` for server and keep client WS config aligned.
+Reconnect reattachment by `playerId` is not fully wired in current server
+runtime path. Rejoin attempts can return `MATCH_FULL` in an already-full match.
 
-Canonical detailed references:
-
-- `phalanx/docs/HOWTOPLAY.md`
-- `phalanx/docs/CONTRIBUTING.md`
+Reference: [[Known-Limitations]]

@@ -1,53 +1,40 @@
 # Roadmap and Task Intake
 
-Canonical task list is currently `phalanx/docs/TASKS.md`.
+Task intake process for maintainers and contributors.
 
-Use this page to define how work enters and moves through the project.
+Canonical source:
+- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+Audience: maintainers and contributors
+Last verified: 2026-02-19
 
 ## Intake Rules
 
-1. Every non-trivial change starts with an issue.
-1. Issues must include acceptance criteria.
-1. Use built-in templates in `phalanx/.github/ISSUE_TEMPLATE` and keep base
-   labels (`needs-triage` + template label) intact.
-1. Add priority (`P0`, `P1`, `P2`) and area labels (`engine`, `server`,
-   `client`, `shared`, `docs`, `ops`) during triage.
-1. Link related rule IDs when gameplay behavior changes.
+1. Every non-trivial change starts with an issue
+2. Issues must include acceptance criteria
+3. Keep template labels and add priority/area labels during triage
+4. Link rule IDs for gameplay behavior changes
 
 ## Priority Guide
 
-- `P0`: broken core gameplay, data loss, production outage
-- `P1`: major feature work or significant bug affecting normal dev/testing
-- `P2`: improvements, refactors, and non-blocking enhancements
+- `P0`: broken core gameplay, production outage, severe reliability fault
+- `P1`: major feature work or significant bug affecting normal operation
+- `P2`: improvements, refactors, non-blocking enhancements
 
-## Suggested Workflow States
+## Workflow States
 
-- `intake`
-- `ready`
-- `in progress`
-- `in review`
-- `done`
-
-## Current Template Types
-
-- Bug Report
-- Feature / Rule Proposal
-- Balance Proposal
-
-## Ownership Norms
-
-- One owner per issue/PR.
-- Keep PR size small enough for same-day review when possible.
-- If blocked for more than 1 day, post an update on the issue.
-
-## Good First Tasks (for new contributors)
-
-- Add tests for uncovered rule edge cases.
-- Improve error messages and recovery paths in client/server.
-- Tighten docs where setup/debugging confusion occurred.
+- intake
+- ready
+- in progress
+- in review
+- done
 
 ## Weekly Maintenance
 
-- Review stale issues and close/retag.
-- Reconfirm `P0` and `P1` priorities.
-- Convert `docs/TASKS.md` items into trackable issues if missing.
+- Review stale issues and retag/close
+- Reconfirm `P0` and `P1`
+- Ensure high-level roadmap and detailed tasks remain aligned
+
+## Public-Facing Roadmap Companion
+
+Use [[Roadmap-Now-Next-Later]] for audience-level summary and narrative.
+Use [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md) for engineering detail.

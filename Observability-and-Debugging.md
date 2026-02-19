@@ -1,13 +1,15 @@
 # Observability and Debugging
 
-Canonical telemetry contract: `phalanx/docs/OBSERVABILITY.md`.
+Practical troubleshooting runbook for contributors.
 
-Use this page as a practical debug runbook.
+Canonical source:
+- [OBSERVABILITY.md](https://github.com/just3ws/phalanx/blob/main/docs/OBSERVABILITY.md)
+Audience: developers and maintainers
+Last verified: 2026-02-19
 
 ## Local Observability Stack
 
 ```bash
-cd ~/github.com/just3ws/phalanx
 pnpm otel:up
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318 pnpm dev:server
 ```
@@ -18,7 +20,7 @@ Tools:
 - Prometheus: `http://localhost:9090`
 - Grafana: `http://localhost:3000`
 
-Stop:
+Stop stack:
 
 ```bash
 pnpm otel:down
@@ -26,24 +28,20 @@ pnpm otel:down
 
 ## Debug Checklist
 
-1. Verify server health: `curl http://localhost:3001/health`.
-1. Reproduce once with clean logs.
-1. Confirm request/WS event path in logs and spans.
-1. Validate resulting state transition in engine tests if rule-related.
-1. Add regression test before merge.
+1. Verify server health: `curl http://localhost:3001/health`
+2. Reproduce with minimal noise and clear timestamps
+3. Confirm request/WS event path in logs and spans
+4. Validate state transitions with targeted tests when rule-related
+5. Add regression tests before merge
 
 ## Common Failure Patterns
 
-- Client reconnect loop: server not running or WS endpoint mismatch.
+- Reconnect loop: server unavailable or `/ws` path mismatch
+- Rules-check failure: rule IDs changed without mapping/test updates
+- Schema-check failure: schema source changed without regenerated artifacts
 
-- Rules-check failure: rule IDs changed without test plan/test references.
-
-- Schema-check failure: schema source changed without regenerated artifacts.
-
-## When to Escalate
-
-Create a high-priority issue when:
+## Escalate Quickly If
 
 - Match progression deadlocks
-- State divergence appears between players
-- Production health checks fail
+- Divergent state appears between participants
+- Health checks fail in deployed environment
