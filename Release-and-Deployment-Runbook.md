@@ -1,8 +1,11 @@
 # Release and Deployment Runbook
 
-Canonical deployment details: `phalanx/docs/DEPLOYMENT.md`.
+Release checklist and deployment sanity checks for maintainers.
 
-This page defines a release checklist for maintainers.
+Canonical source:
+- [DEPLOYMENT.md](https://github.com/just3ws/phalanx/blob/main/docs/DEPLOYMENT.md)
+Audience: maintainers
+Last verified: 2026-02-19
 
 ## Pre-Release Checklist
 
@@ -11,13 +14,12 @@ This page defines a release checklist for maintainers.
 - [ ] `pnpm test`
 - [ ] `pnpm schema:check`
 - [ ] `pnpm rules:check`
-- [ ] Confirm docs updated for behavior/rule changes
-- [ ] Confirm no known P0 gameplay bugs open
+- [ ] Docs updated for behavior/rule changes
+- [ ] No unresolved P0 gameplay issues
 
 ## Local Container Smoke
 
 ```bash
-cd ~/github.com/just3ws/phalanx
 docker build -t phalanx .
 docker run -p 3001:3001 phalanx
 curl http://localhost:3001/health
@@ -37,12 +39,12 @@ Post-deploy checks:
 
 ## Rollback Plan
 
-1. Identify last known good deploy image/revision.
-1. Redeploy last known good revision.
-1. Verify `/health` and smoke flow.
-1. Open incident issue with root cause and remediation plan.
+1. Identify last known good deploy revision
+2. Redeploy last known good revision
+3. Verify `/health` and smoke flow
+4. Open incident issue with remediation plan
 
 ## Secrets and Safety
 
-- Keep OTLP and auth material in Fly secrets only.
-- Do not commit token-bearing env files.
+- Keep OTLP and auth material in Fly secrets only
+- Do not commit token-bearing env files

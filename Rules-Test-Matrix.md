@@ -1,18 +1,19 @@
 # Rules Test Matrix
 
-Canonical rule text and full mapping live in:
+Rule mapping discipline and review expectations.
 
-- `phalanx/docs/RULES.md`
-- `phalanx/docs/TESTPLAN.md`
-
-This page explains how to keep that mapping healthy during development.
+Canonical sources:
+- [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
+- [TESTPLAN.md](https://github.com/just3ws/phalanx/blob/main/docs/TESTPLAN.md)
+Audience: developers and reviewers
+Last verified: 2026-02-19
 
 ## Required Rule Change Procedure
 
-1. Add or update rule ID in `docs/RULES.md`.
-1. Add/update mapping entry in `docs/TESTPLAN.md`.
-1. Add/adjust tests referencing the rule ID in test names.
-1. Run:
+1. Add or update rule ID in `docs/RULES.md`
+2. Add or update mapping in `docs/TESTPLAN.md`
+3. Add or adjust tests referencing the rule ID
+4. Run:
 
 ```bash
 pnpm rules:check
@@ -22,19 +23,13 @@ pnpm test
 ## Rule ID Convention
 
 - Format: `PHX-<CATEGORY>-NNN`
-- Keep IDs stable after publication.
-- If semantics change significantly, prefer new ID plus migration notes.
-
-## Practical Guidance
-
-- Keep one rule concern per test block when possible.
-- Use clear test descriptions including the rule ID.
-- For bug fixes, reproduce with a failing test first, then patch.
+- Keep IDs stable after publication
+- Prefer new IDs when semantics change significantly
 
 ## Review Gate
 
-A PR that changes rule behavior should be blocked unless:
+A PR changing rule behavior should be blocked unless:
 
 - Rule text is updated
 - Mapping is updated
-- Tests demonstrate the intended behavior change
+- Tests demonstrate the behavior change

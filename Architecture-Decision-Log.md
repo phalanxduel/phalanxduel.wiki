@@ -1,8 +1,14 @@
 # Architecture Decision Log
 
-Use this page for short ADR-style entries. Keep each decision explicit and dated.
+ADR-style decision tracking for project-level technical and process choices.
 
-## Template
+Canonical sources:
+- [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
+- [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
+Audience: maintainers and contributors
+Last verified: 2026-02-19
+
+## ADR Template
 
 ```md
 ### ADR-YYYYMMDD-<short-name>
@@ -26,19 +32,20 @@ Links:
 
 ### ADR-20260218-wiki-role
 
-Date: 2026-02-18  
+Date: 2026-02-18
 Status: Accepted
 
 Context:
 
-- `phalanx-site` already handles player-facing content.
-- `README` already covers quick start.
+- `phalanx-site` already handles player-facing content
+- `README` already covers quick start
 
 Decision:
 
-- Position wiki as developer handbook: process, runbooks, and team conventions.
+- Position wiki as audience-oriented handbook and runbook layer
+- Keep canonical technical contracts in the `phalanx` repository docs
 
 Consequences:
 
-- Less duplication across repos.
-- Faster onboarding for contributors doing implementation work.
+- Less duplication across repos
+- Faster onboarding for contributors and external evaluators
