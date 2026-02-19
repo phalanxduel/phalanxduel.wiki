@@ -6,7 +6,7 @@ in its early stages.
 Canonical source: [just3ws/phalanx](https://github.com/just3ws/phalanx)
 Audience: players, playtesters, developers, sponsors
 Last verified: 2026-02-19
-Project status: pre-release active development
+Project status: pre-alpha active development
 
 ## What Is Phalanx?
 
@@ -27,7 +27,7 @@ Read details: [[Project-Status]]
 
 - Want to try the game: [[Play-Now]]
 - Want to help test balance and UX: [[Playtest-Feedback-Guide]]
-- Want to build or contribute: [[Get-Involved]]
+- Want to build, document, or contribute: [[Get-Involved]]
 - Want architecture and protocol context: [[Architecture-and-Protocol-Overview]]
 - Want roadmap at a glance: [[Roadmap-Now-Next-Later]]
 - Want to support the project: [[Sponsorship-and-Support]]

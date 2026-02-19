@@ -9,7 +9,7 @@ Canonical sources:
 - [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
 Audience: players, contributors, sponsors
 Last verified: 2026-02-19
-Status: pre-release active development
+Status: pre-alpha active development
 
 ## What Works Today
 

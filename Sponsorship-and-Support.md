@@ -10,8 +10,8 @@ Last verified: 2026-02-19
 
 ## Why Support Matters Right Now
 
-Phalanx is in active pre-release development. Sponsorship directly increases the
-team's ability to:
+Phalanx is in pre-alpha active development. Sponsorship directly increases the
+project's ability to:
 
 - deliver reliability improvements faster
 - run tighter playtesting and feedback loops

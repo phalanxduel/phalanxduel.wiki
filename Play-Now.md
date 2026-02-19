@@ -11,7 +11,7 @@ Last verified: 2026-02-19
 ## Quick Start (Hosted)
 
 - Web client: https://phalanx-game.fly.dev
-- Open two browser tabs to run a full local two-player session with yourself.
+- Open two browser tabs to run a full two-player session.
 
 ## Quick Start (Local)
 
