@@ -1,25 +1,38 @@
 # Phalanx Wiki
 
-This wiki is the developer handbook for the Phalanx project.
+A practical guide for players, contributors, and supporters following Phalanx
+in its early stages.
 
-What lives here:
+Canonical source: [just3ws/phalanx](https://github.com/just3ws/phalanx)
+Audience: players, playtesters, developers, sponsors
+Last verified: 2026-02-19
+Project status: pre-release active development
 
-- Contributor workflows and team conventions
-- Troubleshooting and runbooks
-- Decision history and operating checklists
+## What Is Phalanx?
 
-What does not live here:
+Phalanx is a two-player tactical combat card game built around standard deck
+cards, deterministic rules, and a server-authoritative multiplayer engine.
 
-- Player-facing rules/strategy content (lives on `phalanx-site`)
-- Basic quick start and canonical technical specs (live in `phalanx` docs)
+Start here: [[What-is-Phalanx]]
 
-## Start Here
+## Current Status
 
-- New contributor: [[Developer-Setup]] -> [[Run-and-Test-Playbook]] -> [[Contributing-and-PR-Process]]
-- Gameplay/rules context: use `phalanx-site` and `phalanx/docs/RULES.md`
-- Running production or cut a release: [[Release-and-Deployment-Runbook]]
+- Playable core loop: deployment, combat, reinforcement, victory
+- Active development with known limitations in reconnect behavior
+- Rules and protocol are stable enough for playtesting and integration work
 
-## Wiki Map
+Read details: [[Project-Status]]
+
+## Choose Your Path
+
+- Want to try the game: [[Play-Now]]
+- Want to help test balance and UX: [[Playtest-Feedback-Guide]]
+- Want to build or contribute: [[Get-Involved]]
+- Want architecture and protocol context: [[Architecture-and-Protocol-Overview]]
+- Want roadmap at a glance: [[Roadmap-Now-Next-Later]]
+- Want to support the project: [[Sponsorship-and-Support]]
+
+## Developer Handbook (Existing Runbooks)
 
 - [[Developer-Setup]]
 - [[Run-and-Test-Playbook]]
@@ -30,10 +43,11 @@ What does not live here:
 - [[Release-and-Deployment-Runbook]]
 - [[Roadmap-and-Task-Intake]]
 
-## Canonical Source Repos
+## Canonical Repositories
 
-- Game code: `~/github.com/just3ws/phalanx`
-- Public/player site: `~/github.com/just3ws/phalanx-site`
+- Game code and authoritative docs: [just3ws/phalanx](https://github.com/just3ws/phalanx)
+- Public/player-facing site: [just3ws/phalanx-site](https://github.com/just3ws/phalanx-site)
+- Author context: [just3ws/just3ws.github.io](https://github.com/just3ws/just3ws.github.io)
 
-Keep this wiki high-signal and practical. Link to canonical docs instead of
-duplicating long references.
+Keep this wiki focused on audience-oriented navigation and practical guidance.
+Link to canonical docs for low-level specs.
