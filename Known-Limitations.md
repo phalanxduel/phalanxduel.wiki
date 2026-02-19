@@ -1,0 +1,39 @@
+# Known Limitations
+
+Current limitations that matter to players, contributors, and evaluators.
+
+Canonical sources:
+- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+- [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
+- [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
+Audience: players, playtesters, developers, sponsors
+Last verified: 2026-02-19
+
+## Active Limitation: Reconnect Behavior
+
+Current behavior:
+
+- Client stores reconnect context and retries with `joinMatch`
+- Server-side reattachment by stored `playerId` is not yet wired in the
+  active reconnect path
+- Reconnect attempts to an already-full match can return `MATCH_FULL`
+
+Why this matters:
+
+- Disconnected players may not seamlessly resume the same active match
+- This is the highest-priority remaining protocol behavior gap in current docs
+
+## Product Stage Constraints
+
+- Pre-release software: behavior and UX may still change
+- In-memory match lifecycle means server restarts clear active matches
+- Balance and UX are still informed by active playtesting cycles
+
+## Visibility and Tracking
+
+- High-level roadmap: [[Roadmap-Now-Next-Later]]
+- Detailed tasks and status: [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+- Rules and protocol references:
+  - [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
+  - [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
+  - [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
