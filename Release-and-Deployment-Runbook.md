@@ -3,7 +3,7 @@
 Release checklist and deployment sanity checks for maintainers.
 
 Canonical source:
-- [DEPLOYMENT.md](https://github.com/just3ws/phalanx/blob/main/docs/DEPLOYMENT.md)
+- [DEPLOYMENT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/DEPLOYMENT.md)
 Audience: maintainers
 Last verified: 2026-02-19
 

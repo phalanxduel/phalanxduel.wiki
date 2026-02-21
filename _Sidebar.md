@@ -1,10 +1,10 @@
-# Phalanx Wiki
+# Phalanx Duel Wiki
 
 - [[Home]]
 
 ## Understand
 
-- [[What-is-Phalanx]]
+- [[What-is-Phalanx Duel]]
 - [[Project-Status]]
 - [[Roadmap-Now-Next-Later]]
 - [[Known-Limitations]]

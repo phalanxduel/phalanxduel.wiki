@@ -3,9 +3,9 @@
 Current limitations that matter to players, contributors, and evaluators.
 
 Canonical sources:
-- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
-- [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
+- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+- [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
 Audience: players, playtesters, developers, sponsors
 Last verified: 2026-02-19
 
@@ -32,8 +32,8 @@ Why this matters:
 ## Visibility and Tracking
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
-- Detailed tasks and status: [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+- Detailed tasks and status: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
 - Rules and protocol references:
-  - [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
-  - [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
-  - [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
+  - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+  - [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+  - [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)

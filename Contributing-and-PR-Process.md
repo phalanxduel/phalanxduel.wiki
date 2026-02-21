@@ -3,9 +3,9 @@
 Contributor workflow for implementation, docs, and review quality.
 
 Canonical sources:
-- [CONTRIBUTING.md](https://github.com/just3ws/phalanx/blob/main/docs/CONTRIBUTING.md)
-- [README.md](https://github.com/just3ws/phalanx/blob/main/README.md)
-- [PULL_REQUEST_TEMPLATE.md](https://github.com/just3ws/phalanx/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CONTRIBUTING.md)
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
+- [PULL_REQUEST_TEMPLATE.md](https://github.com/phalanxduel/phalanxduel/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 Audience: contributors and maintainers
 Last verified: 2026-02-19
 
@@ -17,9 +17,9 @@ Last verified: 2026-02-19
 
 Issue templates:
 
-- [Bug report](https://github.com/just3ws/phalanx/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml)
-- [Feature request](https://github.com/just3ws/phalanx/blob/main/.github/ISSUE_TEMPLATE/feature_request.yml)
-- [Balance proposal](https://github.com/just3ws/phalanx/blob/main/.github/ISSUE_TEMPLATE/balance_proposal.yml)
+- [Bug report](https://github.com/phalanxduel/phalanxduel/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Feature request](https://github.com/phalanxduel/phalanxduel/blob/main/.github/ISSUE_TEMPLATE/feature_request.yml)
+- [Balance proposal](https://github.com/phalanxduel/phalanxduel/blob/main/.github/ISSUE_TEMPLATE/balance_proposal.yml)
 
 ## Branch Naming
 

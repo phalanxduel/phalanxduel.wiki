@@ -1,13 +1,13 @@
-# What Is Phalanx?
+# What Is Phalanx Duel?
 
-Phalanx is a two-player tactical combat card game that uses a standard 52-card
+Phalanx Duel is a two-player tactical combat card game that uses a standard 52-card
 deck and deterministic rules. The digital implementation is a multiplayer web
 game with a server-authoritative engine.
 
 Canonical sources:
-- [README.md](https://github.com/just3ws/phalanx/blob/main/README.md)
-- [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
-- [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
 Audience: curious visitors, players, sponsors
 Last verified: 2026-02-19
 
@@ -37,5 +37,5 @@ Last verified: 2026-02-19
 
 - Try it: [[Play-Now]]
 - Understand current maturity: [[Project-Status]]
-- Deep dive into rules: [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
-- Deep dive into architecture: [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
+- Deep dive into rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- Deep dive into architecture: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)

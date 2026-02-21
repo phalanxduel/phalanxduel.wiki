@@ -4,8 +4,8 @@ High-level roadmap for audience visibility. Detailed engineering tasks remain in
 canonical repo docs.
 
 Canonical sources:
-- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- [FUTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/FUTURE.md)
+- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/FUTURE.md)
 Audience: players, contributors, sponsors
 Last verified: 2026-02-19
 
@@ -29,8 +29,8 @@ Last verified: 2026-02-19
 
 ## How This Maps To Engineering Work
 
-- Detailed backlog and priority: [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- Deferred mechanics and expansion ideas: [FUTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/FUTURE.md)
+- Detailed backlog and priority: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- Deferred mechanics and expansion ideas: [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/FUTURE.md)
 
 ## How To Help
 

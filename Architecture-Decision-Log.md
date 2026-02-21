@@ -3,8 +3,8 @@
 ADR-style decision tracking for project-level technical and process choices.
 
 Canonical sources:
-- [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
-- [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
+- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
 Audience: maintainers and contributors
 Last verified: 2026-02-19
 
@@ -37,7 +37,7 @@ Status: Accepted
 
 Context:
 
-- `phalanx-site` already handles player-facing content
+- `phalanxduel.site` already handles player-facing content
 - `README` already covers quick start
 
 Decision:

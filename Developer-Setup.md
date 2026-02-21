@@ -3,7 +3,7 @@
 Reliable first local setup for contributors.
 
 Canonical source:
-- [README.md](https://github.com/just3ws/phalanx/blob/main/README.md)
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 Audience: developers
 Last verified: 2026-02-19
 

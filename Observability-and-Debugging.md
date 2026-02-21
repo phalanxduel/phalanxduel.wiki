@@ -3,7 +3,7 @@
 Practical troubleshooting runbook for contributors.
 
 Canonical source:
-- [OBSERVABILITY.md](https://github.com/just3ws/phalanx/blob/main/docs/OBSERVABILITY.md)
+- [OBSERVABILITY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/OBSERVABILITY.md)
 Audience: developers and maintainers
 Last verified: 2026-02-19
 

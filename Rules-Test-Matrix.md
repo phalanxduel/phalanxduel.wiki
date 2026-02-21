@@ -3,8 +3,8 @@
 Rule mapping discipline and review expectations.
 
 Canonical sources:
-- [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
-- [TESTPLAN.md](https://github.com/just3ws/phalanx/blob/main/docs/TESTPLAN.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [TESTPLAN.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TESTPLAN.md)
 Audience: developers and reviewers
 Last verified: 2026-02-19
 

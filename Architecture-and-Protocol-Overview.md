@@ -3,9 +3,9 @@
 High-level technical map for developers and evaluators.
 
 Canonical sources:
-- [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
-- [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
-- [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
+- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+- [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
 Audience: developers, technical evaluators, sponsors
 Last verified: 2026-02-19
 
@@ -48,7 +48,7 @@ See: [[Known-Limitations]]
 
 ## Deep References
 
-- Full architecture details: [ARCHITECTURE.md](https://github.com/just3ws/phalanx/blob/main/docs/ARCHITECTURE.md)
-- Wire protocol details: [PROTOCOL.md](https://github.com/just3ws/phalanx/blob/main/docs/PROTOCOL.md)
-- Client integration contract: [CLIENT_CONTRACT.md](https://github.com/just3ws/phalanx/blob/main/docs/CLIENT_CONTRACT.md)
-- Rules and test mapping: [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md), [TESTPLAN.md](https://github.com/just3ws/phalanx/blob/main/docs/TESTPLAN.md)
+- Full architecture details: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
+- Wire protocol details: [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+- Client integration contract: [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
+- Rules and test mapping: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [TESTPLAN.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TESTPLAN.md)

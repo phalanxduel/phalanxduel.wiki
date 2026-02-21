@@ -3,9 +3,9 @@
 Choose the contribution path that fits your interest and available time.
 
 Canonical sources:
-- [CONTRIBUTING.md](https://github.com/just3ws/phalanx/blob/main/docs/CONTRIBUTING.md)
-- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- [Issue templates](https://github.com/just3ws/phalanx/tree/main/.github/ISSUE_TEMPLATE)
+- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CONTRIBUTING.md)
+- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
 Audience: players, contributors, supporters
 Last verified: 2026-02-19
 
@@ -42,9 +42,9 @@ Relevant pages:
 - Use issue templates and keep one issue per focused PR
 
 Create/select issue:
-- [Open issues](https://github.com/just3ws/phalanx/issues)
-- [Feature request](https://github.com/just3ws/phalanx/issues/new?template=feature_request.yml)
-- [Bug report](https://github.com/just3ws/phalanx/issues/new?template=bug_report.yml)
+- [Open issues](https://github.com/phalanxduel/phalanxduel/issues)
+- [Feature request](https://github.com/phalanxduel/phalanxduel/issues/new?template=feature_request.yml)
+- [Bug report](https://github.com/phalanxduel/phalanxduel/issues/new?template=bug_report.yml)
 
 ## Sponsor or Supporter
 
@@ -60,4 +60,4 @@ See: [[Sponsorship-and-Support]]
 - Tighten docs where first-time users get stuck
 - Add tests around uncovered gameplay edge cases
 
-Current backlog context: [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+Current backlog context: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)

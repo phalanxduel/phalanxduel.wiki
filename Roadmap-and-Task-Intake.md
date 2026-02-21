@@ -3,7 +3,7 @@
 Task intake process for maintainers and contributors.
 
 Canonical source:
-- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
 Audience: maintainers and contributors
 Last verified: 2026-02-19
 
@@ -37,4 +37,4 @@ Last verified: 2026-02-19
 ## Public-Facing Roadmap Companion
 
 Use [[Roadmap-Now-Next-Later]] for audience-level summary and narrative.
-Use [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md) for engineering detail.
+Use [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md) for engineering detail.

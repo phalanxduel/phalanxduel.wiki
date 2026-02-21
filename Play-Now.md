@@ -1,16 +1,16 @@
 # Play Now
 
-How to try Phalanx quickly as a player or evaluator.
+How to try Phalanx Duel quickly as a player or evaluator.
 
 Canonical sources:
-- [HOWTOPLAY.md](https://github.com/just3ws/phalanx/blob/main/docs/HOWTOPLAY.md)
-- [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
+- [HOWTOPLAY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/HOWTOPLAY.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 Audience: players, playtesters, sponsors
 Last verified: 2026-02-19
 
 ## Quick Start (Hosted)
 
-- Web client: https://phalanx-game.fly.dev
+- Web client: https://phalanxduel.fly.dev
 - Open two browser tabs to run a full two-player session.
 
 ## Quick Start (Local)
@@ -43,7 +43,7 @@ Then open `http://localhost:5173` in two tabs.
 - Damage overflows front row -> back row -> life points.
 - Suit bonuses materially affect overflow behavior.
 
-Read full rules: [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
+Read full rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 
 ## If Something Breaks
 

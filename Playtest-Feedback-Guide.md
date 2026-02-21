@@ -4,17 +4,17 @@ How to provide useful feedback for gameplay, balance, and UX during early
 project phases.
 
 Canonical sources:
-- [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- [RULES.md](https://github.com/just3ws/phalanx/blob/main/docs/RULES.md)
-- [Issue templates](https://github.com/just3ws/phalanx/tree/main/.github/ISSUE_TEMPLATE)
+- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
 Audience: playtesters, players, contributors
 Last verified: 2026-02-19
 
 ## Where To Submit Feedback
 
-- Bugs: [Bug Report template](https://github.com/just3ws/phalanx/issues/new?template=bug_report.yml)
-- Features/rules ideas: [Feature Request template](https://github.com/just3ws/phalanx/issues/new?template=feature_request.yml)
-- Balance feedback: [Balance Proposal template](https://github.com/just3ws/phalanx/issues/new?template=balance_proposal.yml)
+- Bugs: [Bug Report template](https://github.com/phalanxduel/phalanxduel/issues/new?template=bug_report.yml)
+- Features/rules ideas: [Feature Request template](https://github.com/phalanxduel/phalanxduel/issues/new?template=feature_request.yml)
+- Balance feedback: [Balance Proposal template](https://github.com/phalanxduel/phalanxduel/issues/new?template=balance_proposal.yml)
 
 ## What Makes Feedback Actionable
 

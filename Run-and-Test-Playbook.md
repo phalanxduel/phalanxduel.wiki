@@ -3,9 +3,9 @@
 Fast operational loop for contributors.
 
 Canonical sources:
-- [README.md](https://github.com/just3ws/phalanx/blob/main/README.md)
-- [HOWTOPLAY.md](https://github.com/just3ws/phalanx/blob/main/docs/HOWTOPLAY.md)
-- [CONTRIBUTING.md](https://github.com/just3ws/phalanx/blob/main/docs/CONTRIBUTING.md)
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
+- [HOWTOPLAY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/HOWTOPLAY.md)
+- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
 Last verified: 2026-02-19
 

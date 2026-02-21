@@ -1,16 +1,16 @@
 # Sponsorship and Support
 
-How supporters can help accelerate Phalanx in its early development phase.
+How supporters can help accelerate Phalanx Duel in its early development phase.
 
 Canonical sources:
-- [Roadmap](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
-- [Deployment guide](https://github.com/just3ws/phalanx/blob/main/docs/DEPLOYMENT.md)
+- [Roadmap](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- [Deployment guide](https://github.com/phalanxduel/phalanxduel/blob/main/docs/DEPLOYMENT.md)
 Audience: sponsors, supporters, collaborators
 Last verified: 2026-02-19
 
 ## Why Support Matters Right Now
 
-Phalanx is in pre-alpha active development. Sponsorship directly increases the
+Phalanx Duel is in pre-alpha active development. Sponsorship directly increases the
 project's ability to:
 
 - deliver reliability improvements faster
@@ -28,7 +28,7 @@ project's ability to:
 ## Transparency Commitments
 
 - Public roadmap framing: [[Roadmap-Now-Next-Later]]
-- Detailed backlog and priorities: [TASKS.md](https://github.com/just3ws/phalanx/blob/main/docs/TASKS.md)
+- Detailed backlog and priorities: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
 - Clear known limitations: [[Known-Limitations]]
 
 ## Ways To Support
@@ -40,12 +40,12 @@ project's ability to:
 
 ## Start a Sponsorship Conversation
 
-- GitHub: [just3ws/phalanx](https://github.com/just3ws/phalanx)
+- GitHub: [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
 - Contact form: [just3ws.com/contact](https://www.just3ws.com/contact/)
 - Direct email: [mike@just3ws.com](mailto:mike@just3ws.com)
 
 ## Also See
 
-- [[What-is-Phalanx]]
+- [[What-is-Phalanx Duel]]
 - [[Project-Status]]
 - [[Get-Involved]]
