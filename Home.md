@@ -46,7 +46,7 @@ Read details: [[Project-Status]]
 ## Canonical Repositories
 
 - Game code and authoritative docs: [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
-- Public/player-facing site: [phalanxduel/phalanxduel-site](https://github.com/phalanxduel/phalanxduel-site)
+- Official Website: [phalanxduel.com](https://phalanxduel.com)
 - Author context: [just3ws/just3ws.github.io](https://github.com/just3ws/just3ws.github.io)
 
 Keep this wiki focused on audience-oriented navigation and practical guidance.
