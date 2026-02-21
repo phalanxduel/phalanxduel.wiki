@@ -20,9 +20,9 @@ clear operational workflows, and documentation that respects reader context.
 - Build systems that are easy to navigate and hard to lose
 - Treat quality and operational clarity as first-class engineering work
 
-## Why This Matters For Phalanx Duel
+## Why This Matters For Phalanx: Duel
 
-Phalanx Duel is being developed with an emphasis on:
+Phalanx: Duel is being developed with an emphasis on:
 
 - explicit contracts (rules IDs, schemas, protocol docs)
 - deterministic behavior and replayability

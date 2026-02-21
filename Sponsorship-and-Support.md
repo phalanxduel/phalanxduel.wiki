@@ -1,6 +1,6 @@
 # Sponsorship and Support
 
-How supporters can help accelerate Phalanx Duel in its early development phase.
+How supporters can help accelerate Phalanx: Duel in its early development phase.
 
 Canonical sources:
 - [Roadmap](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
@@ -10,7 +10,7 @@ Last verified: 2026-02-19
 
 ## Why Support Matters Right Now
 
-Phalanx Duel is in pre-alpha active development. Sponsorship directly increases the
+Phalanx: Duel is in pre-alpha active development. Sponsorship directly increases the
 project's ability to:
 
 - deliver reliability improvements faster
@@ -46,6 +46,6 @@ project's ability to:
 
 ## Also See
 
-- [[What-is-Phalanx Duel]]
+- [[What-is-Phalanx: Duel]]
 - [[Project-Status]]
 - [[Get-Involved]]

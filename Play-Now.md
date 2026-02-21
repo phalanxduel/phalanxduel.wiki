@@ -1,6 +1,6 @@
 # Play Now
 
-How to try Phalanx Duel quickly as a player or evaluator.
+How to try Phalanx: Duel quickly as a player or evaluator.
 
 Canonical sources:
 - [HOWTOPLAY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/HOWTOPLAY.md)

@@ -1,6 +1,6 @@
 # Project Status
 
-Current maturity snapshot for Phalanx Duel.
+Current maturity snapshot for Phalanx: Duel.
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)

@@ -1,6 +1,6 @@
-# What Is Phalanx Duel?
+# What Is Phalanx: Duel?
 
-Phalanx Duel is a two-player tactical combat card game that uses a standard 52-card
+Phalanx: Duel is a two-player tactical combat card game that uses a standard 52-card
 deck and deterministic rules. The digital implementation is a multiplayer web
 game with a server-authoritative engine.
 

@@ -1,6 +1,6 @@
-# Phalanx Duel Wiki
+# Phalanx: Duel Wiki
 
-A practical guide for players, contributors, and supporters following Phalanx Duel
+A practical guide for players, contributors, and supporters following Phalanx: Duel
 in its early stages.
 
 Canonical source: [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
@@ -8,12 +8,12 @@ Audience: players, playtesters, developers, sponsors
 Last verified: 2026-02-19
 Project status: pre-alpha active development
 
-## What Is Phalanx Duel?
+## What Is Phalanx: Duel?
 
-Phalanx Duel is a two-player tactical combat card game built around standard deck
+Phalanx: Duel is a two-player tactical combat card game built around standard deck
 cards, deterministic rules, and a server-authoritative multiplayer engine.
 
-Start here: [[What-is-Phalanx Duel]]
+Start here: [[What-is-Phalanx: Duel]]
 
 ## Current Status
 
