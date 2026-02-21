@@ -10,7 +10,7 @@ Last verified: 2026-02-19
 
 ## Quick Start (Hosted)
 
-- Web client: https://phalanxduel.fly.dev
+- Web client: https://play.phalanxduel.com
 - Open two browser tabs to run a full two-player session.
 
 ## Quick Start (Local)
