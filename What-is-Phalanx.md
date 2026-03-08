@@ -7,17 +7,28 @@ game with a server-authoritative engine.
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
+- [Rules v1.0 summary (site)](https://phalanxduel.com/rules/)
+- [How to Play (site)](https://phalanxduel.com/how-to-play/)
 Audience: curious visitors, players, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
+
+## Classic Duel Defaults (Current)
+
+- Battlefield: 4 columns x 2 ranks per player (front rank = 0)
+- Initial draw: 12 cards per player
+- Hand limit: 4 cards
+- Initiative: P2 deploys first, P1 attacks first
+- Pass limits: 3 consecutive or 5 total passes triggers pass-limit forfeit
 
 ## The Core Loop
 
-1. Each player deploys cards to a 2x4 battlefield.
-2. Players alternate attacks in combat.
-3. Overflow damage moves through front row, back row, then life points.
-4. Reinforcement and draw mechanics keep pressure and recovery in play.
-5. The game ends by life-point depletion, full card depletion, or forfeit.
+1. Each player deploys until their full 8-slot board is filled and 4 cards remain in hand.
+2. Every turn runs the same 7 phases: StartTurn, AttackPhase, AttackResolution, CleanupPhase, ReinforcementPhase, DrawPhase, EndTurn.
+3. Attacks originate from rank 0 and currently target the directly opposing enemy column.
+4. Damage resolves front -> back -> player life with suit boundary rules applied in deterministic order.
+5. Cleanup collapses columns; reinforcement and draw restore pressure and options.
+6. Matches end by life-point depletion, total card depletion, forfeit, or pass-limit.
 
 ## What Makes It Distinct
 
@@ -38,4 +49,5 @@ Last verified: 2026-02-19
 - Try it: [[Play-Now]]
 - Understand current maturity: [[Project-Status]]
 - Deep dive into rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- Deep dive into architecture: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
+- Deep dive into architecture: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
+- Player context pages: [How to Play](https://phalanxduel.com/how-to-play/), [Quick Reference](https://phalanxduel.com/quick-reference/), [Suits and Strategy](https://phalanxduel.com/suits-strategy/)

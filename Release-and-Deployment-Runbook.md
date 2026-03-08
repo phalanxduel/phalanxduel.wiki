@@ -3,9 +3,10 @@
 Release checklist and deployment sanity checks for maintainers.
 
 Canonical source:
-- [DEPLOYMENT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/DEPLOYMENT.md)
+- [deploy-fly.sh](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
+- [fly.toml](https://github.com/phalanxduel/phalanxduel/blob/main/fly.toml)
 Audience: maintainers
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Pre-Release Checklist
 

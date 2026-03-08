@@ -3,11 +3,11 @@
 Contributor workflow for implementation, docs, and review quality.
 
 Canonical sources:
-- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CONTRIBUTING.md)
+- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [PULL_REQUEST_TEMPLATE.md](https://github.com/phalanxduel/phalanxduel/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 Audience: contributors and maintainers
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Before You Start
 

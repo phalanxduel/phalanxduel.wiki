@@ -4,7 +4,8 @@
 
 ## Understand
 
-- [[What-is-Phalanx: Duel]]
+- [[What-is-Phalanx]]
+- [[Technical-Tutorial]]
 - [[Project-Status]]
 - [[Roadmap-Now-Next-Later]]
 - [[Known-Limitations]]

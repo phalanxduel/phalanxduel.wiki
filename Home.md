@@ -1,11 +1,14 @@
 # Phalanx: Duel Wiki
 
 A practical guide for players, contributors, and supporters following Phalanx: Duel
-in its early stages.
+in active development.
 
-Canonical source: [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
+Canonical sources:
+- [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
+- [Canonical rules spec (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 Project status: pre-alpha active development
 
 ## What Is Phalanx: Duel?
@@ -13,19 +16,31 @@ Project status: pre-alpha active development
 Phalanx: Duel is a two-player tactical combat card game built around standard deck
 cards, deterministic rules, and a server-authoritative multiplayer engine.
 
-Start here: [[What-is-Phalanx: Duel]]
+Start here: [[What-is-Phalanx]]
+Technical deep dive: [[Technical-Tutorial]]
 
-## Current Status
+## Current Gameplay Snapshot
 
-- Playable core loop: deployment, combat, reinforcement, victory
-- Active development with known limitations in reconnect behavior
-- Rules and protocol are stable enough for playtesting and integration work
+- Classic v1.0 defaults are live in runtime (4 columns x 2 ranks, draw 12, hand limit 4)
+- Turn flow is deterministic: StartTurn -> AttackPhase -> AttackResolution -> CleanupPhase -> ReinforcementPhase -> DrawPhase -> EndTurn
+- Play modes currently available: PvP, spectator watch, and vs Bot (Easy/Medium)
+- Core win paths are active: LP depletion, card depletion, forfeit, and pass-limit
 
 Read details: [[Project-Status]]
+
+## Rules and Play Context (Website)
+
+- [How to Play](https://phalanxduel.com/how-to-play/)
+- [Rules v1.0 Summary](https://phalanxduel.com/rules/)
+- [Quick Reference](https://phalanxduel.com/quick-reference/)
+- [Suits and Strategy](https://phalanxduel.com/suits-strategy/)
+- [Battle Calculator](https://phalanxduel.com/battle-calculator/)
+- [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
 
 ## Choose Your Path
 
 - Want to try the game: [[Play-Now]]
+- Want a technical end-to-end walkthrough (run, play, rules, APIs, extension points): [[Technical-Tutorial]]
 - Want to help test balance and UX: [[Playtest-Feedback-Guide]]
 - Want to build, document, or contribute: [[Get-Involved]]
 - Want architecture and protocol context: [[Architecture-and-Protocol-Overview]]

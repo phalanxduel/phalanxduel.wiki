@@ -5,11 +5,11 @@ Reliable first local setup for contributors.
 Canonical source:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 Audience: developers
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Prerequisites
 
-- Node.js `>= 20`
+- Node.js `24.14.0` (engine pinned in `package.json`)
 - `pnpm` via `corepack enable`
 - Optional: Docker (for local observability stack)
 
@@ -44,4 +44,4 @@ If those pass, your environment is ready.
 - Server and client dev modes run
 - Local create/join gameplay works
 
-Next: [[Run-and-Test-Playbook]]
+Next: [[Technical-Tutorial]] -> [[Run-and-Test-Playbook]]

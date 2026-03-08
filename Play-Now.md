@@ -3,15 +3,20 @@
 How to try Phalanx: Duel quickly as a player or evaluator.
 
 Canonical sources:
-- [HOWTOPLAY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/HOWTOPLAY.md)
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: players, playtesters, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Quick Start (Hosted)
 
 - Web client: https://play.phalanxduel.com
-- Open two browser tabs to run a full two-player session.
+- Choose one of the live entry paths:
+  - `Create Match` + `Join Match` for PvP
+  - `Play vs Bot (Easy)` or `Play vs Bot (Medium)` for solo practice
+  - `Watch Match` to spectate with a match code
 
 ## Quick Start (Local)
 
@@ -27,9 +32,9 @@ Then open `http://localhost:5173` in two tabs.
 
 1. Player 1 enters a name and clicks Create Match.
 2. Player 2 enters a name, pastes Match ID, and joins.
-3. Both players deploy cards until battlefield setup is complete.
-4. Alternate attacks through combat and reinforcement.
-5. Win by LP depletion, total card depletion, or opponent forfeit.
+3. Both players deploy until each board has all 8 battlefield slots filled.
+4. Combat begins and follows the 7-phase deterministic turn loop.
+5. Win by LP depletion, total card depletion, forfeit, or pass-limit.
 
 ## What To Expect (Early Phase)
 
@@ -40,10 +45,20 @@ Then open `http://localhost:5173` in two tabs.
 ## Quick Rules
 
 - Two-player tactical combat on a 2x4 grid per player.
-- Damage overflows front row -> back row -> life points.
-- Suit bonuses materially affect overflow behavior.
+- Attacks come from front rank (rank 0) and currently target the directly opposing column.
+- Damage overflows front -> back -> life points.
+- Suit boundaries resolve in canonical order: Shield -> Weapon -> Clamp.
+- Pass-limit loss is active at 3 consecutive or 5 total passes by one player.
 
 Read full rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+
+Player context:
+- [How to Play](https://phalanxduel.com/how-to-play/)
+- [Rules v1.0 Summary](https://phalanxduel.com/rules/)
+- [Quick Reference](https://phalanxduel.com/quick-reference/)
+- [Battle Calculator](https://phalanxduel.com/battle-calculator/)
+- [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
+- Technical wiki path: [[Technical-Tutorial]]
 
 ## If Something Breaks
 

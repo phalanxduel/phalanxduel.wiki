@@ -2,28 +2,29 @@
 
 Practical troubleshooting runbook for contributors.
 
-Canonical source:
-- [OBSERVABILITY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/OBSERVABILITY.md)
+Canonical sources:
+- [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
+- [`pnpm otel:console` runner](https://github.com/phalanxduel/phalanxduel/blob/main/bin/maint/run-otel-console.sh)
+- [Collector config](https://github.com/phalanxduel/phalanxduel/blob/main/otel-collector-console.yaml)
+- [Server instrumentation](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/instrument.ts)
 Audience: developers and maintainers
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Local Observability Stack
 
 ```bash
-pnpm otel:up
+pnpm otel:console
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318 pnpm dev:server
 ```
 
-Tools:
-
-- Jaeger: `http://localhost:16686`
-- Prometheus: `http://localhost:9090`
-- Grafana: `http://localhost:3000`
+By default, this collector profile logs OTEL payloads to console output.
 
 Stop stack:
 
 ```bash
-pnpm otel:down
+# In the collector terminal: Ctrl+C
+# If running as a dockerized collector:
+docker stop phalanx-otel-console
 ```
 
 ## Debug Checklist
@@ -37,7 +38,7 @@ pnpm otel:down
 ## Common Failure Patterns
 
 - Reconnect loop: server unavailable or `/ws` path mismatch
-- Rules-check failure: rule IDs changed without mapping/test updates
+- Rules-check failure: docs/FSM drift (`pnpm rules:check`)
 - Schema-check failure: schema source changed without regenerated artifacts
 
 ## Escalate Quickly If

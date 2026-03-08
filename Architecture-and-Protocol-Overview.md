@@ -3,11 +3,12 @@
 High-level technical map for developers and evaluators.
 
 Canonical sources:
-- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
-- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
-- [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
+- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+- [Server WS handlers (`server/src/app.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 Audience: developers, technical evaluators, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Architecture at a Glance
 
@@ -48,7 +49,7 @@ See: [[Known-Limitations]]
 
 ## Deep References
 
-- Full architecture details: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
-- Wire protocol details: [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
-- Client integration contract: [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
-- Rules and test mapping: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [TESTPLAN.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TESTPLAN.md)
+- Full architecture details: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
+- Site/runtime state flow: [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- Contract schema source: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+- Rules and rules/FSM consistency check: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [`verify-doc-fsm-consistency.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)

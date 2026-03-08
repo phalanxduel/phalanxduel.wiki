@@ -3,10 +3,11 @@
 ADR-style decision tracking for project-level technical and process choices.
 
 Canonical sources:
-- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ARCHITECTURE.md)
-- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
+- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- [DECISIONS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/DECISIONS.md)
 Audience: maintainers and contributors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## ADR Template
 

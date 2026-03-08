@@ -2,12 +2,16 @@
 
 Fast operational loop for contributors.
 
+For a single end-to-end technical walkthrough (rules + APIs + extension points),
+see [[Technical-Tutorial]].
+
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [HOWTOPLAY.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/HOWTOPLAY.md)
-- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CONTRIBUTING.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Daily Dev Loop
 
@@ -43,7 +47,9 @@ pnpm rules:check
 - Use two browser tabs
 - Tab 1 creates match
 - Tab 2 joins match via match ID
-- Play through deployment, combat, reinforcement, and game end
+- Play through full deployment (all 8 slots each), combat, reinforcement, and game end
+- Verify spectator watch path with `?watch=<matchId>` or lobby watch input
+- Verify bot path with `Play vs Bot (Easy/Medium)`
 
 Optional helper:
 
@@ -54,7 +60,7 @@ Optional helper:
 ## Rule Change Loop (TDD-first)
 
 1. Update rule in `docs/RULES.md`
-2. Update mapping in `docs/TESTPLAN.md`
+2. Update `docs/system/ARCHITECTURE.md` and `engine/src/state-machine.ts` if phase/transition behavior changed
 3. Write failing test first
 4. Implement minimal code
 5. Run full quality gates

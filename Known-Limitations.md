@@ -3,11 +3,11 @@
 Current limitations that matter to players, contributors, and evaluators.
 
 Canonical sources:
-- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
-- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
-- [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
+- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 
 ## Active Limitation: Reconnect Behavior
 
@@ -32,8 +32,8 @@ Why this matters:
 ## Visibility and Tracking
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
-- Detailed tasks and status: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+- Detailed tasks and status: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - Rules and protocol references:
   - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-  - [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
-  - [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
+  - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+  - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)

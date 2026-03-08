@@ -4,27 +4,29 @@ Current maturity snapshot for Phalanx: Duel.
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
-- [CLIENT_CONTRACT.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/CLIENT_CONTRACT.md)
-- [PROTOCOL.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/PROTOCOL.md)
+- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [CHANGELOG.md](https://github.com/phalanxduel/phalanxduel/blob/main/CHANGELOG.md)
+- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-02-19
+Last verified: 2026-03-08
 Status: pre-alpha active development
 
 ## What Works Today
 
-- End-to-end two-player game loop is playable
-- Deterministic rules engine with test coverage and rule ID mapping
-- WebSocket protocol documented for players, spectators, and client builders
-- Deployment and observability guides are available
+- End-to-end deterministic core loop is playable (deployment, attack, cleanup, reinforcement, draw)
+- Canonical v1.0 rules are implemented in `@phalanxduel/engine` and documented in `docs/RULES.md`
+- Live play modes are available: PvP, spectator watch flow, and bot matches (Easy/Medium)
+- CI guardrails for docs/FSM consistency and schema/rules checks are active
 
 ## Known Limitations
 
 - Reconnect behavior is not fully implemented for player socket reattachment by
   `playerId`; reconnect attempts can hit `MATCH_FULL` in current behavior
+- Matches are in-memory; server restarts clear active matches
 - Additional polish and production-hardening tasks remain
 
-See: [[Known-Limitations]] and [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
+See: [[Known-Limitations]] and [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 
 ## Stability Expectations
 
@@ -35,8 +37,8 @@ See: [[Known-Limitations]] and [TASKS.md](https://github.com/phalanxduel/phalanx
 ## How Progress Is Tracked
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
-- Detailed backlog: [TASKS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TASKS.md)
-- Rule integrity and tests: [TESTPLAN.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/TESTPLAN.md)
+- Detailed backlog: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- Rule integrity and docs/FSM checks: [`pnpm rules:check`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
 
 ## How You Can Help Right Now
 
