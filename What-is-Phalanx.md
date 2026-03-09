@@ -11,7 +11,7 @@ Canonical sources:
 - [Rules v1.0 summary (site)](https://phalanxduel.com/rules/)
 - [How to Play (site)](https://phalanxduel.com/how-to-play/)
 Audience: curious visitors, players, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Classic Duel Defaults (Current)
 
@@ -48,6 +48,7 @@ Last verified: 2026-03-08
 
 - Try it: [[Play-Now]]
 - Understand current maturity: [[Project-Status]]
+- Visual maps first: [[Diagram-Index]]
 - Deep dive into rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - Deep dive into architecture: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
 - Player context pages: [How to Play](https://phalanxduel.com/how-to-play/), [Quick Reference](https://phalanxduel.com/quick-reference/), [Suits and Strategy](https://phalanxduel.com/suits-strategy/)

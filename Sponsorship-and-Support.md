@@ -6,7 +6,7 @@ Canonical sources:
 - [Roadmap backlog (`TODO.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - [Deploy script (`deploy-fly.sh`)](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 Audience: sponsors, supporters, collaborators
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Why Support Matters Right Now
 

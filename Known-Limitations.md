@@ -7,7 +7,7 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Active Limitation: Reconnect Behavior
 
@@ -17,6 +17,16 @@ Current behavior:
 - Server-side reattachment by stored `playerId` is not yet wired in the
   active reconnect path
 - Reconnect attempts to an already-full match can return `MATCH_FULL`
+
+Reconnect flow snapshot:
+
+```mermaid
+flowchart LR
+    A[Player disconnects] --> B[Client retries with joinMatch]
+    B --> C{Match already has two player slots}
+    C -->|yes| D[MATCH_FULL can occur]
+    C -->|no| E[Join succeeds]
+```
 
 Why this matters:
 
@@ -32,6 +42,7 @@ Why this matters:
 ## Visibility and Tracking
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
+- Runtime context diagram: [[Runtime-Sequence-Diagram]]
 - Detailed tasks and status: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - Rules and protocol references:
   - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)

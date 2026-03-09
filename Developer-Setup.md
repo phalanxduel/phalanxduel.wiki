@@ -5,7 +5,7 @@ Reliable first local setup for contributors.
 Canonical source:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 Audience: developers
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Prerequisites
 
@@ -34,7 +34,7 @@ If those pass, your environment is ready.
 ## Common Setup Problems
 
 - `pnpm: command not found` -> run `corepack enable`, reopen shell
-- Node version mismatch -> switch Node to `>=20`, rerun install
+- Node version mismatch -> prefer exact `24.14.0` from `package.json` engines, then rerun install
 - Install fails after pulling -> remove `node_modules`, rerun install
 
 ## First Contribution Checklist
@@ -44,4 +44,4 @@ If those pass, your environment is ready.
 - Server and client dev modes run
 - Local create/join gameplay works
 
-Next: [[Technical-Tutorial]] -> [[Run-and-Test-Playbook]]
+Next: [[Contribution-Workflow-Diagram]] -> [[Technical-Tutorial]] -> [[Run-and-Test-Playbook]]

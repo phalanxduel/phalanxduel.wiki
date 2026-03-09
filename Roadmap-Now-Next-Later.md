@@ -7,19 +7,19 @@ Canonical sources:
 - [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/FUTURE.md)
 Audience: players, contributors, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Now
 
-- Keep core two-player gameplay stable and easier to test
-- Improve documentation clarity and audience onboarding
-- Continue playtesting and balance feedback collection
+- Keep canonical duel gameplay and phase transitions stable and testable
+- Keep website tutorial and battle calculator aligned with canonical rules
+- Continue ladder/auth platform hardening and playtest feedback loops
 
 ## Next
 
 - Complete reconnect reattachment behavior by player identity
-- Continue reliability and operational hardening
-- Improve user-facing clarity around match lifecycle and recovery
+- Reduce friction around match lifecycle recovery and spectator continuity
+- Continue reliability and operational hardening across game + site
 
 ## Later
 
@@ -31,6 +31,7 @@ Last verified: 2026-03-08
 
 - Detailed backlog and priority: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - Deferred mechanics and expansion ideas: [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/FUTURE.md)
+- Intake and workflow states: [[Roadmap-and-Task-Intake]], [[Intake-Lifecycle-Diagram]]
 
 ## How To Help
 

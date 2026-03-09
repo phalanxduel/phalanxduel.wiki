@@ -10,11 +10,17 @@ Canonical sources:
 Audience: developers, technical evaluators, sponsors
 Last verified: 2026-03-09
 
+## Start With Diagrams
+
+- Runtime sequence: [[Runtime-Sequence-Diagram]]
+- Phase graph: [[State-Machine-Diagram]]
+- Diagram hub: [[Diagram-Index]]
+
 ## Architecture at a Glance
 
 - Server-authoritative game state and action validation
 - Deterministic engine for rule application and replayability
-- Shared schema layer for typed contracts and JSON schema artifacts
+- Shared schema contracts for WS and game payloads
 - Web client focused on rendering state and sending intents
 
 ## Runtime Flow
@@ -22,7 +28,8 @@ Last verified: 2026-03-09
 1. Client sends intent over WebSocket
 2. Server validates action against current state
 3. Engine computes next state (or rejects)
-4. Server broadcasts filtered state and logs transitions
+4. Server records transition context and emits telemetry
+5. Server broadcasts filtered state to players/spectators
 
 ## Protocol at a Glance
 
@@ -30,20 +37,21 @@ Client -> Server messages:
 
 - `createMatch`
 - `joinMatch`
-- `action`
 - `watchMatch`
+- `action`
+- `authenticate`
 
 Server -> Client messages include:
 
-- `matchCreated`, `matchJoined`, `gameState`
+- `matchCreated`, `matchJoined`, `gameState`, `spectatorJoined`
 - `actionError`, `matchError`
 - `opponentDisconnected`, `opponentReconnected`
-- `spectatorJoined`
+- `authenticated`, `auth_error`
 
 ## Current Caveat
 
-Reconnect by `playerId` is documented as target behavior but not fully wired in
-current runtime reconnect flow.
+Reconnect by persisted player identity is still limited in the current runtime
+join path.
 
 See: [[Known-Limitations]]
 
@@ -53,4 +61,4 @@ See: [[Known-Limitations]]
 - Site/runtime state flow: [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - Contract schema source: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - Rules and rules/FSM consistency check: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [`verify-doc-fsm-consistency.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
-- Wiki phase graph resource: [[State-Machine-Diagram]]
+- API-first technical guide: [[Technical-Tutorial]]

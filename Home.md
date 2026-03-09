@@ -31,6 +31,7 @@ Read details: [[Project-Status]]
 ## State Machine Quick View
 
 Full resource: [[State-Machine-Diagram]]
+More diagram resources: [[Diagram-Index]]
 
 ```mermaid
 stateDiagram-v2
@@ -70,6 +71,7 @@ stateDiagram-v2
 
 - Want to try the game: [[Play-Now]]
 - Want a technical end-to-end walkthrough (run game + site, rules, APIs, battle calculator internals, extension points): [[Technical-Tutorial]]
+- Want architecture/process visuals first: [[Diagram-Index]]
 - Want to help test balance and UX: [[Playtest-Feedback-Guide]]
 - Want to build, document, or contribute: [[Get-Involved]]
 - Want architecture and protocol context: [[Architecture-and-Protocol-Overview]]

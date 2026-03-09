@@ -7,7 +7,12 @@ Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [PULL_REQUEST_TEMPLATE.md](https://github.com/phalanxduel/phalanxduel/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 Audience: contributors and maintainers
-Last verified: 2026-03-08
+Last verified: 2026-03-09
+
+## Start With Workflow
+
+- Visual workflow: [[Contribution-Workflow-Diagram]]
+- Setup and daily loop: [[Developer-Setup]], [[Run-and-Test-Playbook]]
 
 ## Before You Start
 
@@ -43,16 +48,20 @@ Issue templates:
 - [ ] Tests added/updated for behavior changes
 - [ ] Docs/wiki updates included when behavior changed
 
-## CI Contract (Exact Commands)
+## Local Gate Contract
 
-Run these commands explicitly:
+Run these commands in `../game`:
 
 ```bash
-pnpm lint
-pnpm typecheck
+pnpm check:quick
 pnpm test
-pnpm schema:check
-pnpm rules:check
+```
+
+If you touched `../site`, also run:
+
+```bash
+cd ../site
+./bin/pipeline test
 ```
 
 ## Review Expectations

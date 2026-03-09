@@ -6,7 +6,7 @@ Canonical source:
 - [deploy-fly.sh](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 - [fly.toml](https://github.com/phalanxduel/phalanxduel/blob/main/fly.toml)
 Audience: maintainers
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Pre-Release Checklist
 
@@ -17,6 +17,18 @@ Last verified: 2026-03-08
 - [ ] `pnpm rules:check`
 - [ ] Docs updated for behavior/rule changes
 - [ ] No unresolved P0 gameplay issues
+
+## Deploy Flow
+
+```mermaid
+flowchart LR
+    A[Run pre-release checklist] --> B[Deploy]
+    B --> C[Run health and smoke checks]
+    C --> D{Checks pass}
+    D -->|yes| E[Release complete]
+    D -->|no| F[Rollback to last known good]
+    F --> C
+```
 
 ## Local Container Smoke
 
@@ -29,7 +41,7 @@ curl http://localhost:3001/health
 ## Fly Deploy Flow
 
 ```bash
-fly deploy
+pnpm deploy:prod
 ```
 
 Post-deploy checks:

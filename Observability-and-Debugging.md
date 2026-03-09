@@ -8,7 +8,7 @@ Canonical sources:
 - [Collector config](https://github.com/phalanxduel/phalanxduel/blob/main/otel-collector-console.yaml)
 - [Server instrumentation](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/instrument.ts)
 Audience: developers and maintainers
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Local Observability Stack
 
@@ -34,6 +34,17 @@ docker stop phalanx-otel-console
 3. Confirm request/WS event path in logs and spans
 4. Validate state transitions with targeted tests when rule-related
 5. Add regression tests before merge
+
+```mermaid
+flowchart LR
+    A[Health check] --> B[Reproduce issue]
+    B --> C[Inspect logs and spans]
+    C --> D{Rule or phase related}
+    D -->|yes| E[Validate against state machine and tests]
+    D -->|no| F[Trace transport or infra path]
+    E --> G[Add regression test]
+    F --> G
+```
 
 ## Common Failure Patterns
 

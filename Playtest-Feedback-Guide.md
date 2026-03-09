@@ -10,7 +10,7 @@ Canonical sources:
 - [How to Play (site)](https://phalanxduel.com/how-to-play/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: playtesters, players, contributors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Where To Submit Feedback
 

@@ -7,7 +7,7 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [DECISIONS.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/DECISIONS.md)
 Audience: maintainers and contributors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## ADR Template
 

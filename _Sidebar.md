@@ -5,11 +5,19 @@
 ## Understand
 
 - [[What-is-Phalanx]]
+- [[Diagram-Index]]
 - [[Technical-Tutorial]]
 - [[State-Machine-Diagram]]
 - [[Project-Status]]
 - [[Roadmap-Now-Next-Later]]
 - [[Known-Limitations]]
+
+## Diagrams
+
+- [[State-Machine-Diagram]]
+- [[Runtime-Sequence-Diagram]]
+- [[Contribution-Workflow-Diagram]]
+- [[Intake-Lifecycle-Diagram]]
 
 ## Play
 

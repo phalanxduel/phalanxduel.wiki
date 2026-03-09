@@ -5,7 +5,11 @@ Task intake process for maintainers and contributors.
 Canonical source:
 - [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 Audience: maintainers and contributors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
+
+## Lifecycle Diagram
+
+- [[Intake-Lifecycle-Diagram]]
 
 ## Intake Rules
 

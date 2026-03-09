@@ -36,6 +36,7 @@ Use this map when game behavior and website wording appear to differ.
 - Rules authority: [`docs/RULES.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - Runtime phase graph: [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 - Wiki-rendered state diagram: [[State-Machine-Diagram]]
+- Diagram hub: [[Diagram-Index]]
 - Turn execution + victory checks: [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
 - Combat algorithm: [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
 - Message and state contracts: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
