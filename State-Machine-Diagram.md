@@ -15,31 +15,31 @@ stateDiagram-v2
 
     [*] --> StartTurn
 
-    StartTurn --> DeploymentPhase: system:init (deployment enabled)
-    StartTurn --> AttackPhase: system:init (deployment disabled)
-    StartTurn --> AttackPhase: system:advance
-    StartTurn --> gameOver: system:victory
+    StartTurn --> DeploymentPhase: system init deployment enabled
+    StartTurn --> AttackPhase: system init deployment disabled
+    StartTurn --> AttackPhase: system advance
+    StartTurn --> gameOver: system victory
 
     DeploymentPhase --> DeploymentPhase: deploy
-    DeploymentPhase --> AttackPhase: deploy:complete
+    DeploymentPhase --> AttackPhase: deploy complete
     DeploymentPhase --> gameOver: forfeit
 
     AttackPhase --> AttackResolution: attack
     AttackPhase --> AttackResolution: pass
     AttackPhase --> gameOver: forfeit
 
-    AttackResolution --> CleanupPhase: system:advance
-    AttackResolution --> gameOver: attack:victory
+    AttackResolution --> CleanupPhase: system advance
+    AttackResolution --> gameOver: attack victory
 
-    CleanupPhase --> ReinforcementPhase: system:advance
+    CleanupPhase --> ReinforcementPhase: system advance
 
     ReinforcementPhase --> ReinforcementPhase: reinforce
-    ReinforcementPhase --> DrawPhase: system:advance
-    ReinforcementPhase --> DrawPhase: reinforce:complete
+    ReinforcementPhase --> DrawPhase: system advance
+    ReinforcementPhase --> DrawPhase: reinforce complete
     ReinforcementPhase --> gameOver: forfeit
 
-    DrawPhase --> EndTurn: system:advance
-    EndTurn --> StartTurn: system:advance
+    DrawPhase --> EndTurn: system advance
+    EndTurn --> StartTurn: system advance
 ```
 
 ## Source Links

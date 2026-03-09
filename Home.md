@@ -35,19 +35,19 @@ Full resource: [[State-Machine-Diagram]]
 ```mermaid
 stateDiagram-v2
     [*] --> StartTurn
-    StartTurn --> DeploymentPhase: system:init
-    StartTurn --> AttackPhase: system:init
-    StartTurn --> AttackPhase: system:advance
-    DeploymentPhase --> AttackPhase: deploy:complete
+    StartTurn --> DeploymentPhase: system init
+    StartTurn --> AttackPhase: system init
+    StartTurn --> AttackPhase: system advance
+    DeploymentPhase --> AttackPhase: deploy complete
     AttackPhase --> AttackResolution: attack
     AttackPhase --> AttackResolution: pass
-    AttackResolution --> CleanupPhase: system:advance
-    CleanupPhase --> ReinforcementPhase: system:advance
-    ReinforcementPhase --> DrawPhase: reinforce:complete
-    DrawPhase --> EndTurn: system:advance
-    EndTurn --> StartTurn: system:advance
+    AttackResolution --> CleanupPhase: system advance
+    CleanupPhase --> ReinforcementPhase: system advance
+    ReinforcementPhase --> DrawPhase: reinforce complete
+    DrawPhase --> EndTurn: system advance
+    EndTurn --> StartTurn: system advance
     AttackPhase --> gameOver: forfeit
-    AttackResolution --> gameOver: attack:victory
+    AttackResolution --> gameOver: attack victory
 ```
 
 ## Rules and Play Context (Website)
