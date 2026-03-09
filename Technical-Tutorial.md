@@ -1,32 +1,54 @@
-# Technical Tutorial: Build, Play, and Extend Phalanx: Duel
+# Technical Tutorial: Run, Verify, and Extend Phalanx: Duel
 
-A technical-first walkthrough for contributors, integrators, and developers who
-want the canonical implementation details, not just player-facing summaries.
+Technical-first walkthrough for contributors and advanced users who want
+authoritative behavior from source, not just player-facing summaries.
 
 Canonical sources:
-- [Repository root](https://github.com/phalanxduel/phalanxduel)
+- [Game repository (`phalanxduel/phalanxduel`)](https://github.com/phalanxduel/phalanxduel)
+- [Site repository (`phalanxduel/phalanxduel.github.io`)](https://github.com/phalanxduel/phalanxduel.github.io)
 - [Canonical ruleset (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [Architecture (`docs/system/ARCHITECTURE.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
 - [Schema contracts (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
-Audience: technical users, contributors, evaluators
-Last verified: 2026-03-08
+- [Official site tutorial source (`tutorial.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
+- [Battle calculator source (`battle-calculator.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
+Audience: contributors, integrators, technical evaluators
+Last verified: 2026-03-09
 
-## 1. Source-of-Truth Map
+## 1. Recent Update Snapshot (2026-03-09)
 
-Use this map when you need to resolve "what is authoritative?"
+Game (`../game`) currently includes recent server/platform work (ladder/auth,
+invite/join reliability, API proxying) while canonical combat + phase behavior
+remains owned by the engine and rules spec.
+
+Site (`../site`) recently added:
+- Official step-by-step tutorial page (`/tutorial/`)
+- Homepage "From Curious to Master (0 -> Infinity)" progression blocks
+- Battle calculator upgrades (mode guidance, canonical notes, expanded tests)
+
+Useful commit references:
+- [Site tutorial + homepage progression](https://github.com/phalanxduel/phalanxduel.github.io/commit/7ca38f2)
+- [Battle calculator canonical alignment pass](https://github.com/phalanxduel/phalanxduel.github.io/commit/37c7778)
+- [Battle resolver + QUnit refinement](https://github.com/phalanxduel/phalanxduel.github.io/commit/4cffa4a)
+
+## 2. Source-of-Truth Map
+
+Use this map when game behavior and website wording appear to differ.
 
 - Rules authority: [`docs/RULES.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - Runtime phase graph: [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 - Turn execution + victory checks: [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
-- Combat algorithm + suit effects: [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
-- Contract authority (actions, messages, game state): [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
-- Server transport/runtime orchestration: [`server/src/app.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts), [`server/src/match.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
+- Combat algorithm: [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
+- Message and state contracts: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+- Site tutorial content: [`tutorial.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
+- Homepage active variant + progression content: [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
+- Battle calculator runtime: [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js)
+- Battle calculator tests: [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
 
-## 2. Run It Locally (Your Own Personal Host)
+## 3. Run Both Repos Locally
 
-### Development mode (recommended)
+### Game runtime (authoritative engine/server)
 
 ```bash
+cd ../game
 pnpm install
 pnpm test
 pnpm dev:server
@@ -34,49 +56,37 @@ pnpm dev:client
 ```
 
 Local endpoints:
-
 - Client: `http://localhost:5173`
 - Health: `http://localhost:3001/health`
 - Swagger UI: `http://localhost:3001/docs`
 - OpenAPI JSON: `http://localhost:3001/docs/json`
-- WS endpoint: `ws://localhost:3001/ws`
+- WebSocket: `ws://localhost:3001/ws`
 
-### Container smoke host (optional)
+### Site runtime (docs/tutorial/calculator)
 
 ```bash
-docker build -t phalanx .
-docker run --rm -p 3001:3001 phalanx
+cd ../site
+bin/dev
 ```
 
-Reference artifacts:
-- [`Dockerfile`](https://github.com/phalanxduel/phalanxduel/blob/main/Dockerfile)
-- [`fly.toml`](https://github.com/phalanxduel/phalanxduel/blob/main/fly.toml)
+Local endpoint:
+- Site preview: `http://127.0.0.1:4000`
 
-## 3. Play a Full Technical Match
+## 4. Technical Playthrough Path
 
-1. Start from `http://localhost:5173`.
-2. Choose one flow:
-   - PvP: `Create Match` + `Join Match`
-   - Solo: `Play vs Bot (Easy)` or `Play vs Bot (Medium)`
-   - Spectate: `Watch Match` with a match code
-3. Complete deployment (each player fills all 8 board slots).
-4. Continue through turn loop until game over.
+Use this sequence to understand behavior quickly, then verify against source:
 
-Runtime phase order:
+1. Read [Official Tutorial](https://phalanxduel.com/tutorial/) for phase flow and board model.
+2. Open [Battle Calculator](https://phalanxduel.com/battle-calculator/) and test one column interaction.
+3. Confirm result shape with [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/).
+4. Reproduce the same interaction in the local game client (`localhost:5173`).
+5. Resolve any mismatch by checking `docs/RULES.md` and `engine/src/combat.ts`.
 
-1. `StartTurn`
-2. `AttackPhase`
-3. `AttackResolution`
-4. `CleanupPhase`
-5. `ReinforcementPhase`
-6. `DrawPhase`
-7. `EndTurn`
+Homepage progression context now lives in the site data model:
+- [`_data/homepage.yml` active variant `expectations_conversion_v1`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
+- Includes explicit `Curious -> Player -> Master` and Battle Calculator callouts.
 
-Authoritative references:
-- [`docs/RULES.md` section 4](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
-
-## 4. Rules From a Technical Perspective
+## 5. Rules From a Technical Perspective
 
 ### Match defaults (Classic v1.0)
 
@@ -89,34 +99,39 @@ Authoritative references:
 Source:
 - [`shared/src/schema.ts` `DEFAULT_MATCH_PARAMS`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 
-### Attack legality and target model
+### Deterministic phase lifecycle
 
-- Attacker must be in front rank (`rank 0`) of the attacking column.
-- Current runtime enforces direct-opposite lane attacks (`defendingColumn === attackingColumn`).
+1. `StartTurn`
+2. `AttackPhase`
+3. `AttackResolution`
+4. `CleanupPhase`
+5. `ReinforcementPhase`
+6. `DrawPhase`
+7. `EndTurn`
 
 Source:
-- [`engine/src/turns.ts` `validateAction` attack branch](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
+- [`docs/RULES.md` section 4](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 
-### Damage chain and suit boundaries
+### Attack legality
+
+- Attacker must exist in front rank (`rank 0`) of attacking column.
+- Runtime currently requires direct-opposite lane targeting (`defendingColumn === attackingColumn`).
+
+Source:
+- [`engine/src/turns.ts` `validateAction`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
+
+### Boundary semantics and suits
 
 - Damage path: front card -> back card -> player LP
-- Boundary order: `Shield -> Weapon -> Clamp`
-- Suit logic: diamonds/club/hearts/spades resolved in deterministic order
+- Canonical boundary order: `Shield -> Weapon -> Clamp`
+- Aces + face-card destroy eligibility are mode-gated and implemented in combat logic
 
 Source:
-- [`docs/RULES.md` sections 8-9](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [`docs/RULES.md` sections 8-11](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
 
-### Special card rules
-
-- Classic Aces and Classic Face Cards are enabled by default.
-- Face-card destroy eligibility and ace behavior are implemented in combat resolution.
-
-Source:
-- [`docs/RULES.md` sections 10-11](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
-
-### Win conditions
+### Victory checks
 
 - LP depletion
 - Card depletion
@@ -126,54 +141,106 @@ Source:
 Source:
 - [`engine/src/turns.ts` `checkVictory`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
 
-## 5. API and Protocol Surfaces
+## 6. API and Protocol Surfaces
 
-### HTTP
+### Core HTTP
 
-- `GET /health` -> operational health and observability flags
-- `GET /api/defaults` -> default match params + constraints
-- `POST /matches` -> create pending match id
-- `GET /matches` -> active match feed
+- `GET /health`
+- `GET /api/defaults`
+- `POST /matches`
+- `GET /matches`
+- `GET /matches/:matchId/replay` (basic-auth protected replay validation)
 
 Source:
-- [`server/src/app.ts` route registration](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
+- [`server/src/app.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
+
+### Auth + profile endpoints
+
+- `POST /api/auth/register`
+- `POST /api/auth/login`
+- `GET /api/auth/me`
+- `POST /api/auth/gamertag`
+- `POST /api/auth/profile`
+
+Source:
+- [`server/src/routes/auth.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/routes/auth.ts)
+
+### Ladder endpoints (recent game platform addition)
+
+- `GET /api/ladder/:category`
+- `GET /api/ladder/:category/:userId`
+- `GET /api/stats/:userId/history`
+
+Source:
+- [`server/src/routes/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/routes/ladder.ts)
+- [`server/src/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/ladder.ts)
 
 ### WebSocket message contract
 
 Client messages include:
-
 - `createMatch`
 - `joinMatch`
 - `watchMatch`
 - `action`
+- `authenticate`
 
 Server messages include:
-
-- `matchCreated`, `matchJoined`, `gameState`
-- `spectatorJoined`
+- `matchCreated`, `matchJoined`, `gameState`, `spectatorJoined`
 - `actionError`, `matchError`
 - `opponentDisconnected`, `opponentReconnected`
+- `authenticated`, `auth_error`
 
 Source:
-- [`shared/src/schema.ts` `ClientMessageSchema` and `ServerMessageSchema`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
-- [`server/src/app.ts` WS switch](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
+- [`shared/src/schema.ts` (`ClientMessageSchema`, `ServerMessageSchema`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+- [`server/src/app.ts` WebSocket switch](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 
-### API docs
+## 7. Website Tutorial + Battle Calculator Internals
 
-- Swagger/OpenAPI: run server locally and open `/docs`
-- Generated API reference (typedoc): [`docs/api/index.html`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/api/index.html)
+Key site files:
+- Tutorial page: [`tutorial.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
+- Homepage entrypoint: [`index.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/index.md)
+- Homepage variants/data: [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
+- Calculator page: [`battle-calculator.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
+- Calculator test page: [`battle-calculator-tests.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator-tests.md)
+- Resolver logic: [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js)
+- UI wiring: [`assets/js/battle-calculator.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.js)
+- QUnit suite: [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
+- Conditional script loader: [`_layouts/default.html`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_layouts/default.html)
 
-## 6. How to Extend the Platform
+Calculator modes:
+- `canonical_v1_0` (default)
+- `legacy_reference` (historical prototype comparison)
+- `intro_rules` (compatibility alias to canonical)
 
-### A) Change rule behavior safely
+Practical update workflow:
 
-1. Update canonical rule text in `docs/RULES.md`.
-2. Update engine runtime (`turns.ts`, `combat.ts`, `state-machine.ts`) as needed.
-3. Update architecture doc if phase/transition semantics changed.
-4. Add or adjust tests in `engine/tests`.
-5. Run:
+1. Update copy/UX notes in `battle-calculator.md`.
+2. Update resolution behavior in `assets/js/battle-resolver.js`.
+3. Update assertions in `assets/js/battle-calculator.qunit.js`.
+4. Validate in browser at `/battle-calculator-tests/`.
+
+Site test commands:
 
 ```bash
+cd ../site
+./bin/pipeline test
+./bin/qunit_playwright.sh
+```
+
+## 8. Extend the Platform Safely
+
+### A) Change rule behavior
+
+1. Update `docs/RULES.md`.
+2. Update engine (`turns.ts`, `combat.ts`, `state-machine.ts`).
+3. Update architecture docs if transition semantics changed.
+4. Update tests in `engine/tests`.
+5. If player-facing tutorial/calculator text depends on the rule, update site pages and QUnit cases.
+
+Required checks:
+
+```bash
+cd ../game
 pnpm rules:check
 pnpm test:engine
 pnpm test
@@ -184,25 +251,21 @@ Guardrail:
 
 ### B) Add or modify an action type
 
-When you add an action, touch all four layers:
+Touch these layers:
 
 1. Contract: `shared/src/schema.ts` (`ActionSchema`, message schemas)
-2. Engine: `validateAction` + `applyAction` in `engine/src/turns.ts`
-3. Server: WS action path in `server/src/app.ts` and orchestration in `server/src/match.ts`
-4. Client: intent dispatch and UI affordances
+2. Engine: `validateAction` and `applyAction` in `engine/src/turns.ts`
+3. Server: WS handling in `server/src/app.ts` and orchestration in `server/src/match.ts`
+4. Client: intent dispatch + UI affordances
 
 ### C) Hook into action processing
 
-Current extension seams:
+Extension seams:
+- Telemetry wrapper: [`server/src/telemetry.ts` (`GameTelemetry.recordAction`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/telemetry.ts)
+- Transaction log + state hash emissions: [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
+- Structured action logging at WS boundary: [`server/src/app.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 
-- Telemetry wrapper around action execution:
-  - [`server/src/telemetry.ts` `GameTelemetry.recordAction`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/telemetry.ts)
-- Transaction-log/state-hash emission:
-  - [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
-- Structured `game_action` log events:
-  - [`server/src/app.ts` action handler](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
-
-## 7. Contribute Quickly
+## 9. Contribute Quickly
 
 Start sequence:
 
@@ -210,9 +273,10 @@ Start sequence:
 2. [[Run-and-Test-Playbook]]
 3. [[Contributing-and-PR-Process]]
 
-Core gates before PR:
+Core game gates before PR:
 
 ```bash
+cd ../game
 pnpm lint
 pnpm typecheck
 pnpm test
@@ -220,44 +284,13 @@ pnpm schema:check
 pnpm rules:check
 ```
 
-## 8. Companion Pages
+Site gates for tutorial/calculator/homepage changes:
 
-For player-style walkthrough language, see site pages:
+```bash
+cd ../site
+./bin/pipeline test
+```
 
-- [Official tutorial](https://phalanxduel.com/tutorial/)
-- [How to Play](https://phalanxduel.com/how-to-play/)
-- [Rules Summary](https://phalanxduel.com/rules/)
-- [Battle Calculator](https://phalanxduel.com/battle-calculator/)
-- [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
-
-## 9. Website Homepage + Battle Calculator Internals
-
-If you are updating the website surface itself, these are the key files in the
-site repository:
-
-- Homepage entry: [`index.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/index.md)
-- Homepage content/variant data: [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
-- Homepage section router: [`_includes/home/render-section.html`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_includes/home/render-section.html)
-- Battle calculator page: [`battle-calculator.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
-- Battle calculator test runner page: [`battle-calculator-tests.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator-tests.md)
-- Shared battle resolver: [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js)
-- Calculator UI wiring: [`assets/js/battle-calculator.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.js)
-- QUnit scenarios: [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
-- Conditional script loading: [`_layouts/default.html`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_layouts/default.html)
-
-Battle calculator modes:
-
-- `canonical_v1_0` (default): primary educational mode
-- `legacy_reference`: historical comparison mode
-- `intro_rules`: compatibility alias routed to canonical
-
-Practical workflow:
-
-1. Adjust copy and mode explanations in `battle-calculator.md`.
-2. Adjust resolver behavior in `assets/js/battle-resolver.js`.
-3. Add/adjust assertions in `assets/js/battle-calculator.qunit.js`.
-4. Verify in browser at `/battle-calculator-tests/`.
-
-For competitive correctness, treat `game/docs/RULES.md` and the `engine/`
-implementation as final authority; use the website calculator as an educational
-and comparison tool.
+Rule adjudication authority:
+- Use `../game/docs/RULES.md` and `../game/engine/src/*` as final authority.
+- Treat site tutorial/calculator as player and validation surfaces that must track canonical behavior.

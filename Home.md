@@ -8,7 +8,7 @@ Canonical sources:
 - [Canonical rules spec (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 Project status: pre-alpha active development
 
 ## What Is Phalanx: Duel?
@@ -30,6 +30,7 @@ Read details: [[Project-Status]]
 
 ## Rules and Play Context (Website)
 
+- [Official Tutorial](https://phalanxduel.com/tutorial/)
 - [How to Play](https://phalanxduel.com/how-to-play/)
 - [Rules v1.0 Summary](https://phalanxduel.com/rules/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
@@ -37,10 +38,16 @@ Read details: [[Project-Status]]
 - [Battle Calculator](https://phalanxduel.com/battle-calculator/)
 - [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
 
+## Website Implementation Context (Technical)
+
+- Homepage entry + section rendering: [`index.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/index.md), [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
+- Tutorial source: [`tutorial.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
+- Battle calculator source and tests: [`battle-calculator.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md), [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js), [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
+
 ## Choose Your Path
 
 - Want to try the game: [[Play-Now]]
-- Want a technical end-to-end walkthrough (run, play, rules, APIs, extension points): [[Technical-Tutorial]]
+- Want a technical end-to-end walkthrough (run game + site, rules, APIs, battle calculator internals, extension points): [[Technical-Tutorial]]
 - Want to help test balance and UX: [[Playtest-Feedback-Guide]]
 - Want to build, document, or contribute: [[Get-Involved]]
 - Want architecture and protocol context: [[Architecture-and-Protocol-Overview]]

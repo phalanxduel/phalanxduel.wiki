@@ -9,7 +9,7 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 Status: pre-alpha active development
 
 ## What Works Today
@@ -18,6 +18,7 @@ Status: pre-alpha active development
 - Canonical v1.0 rules are implemented in `@phalanxduel/engine` and documented in `docs/RULES.md`
 - Live play modes are available: PvP, spectator watch flow, and bot matches (Easy/Medium)
 - CI guardrails for docs/FSM consistency and schema/rules checks are active
+- Site now includes an official tutorial flow and an expanded battle calculator + unit-test surface for rule education and verification
 
 ## Known Limitations
 

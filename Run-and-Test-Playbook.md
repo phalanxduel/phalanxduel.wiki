@@ -11,7 +11,7 @@ Canonical sources:
 - [How to Play (site)](https://phalanxduel.com/how-to-play/)
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Daily Dev Loop
 
@@ -40,6 +40,14 @@ pnpm typecheck
 pnpm test
 pnpm schema:check
 pnpm rules:check
+```
+
+## Website Tutorial / Calculator Validation (if you touched `../site`)
+
+```bash
+cd ../site
+./bin/pipeline test
+./bin/qunit_playwright.sh
 ```
 
 ## Manual Gameplay QA

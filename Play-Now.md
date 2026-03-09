@@ -5,10 +5,11 @@ How to try Phalanx: Duel quickly as a player or evaluator.
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Official Tutorial (site)](https://phalanxduel.com/tutorial/)
 - [How to Play (site)](https://phalanxduel.com/how-to-play/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: players, playtesters, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Quick Start (Hosted)
 
@@ -36,6 +37,10 @@ Then open `http://localhost:5173` in two tabs.
 4. Combat begins and follows the 7-phase deterministic turn loop.
 5. Win by LP depletion, total card depletion, forfeit, or pass-limit.
 
+Optional warm-up path:
+- Run through the [Official Tutorial](https://phalanxduel.com/tutorial/) once.
+- Use the [Battle Calculator](https://phalanxduel.com/battle-calculator/) in `Canonical v1.0` mode for suit/boundary spot checks.
+
 ## What To Expect (Early Phase)
 
 - Core gameplay loop is playable and testable.
@@ -53,6 +58,7 @@ Then open `http://localhost:5173` in two tabs.
 Read full rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 
 Player context:
+- [Official Tutorial](https://phalanxduel.com/tutorial/)
 - [How to Play](https://phalanxduel.com/how-to-play/)
 - [Rules v1.0 Summary](https://phalanxduel.com/rules/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
