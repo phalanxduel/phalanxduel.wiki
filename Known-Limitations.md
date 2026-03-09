@@ -43,6 +43,7 @@ Why this matters:
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
 - Runtime context diagram: [[Runtime-Sequence-Diagram]]
+- Match lifecycle context: [[Match-Lifecycle-Diagram]]
 - Detailed tasks and status: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - Rules and protocol references:
   - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)

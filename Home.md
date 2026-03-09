@@ -33,6 +33,7 @@ Read details: [[Project-Status]]
 Full resource: [[State-Machine-Diagram]]
 More diagram resources: [[Diagram-Index]]
 API and data model diagrams: [[API-Surface-Diagram]], [[Database-ERD]]
+System and component diagrams: [[System-Context-Diagram]], [[Container-Architecture-Diagram]]
 
 ```mermaid
 stateDiagram-v2

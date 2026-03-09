@@ -11,7 +11,11 @@ Last verified: 2026-03-09
 
 ## Runtime and Rules
 
+- [[System-Context-Diagram]]
+- [[Container-Architecture-Diagram]]
 - [[State-Machine-Diagram]]
+- [[Match-Lifecycle-Diagram]]
+- [[Match-Bootstrap-Sequence-Diagram]]
 - [[Runtime-Sequence-Diagram]]
 - [[API-Surface-Diagram]]
 - [[Database-ERD]]
@@ -24,9 +28,11 @@ Last verified: 2026-03-09
 
 ## Recommended Reading Order
 
-1. [[State-Machine-Diagram]]
-2. [[Runtime-Sequence-Diagram]]
-3. [[API-Surface-Diagram]]
-4. [[Database-ERD]]
-5. [[Technical-Tutorial]]
-6. [[Contributing-and-PR-Process]]
+1. [[System-Context-Diagram]]
+2. [[Container-Architecture-Diagram]]
+3. [[State-Machine-Diagram]]
+4. [[Match-Lifecycle-Diagram]]
+5. [[Runtime-Sequence-Diagram]]
+6. [[API-Surface-Diagram]]
+7. [[Database-ERD]]
+8. [[Technical-Tutorial]]

@@ -12,8 +12,11 @@ Last verified: 2026-03-09
 
 ## Start With Diagrams
 
+- System context: [[System-Context-Diagram]]
+- Container architecture: [[Container-Architecture-Diagram]]
 - Runtime sequence: [[Runtime-Sequence-Diagram]]
 - Phase graph: [[State-Machine-Diagram]]
+- Match lifecycle: [[Match-Lifecycle-Diagram]]
 - API map: [[API-Surface-Diagram]]
 - Persistence map: [[Database-ERD]]
 - Diagram hub: [[Diagram-Index]]
