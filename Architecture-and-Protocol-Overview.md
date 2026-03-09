@@ -8,7 +8,7 @@ Canonical sources:
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Server WS handlers (`server/src/app.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 Audience: developers, technical evaluators, sponsors
-Last verified: 2026-03-08
+Last verified: 2026-03-09
 
 ## Architecture at a Glance
 
@@ -53,3 +53,4 @@ See: [[Known-Limitations]]
 - Site/runtime state flow: [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - Contract schema source: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - Rules and rules/FSM consistency check: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [`verify-doc-fsm-consistency.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
+- Wiki phase graph resource: [[State-Machine-Diagram]]
