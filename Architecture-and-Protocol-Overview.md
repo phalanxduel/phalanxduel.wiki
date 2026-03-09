@@ -14,6 +14,8 @@ Last verified: 2026-03-09
 
 - Runtime sequence: [[Runtime-Sequence-Diagram]]
 - Phase graph: [[State-Machine-Diagram]]
+- API map: [[API-Surface-Diagram]]
+- Persistence map: [[Database-ERD]]
 - Diagram hub: [[Diagram-Index]]
 
 ## Architecture at a Glance

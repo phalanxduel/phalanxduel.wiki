@@ -10,6 +10,10 @@ Canonical sources:
 Audience: developers and maintainers
 Last verified: 2026-03-09
 
+## Pipeline Diagram
+
+- [[Telemetry-Pipeline-Diagram]]
+
 ## Local Observability Stack
 
 ```bash

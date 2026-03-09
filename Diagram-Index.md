@@ -13,6 +13,9 @@ Last verified: 2026-03-09
 
 - [[State-Machine-Diagram]]
 - [[Runtime-Sequence-Diagram]]
+- [[API-Surface-Diagram]]
+- [[Database-ERD]]
+- [[Telemetry-Pipeline-Diagram]]
 
 ## Process and Delivery
 
@@ -23,5 +26,7 @@ Last verified: 2026-03-09
 
 1. [[State-Machine-Diagram]]
 2. [[Runtime-Sequence-Diagram]]
-3. [[Technical-Tutorial]]
-4. [[Contributing-and-PR-Process]]
+3. [[API-Surface-Diagram]]
+4. [[Database-ERD]]
+5. [[Technical-Tutorial]]
+6. [[Contributing-and-PR-Process]]

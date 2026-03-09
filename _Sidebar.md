@@ -16,6 +16,9 @@
 
 - [[State-Machine-Diagram]]
 - [[Runtime-Sequence-Diagram]]
+- [[API-Surface-Diagram]]
+- [[Database-ERD]]
+- [[Telemetry-Pipeline-Diagram]]
 - [[Contribution-Workflow-Diagram]]
 - [[Intake-Lifecycle-Diagram]]
 

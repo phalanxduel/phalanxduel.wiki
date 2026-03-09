@@ -44,6 +44,8 @@ Use this map when game behavior and website wording appear to differ.
 - Homepage active variant + progression content: [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
 - Battle calculator runtime: [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js)
 - Battle calculator tests: [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
+- API topology diagram: [[API-Surface-Diagram]]
+- Database ERD: [[Database-ERD]]
 
 ## 3. Run Both Repos Locally
 
@@ -155,6 +157,7 @@ Source:
 
 Source:
 - [`server/src/app.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
+- Diagram: [[API-Surface-Diagram]]
 
 ### Auth + profile endpoints
 
@@ -176,6 +179,7 @@ Source:
 Source:
 - [`server/src/routes/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/routes/ladder.ts)
 - [`server/src/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/ladder.ts)
+- Data model: [[Database-ERD]]
 
 ### WebSocket message contract
 
