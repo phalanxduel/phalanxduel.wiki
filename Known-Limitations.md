@@ -7,7 +7,7 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-09
+Last verified: 2026-03-10
 
 ## Active Limitation: Reconnect Behavior
 
@@ -42,6 +42,8 @@ Why this matters:
 ## Visibility and Tracking
 
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
+- Production release updates: [[Production-Release-Updates]]
+- Production-validated closures: [[Resolved-Limitations]]
 - Runtime context diagram: [[Runtime-Sequence-Diagram]]
 - Match lifecycle context: [[Match-Lifecycle-Diagram]]
 - Detailed tasks and status: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)

@@ -8,7 +8,7 @@ Canonical sources:
 - [Canonical rules spec (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-09
+Last verified: 2026-03-10
 Project status: pre-alpha active development
 
 ## What Is Phalanx: Duel?
@@ -18,6 +18,15 @@ cards, deterministic rules, and a server-authoritative multiplayer engine.
 
 Start here: [[What-is-Phalanx]]
 Technical deep dive: [[Technical-Tutorial]]
+
+## Continuity Snapshot (2022-07-09 -> 2026-03-09)
+
+- The project began with Camp Tesomas notebook prototypes and friendly tabletop matches in July 2022.
+- A hand-written Ruby implementation proved the notebook concepts in code before the modern rebuild era.
+- The TypeScript platform now runs a production virtual tabletop with live play flows, spectator support, bot modes, and ladder groundwork.
+- Site and wiki layers now preserve historical continuity while documenting current rules, APIs, operations, and onboarding.
+
+Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 ## Current Gameplay Snapshot
 
@@ -72,7 +81,10 @@ stateDiagram-v2
 ## Choose Your Path
 
 - Want to try the game: [[Play-Now]]
+- Want short role-based onboarding paths: [[Quick-Start-Paths]]
 - Want a technical end-to-end walkthrough (run game + site, rules, APIs, battle calculator internals, extension points): [[Technical-Tutorial]]
+- Want historical continuity from early decisions to current execution: [[Project-Timeline-and-Continuity]]
+- Want current production release context (latest 3 + rollup): [[Production-Release-Updates]]
 - Want architecture/process visuals first: [[Diagram-Index]]
 - Want to help test balance and UX: [[Playtest-Feedback-Guide]]
 - Want to build, document, or contribute: [[Get-Involved]]

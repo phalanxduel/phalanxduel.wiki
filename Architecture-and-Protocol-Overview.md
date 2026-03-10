@@ -8,7 +8,7 @@ Canonical sources:
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Server WS handlers (`server/src/app.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 Audience: developers, technical evaluators, sponsors
-Last verified: 2026-03-09
+Last verified: 2026-03-10
 
 ## Start With Diagrams
 
@@ -27,6 +27,12 @@ Last verified: 2026-03-09
 - Deterministic engine for rule application and replayability
 - Shared schema contracts for WS and game payloads
 - Web client focused on rendering state and sending intents
+
+## North Star Status Labels (Owner: Mike)
+
+- `stable`: deterministic core loop, canonical rules/spec mapping, baseline WS contracts
+- `in flux`: reconnect by persisted player identity, durability/recovery polish
+- `experimental`: ladder/ranking expansion patterns beyond current validated baseline
 
 ## Runtime Flow
 

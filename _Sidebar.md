@@ -5,12 +5,16 @@
 ## Understand
 
 - [[What-is-Phalanx]]
+- [[Quick-Start-Paths]]
 - [[Diagram-Index]]
 - [[Technical-Tutorial]]
 - [[State-Machine-Diagram]]
 - [[Project-Status]]
+- [[Production-Release-Updates]]
+- [[Project-Timeline-and-Continuity]]
 - [[Roadmap-Now-Next-Later]]
 - [[Known-Limitations]]
+- [[Resolved-Limitations]]
 
 ## Diagrams
 
