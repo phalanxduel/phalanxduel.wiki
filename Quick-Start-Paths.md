@@ -11,7 +11,7 @@ Last verified: 2026-03-10
 
 ## Player (10 Minutes)
 
-1. Read essentials: [How to Play](https://phalanxduel.com/how-to-play/) and [Quick Reference](https://phalanxduel.com/quick-reference/).
+1. Read essentials: [Briefing](https://phalanxduel.com/learn/getting-started/) and [Quick Reference](https://phalanxduel.com/quick-reference/).
 2. Try current runtime modes: [[Play-Now]].
 3. Check current maturity and caveats: [[Project-Status]], [[Known-Limitations]].
 4. Submit practical feedback: [[Playtest-Feedback-Guide]].

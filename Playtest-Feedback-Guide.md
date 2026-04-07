@@ -7,7 +7,7 @@ Canonical sources:
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
-- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: playtesters, players, contributors
 Last verified: 2026-03-09

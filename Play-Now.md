@@ -5,8 +5,8 @@ How to try Phalanx: Duel quickly as a player or evaluator.
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [Official Tutorial (site)](https://phalanxduel.com/tutorial/)
-- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [Tactical Briefing (site)](https://phalanxduel.com/learn/getting-started/)
+- [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: players, playtesters, sponsors
 Last verified: 2026-03-09
@@ -38,8 +38,8 @@ Then open `http://localhost:5173` in two tabs.
 5. Win by LP depletion, total card depletion, forfeit, or pass-limit.
 
 Optional warm-up path:
-- Run through the [Official Tutorial](https://phalanxduel.com/tutorial/) once.
-- Use the [Battle Calculator](https://phalanxduel.com/battle-calculator/) in `Canonical v1.0` mode for suit/boundary spot checks.
+- Run through the [Tactical Briefing](https://phalanxduel.com/learn/getting-started/) once.
+- Use the [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/) in `Canonical v1.0` mode for suit/boundary spot checks.
 
 ## What To Expect (Early Phase)
 
@@ -58,11 +58,11 @@ Optional warm-up path:
 Read full rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 
 Player context:
-- [Official Tutorial](https://phalanxduel.com/tutorial/)
-- [How to Play](https://phalanxduel.com/how-to-play/)
-- [Rules v1.0 Summary](https://phalanxduel.com/rules/)
+- [Tactical Briefing](https://phalanxduel.com/learn/getting-started/)
+- [Briefing](https://phalanxduel.com/learn/getting-started/)
+- [Rules v1.0 Summary](https://phalanxduel.com/learn/rules/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
-- [Battle Calculator](https://phalanxduel.com/battle-calculator/)
+- [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/)
 - [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
 - Technical wiki path: [[Technical-Tutorial]]
 

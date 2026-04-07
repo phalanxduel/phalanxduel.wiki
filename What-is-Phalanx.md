@@ -8,8 +8,8 @@ Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
-- [Rules v1.0 summary (site)](https://phalanxduel.com/rules/)
-- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [Rules v1.0 summary (site)](https://phalanxduel.com/learn/rules/)
+- [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 Audience: curious visitors, players, sponsors
 Last verified: 2026-03-09
 
@@ -51,4 +51,4 @@ Last verified: 2026-03-09
 - Visual maps first: [[Diagram-Index]]
 - Deep dive into rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - Deep dive into architecture: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
-- Player context pages: [How to Play](https://phalanxduel.com/how-to-play/), [Quick Reference](https://phalanxduel.com/quick-reference/), [Suits and Strategy](https://phalanxduel.com/suits-strategy/)
+- Player context pages: [Briefing](https://phalanxduel.com/learn/getting-started/), [Quick Reference](https://phalanxduel.com/quick-reference/), [Suits and Strategy](https://phalanxduel.com/suits-strategy/)

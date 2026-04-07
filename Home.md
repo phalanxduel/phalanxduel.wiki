@@ -10,6 +10,7 @@ Canonical sources:
 Audience: players, playtesters, developers, sponsors
 Last verified: 2026-03-10
 Project status: pre-alpha active development
+Identity: Vector Command (Brutalism v1.1)
 
 ## What Is Phalanx: Duel?
 
@@ -64,12 +65,12 @@ stateDiagram-v2
 
 ## Rules and Play Context (Website)
 
-- [Official Tutorial](https://phalanxduel.com/tutorial/)
-- [How to Play](https://phalanxduel.com/how-to-play/)
-- [Rules v1.0 Summary](https://phalanxduel.com/rules/)
+- [Tactical Briefing](https://phalanxduel.com/learn/getting-started/)
+- [Briefing](https://phalanxduel.com/learn/getting-started/)
+- [Rules v1.0 Summary](https://phalanxduel.com/learn/rules/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
 - [Suits and Strategy](https://phalanxduel.com/suits-strategy/)
-- [Battle Calculator](https://phalanxduel.com/battle-calculator/)
+- [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/)
 - [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
 
 ## Website Implementation Context (Technical)

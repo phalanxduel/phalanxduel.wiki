@@ -8,7 +8,7 @@ see [[Technical-Tutorial]].
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [How to Play (site)](https://phalanxduel.com/how-to-play/)
+- [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
 Last verified: 2026-03-09

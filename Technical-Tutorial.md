@@ -80,8 +80,8 @@ Local endpoint:
 
 Use this sequence to understand behavior quickly, then verify against source:
 
-1. Read [Official Tutorial](https://phalanxduel.com/tutorial/) for phase flow and board model.
-2. Open [Battle Calculator](https://phalanxduel.com/battle-calculator/) and test one column interaction.
+1. Read [Tactical Briefing](https://phalanxduel.com/learn/getting-started/) for phase flow and board model.
+2. Open [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/) and test one column interaction.
 3. Confirm result shape with [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/).
 4. Reproduce the same interaction in the local game client (`localhost:5173`).
 5. Resolve any mismatch by checking `docs/RULES.md` and `engine/src/combat.ts`.
