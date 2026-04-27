@@ -15,7 +15,7 @@ Last verified: 2026-04-27
 
 ## Daily Dev Loop
 
-The recommended workflow uses the native background service manager to orchestrate all development processes:
+The recommended workflow uses the native background service manager (managed via `bin/services`) to orchestrate all development processes. The `pnpm services` script provides a convenient alias for this tool:
 
 ```bash
 rtk pnpm services start all --tmux  # Starts all services (server, client, admin) in tmux

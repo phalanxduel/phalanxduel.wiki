@@ -11,23 +11,21 @@ Canonical sources:
 - [Official site tutorial source (`tutorial.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
 - [Battle calculator source (`battle-calculator.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
 Audience: contributors, integrators, technical evaluators
-Last verified: 2026-03-09
+Last verified: 2026-04-27
 
-## 1. Recent Update Snapshot (2026-03-09)
+## 1. Recent Update Snapshot (2026-04-27)
 
-Game (`../game`) currently includes recent server/platform work (ladder/auth,
-invite/join reliability, API proxying) while canonical combat + phase behavior
-remains owned by the engine and rules spec.
+Phalanx Duel v1.0.0 is officially released. Key production-grade additions:
+- **High-Fidelity Video Tutorials**: WebM briefings integrated into the client and available for manual review.
+- **Native Service Orchestration**: The `bin/services` manager (via `pnpm services`) handles server, client, and admin concurrently.
+- **Observability Mastery**: Migration to an OTel-native stack, deprecating Sentry.
+- **Ecosystem Hardening**: Formalized Go and TypeScript SDKs.
 
-Site (`../site`) recently added:
-- Official step-by-step tutorial page (`/tutorial/`)
-- Homepage "From Curious to Master (0 -> Infinity)" progression blocks
-- Battle calculator upgrades (mode guidance, canonical notes, expanded tests)
-
-Useful commit references:
-- [Site tutorial + homepage progression](https://github.com/phalanxduel/phalanxduel.github.io/commit/7ca38f2)
-- [Battle calculator canonical alignment pass](https://github.com/phalanxduel/phalanxduel.github.io/commit/37c7778)
-- [Battle resolver + QUnit refinement](https://github.com/phalanxduel/phalanxduel.github.io/commit/4cffa4a)
+### Visual Assets
+- [Lobby Quickstart Video](https://github.com/phalanxduel/phalanxduel/blob/main/client/public/tutorials/lobby_quickstart.webm)
+- [Deployment Basics Video](https://github.com/phalanxduel/phalanxduel/blob/main/client/public/tutorials/deployment_basics.webm)
+- [Combat Cascade Video](https://github.com/phalanxduel/phalanxduel/blob/main/client/public/tutorials/combat_cascade.webm)
+- [Artifacts Gallery](https://github.com/phalanxduel/phalanxduel/tree/main/artifacts/gallery) (Screenshots of gameplay phases)
 
 ## 2. Source-of-Truth Map
 
@@ -51,16 +49,21 @@ Use this map when game behavior and website wording appear to differ.
 
 ### Game runtime (authoritative engine/server)
 
+Prerequisite: Node.js `24` and `pnpm`.
+
 ```bash
 cd ../game
 pnpm install
 pnpm test
-pnpm dev:server
-pnpm dev:client
+rtk pnpm services start all --tmux
 ```
+
+The `pnpm services` command is a wrapper for `bin/services` and manages the server, client, and admin concurrently.
 
 Local endpoints:
 - Client: `http://localhost:5173`
+- Server (API): `http://localhost:3001`
+- Admin: `http://localhost:5174`
 - Health: `http://localhost:3001/health`
 - Swagger UI: `http://localhost:3001/docs`
 - OpenAPI JSON: `http://localhost:3001/docs/json`
