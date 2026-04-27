@@ -12,16 +12,21 @@ go get github.com/phalanxduel/phalanxduel/sdk/go
 
 ## 🎮 The Duel CLI
 
-We provide a reference CLI implementation that allows you to play Phalanx Duel directly from your terminal.
+The official terminal client is located in `clients/go/duel-cli`.
 
 ### Features
 - **Deterministic Play**: Full support for all v1.0 tactical phases.
 - **Session Re-entry**: Automatic reconnection and state rehydration if your connection drops.
-- **Observability**: Built-in logging and tactical briefings.
+- **Observability**: Native OpenTelemetry (OTel) integration for live tactical traces.
+- **Cross-Platform**: Compiled binaries for Linux, macOS, and Windows.
 
 ### Running the CLI
 ```bash
-go run cmd/duel/main.go --match <MATCH_ID> --player <PLAYER_ID>
+# Build from source
+go build -o phx ./clients/go/duel-cli
+
+# Connect to a match
+./phx --server https://api.phalanxduel.com --match <MATCH_ID>
 ```
 
 ## 🤖 Building Bots

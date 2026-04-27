@@ -31,12 +31,12 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 ## Current Gameplay Snapshot
 
-- Classic v1.0 defaults are live in runtime (4 columns x 2 ranks, draw 12, hand limit 4)
-- Turn flow is deterministic: StartTurn -> AttackPhase -> AttackResolution -> CleanupPhase -> ReinforcementPhase -> DrawPhase -> EndTurn
-- Play modes: PvP (Public/Private), Spectator (Live), and vs Bot (Easy/Medium)
-- Competitive: Global Glicko-2 Matchmaking and Public Lobby system.
-- Cross-Platform: Official Go CLI client and Swift SDK support.
-- Core win paths: LP depletion, card depletion, forfeit, and pass-limit
+- **Classic v1.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
+- **Cumulative Mode** (Beta) now available for carryover damage testing.
+- **Competitive**: Global Glicko-2 Matchmaking and Public Lobby system (Beta).
+- **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli`) and SDK support.
+- **Observability**: OpenTelemetry native instrumentation across Server and Go Client.
+- **Core win paths**: LP depletion, card depletion, forfeit, and pass-limit.
 
 Read details: [[Project-Status]]
 
