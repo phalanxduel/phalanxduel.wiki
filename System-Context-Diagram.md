@@ -7,7 +7,7 @@ Canonical sources:
 - [`server/src/match.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
 - [`server/src/db/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/db/schema.ts)
 Audience: developers, architects, technical evaluators
-Last verified: 2026-03-09
+Last verified: 2026-04-27
 
 ## Mermaid (C4-style Context)
 
@@ -23,7 +23,6 @@ flowchart LR
     Wiki[Wiki]
     GitHub[GitHub Repositories]
     Postgres[(Postgres DB)]
-    Sentry[Sentry]
     OTel[OTel Collector Local]
 
     Player --> PlayApp
@@ -31,7 +30,6 @@ flowchart LR
     PlayApp <--> GameServer
 
     GameServer --> Postgres
-    GameServer --> Sentry
     GameServer --> OTel
 
     Player --> SiteDocs

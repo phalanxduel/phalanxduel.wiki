@@ -11,19 +11,30 @@ Canonical sources:
 - [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
-Last verified: 2026-03-09
+Last verified: 2026-04-27
 
 ## Daily Dev Loop
 
+The recommended workflow uses the native background service manager to orchestrate all development processes:
+
 ```bash
-pnpm dev:server
-pnpm dev:client
+rtk pnpm services start all --tmux  # Starts all services (server, client, admin) in tmux
+# OR
+rtk pnpm services start all -d      # Starts them as detached background daemons
+```
+
+Monitor and manage:
+```bash
+rtk pnpm services status            # Check running services
+rtk pnpm services logs server       # Tail server logs
+rtk pnpm services stop all          # Gracefully spin down
 ```
 
 Defaults:
 
 - Server: `http://localhost:3001`
 - Client: `http://localhost:5173`
+- Admin: `http://localhost:5174`
 - WS path: same-origin `/ws` from client with Vite proxy to server in dev
 
 Health check:

@@ -9,8 +9,8 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-03-10
-Status: pre-alpha active development
+Last verified: 2026-04-27
+Status: v1.0.0 Stable (Production)
 
 ## What Works Today
 

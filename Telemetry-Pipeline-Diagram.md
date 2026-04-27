@@ -7,20 +7,18 @@ Canonical sources:
 - [`otel-collector-console.yaml`](https://github.com/phalanxduel/phalanxduel/blob/main/otel-collector-console.yaml)
 - [`bin/maint/run-otel-console.sh`](https://github.com/phalanxduel/phalanxduel/blob/main/bin/maint/run-otel-console.sh)
 Audience: maintainers, platform contributors
-Last verified: 2026-03-09
+Last verified: 2026-04-27
 
 ## Mermaid (Runtime Telemetry Paths)
 
 ```mermaid
 flowchart LR
     App[Fastify Server]
-    Sentry[Sentry SDK]
     OTelExporter[OTLP Trace and Metric Exporters]
     Collector[Local OTel Collector]
     DebugOut[Debug Exporter Stdout]
     FileLog[logs/server.log file tail]
 
-    App --> Sentry
     App --> OTelExporter
     OTelExporter --> Collector
     FileLog --> Collector
@@ -29,7 +27,6 @@ flowchart LR
 
 ## Notes
 
-- Sentry initialization is gated by `SENTRY__SERVER__SENTRY_DSN`.
 - OTLP exporters are enabled when `OTEL_EXPORTER_OTLP_ENDPOINT` is present.
 - Local collector receives OTLP traces/metrics and tails `logs/server.log` for logs.
 

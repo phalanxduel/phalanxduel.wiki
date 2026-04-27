@@ -10,7 +10,7 @@ Canonical sources:
 - [Site history page (`/history/`)](https://phalanxduel.com/history/)
 - [Site design journey (`/history/notebook/`)](https://phalanxduel.com/history/notebook/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-03-10
+Last verified: 2026-04-27
 
 ## Scope
 
@@ -38,6 +38,7 @@ This synthesis uses commit histories from all local projects under
 | 2026-02-24 to 2026-02-27 | `game`: v1 alignment, deployment phase enforcement, pass-limit behavior, repeated deploy hardening (`64ff8fe4`, `38c27195`, `b5887e0c` + deploy revs) | Rules fidelity and production stability improve in tandem. |
 | 2026-03-04 to 2026-03-06 | `game`: flexible match params/grid, bot play, persistent storage, auth/gamertag groundwork (`15864fa1`, `8d346760`, `049425bd`, `72fff5e3`) | Platform evolves from fixed prototype behavior to configurable/flexible implementation. |
 | 2026-03-08 to 2026-03-09 | `game`: Elo/ladder and join/auth reliability (`b3f708b7` -> `c60545b3`); `site`: tutorial/calculator canon pass (`7ca38f2`, `37c7778`, `4cffa4a`); `wiki`: diagram/runbook expansion (`7abafdc` -> `595b6a1`) | Culmination: production virtual tabletop accepts friendly players, supports live games, and documents the system with current operational context. |
+| 2026-04-20 to 2026-04-27 | `game`: v1.0.0 Stable release series. Global AGPLv3 rewrite, high-fidelity video tutorials, deterministic ID hardening, state rehydration, and Go/TS SDK formalization. | Milestone: Phalanx Duel v1.0.0 is officially released. The system is legally, technically, and operationally hardened for global competition. |
 
 ## Notebook -> Implementation Chain
 

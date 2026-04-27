@@ -1,43 +1,32 @@
 # Known Limitations
 
-Current limitations that matter to players, contributors, and evaluators.
+Current limitations that matter to players, contributors, and evaluators in the v1.0.0 Stable release.
 
 Canonical sources:
 - [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-10
+Last verified: 2026-04-27
 
-## Active Limitation: Reconnect Behavior
+## 🛡️ Transition to Stability
 
-Current behavior:
+With the release of v1.0.0, the most critical protocol gaps (reconnect, persistence, and determinism) have been resolved. The remaining limitations are focused on ecosystem expansion and secondary UX polish.
 
-- Client stores reconnect context and retries with `joinMatch`
-- Server-side reattachment by stored `playerId` is not yet wired in the
-  active reconnect path
-- Reconnect attempts to an already-full match can return `MATCH_FULL`
+## 1. Ecosystem Constraints
 
-Reconnect flow snapshot:
+- **SDK Parity**: While the Go SDK is high-fidelity, the Swift and Python SDKs are currently in a "contribution-needed" state and may not support the latest rehydration semantics.
+- **Client Diversity**: The primary client is the web browser. Native mobile wrappers (SwiftUI/Android) are experimental.
 
-```mermaid
-flowchart LR
-    A[Player disconnects] --> B[Client retries with joinMatch]
-    B --> C{Match already has two player slots}
-    C -->|yes| D[MATCH_FULL can occur]
-    C -->|no| E[Join succeeds]
-```
+## 2. Platform Constraints
 
-Why this matters:
+- **Regional Latency**: Current deployments are focused on North America and Europe. High-latency matches (>200ms) may experience slight UI jitter during rapid cascade resolutions.
+- **Bot Intelligence**: The Medium-difficulty bot uses a deterministic heuristic. Advanced strategic depth (ML-based) is currently on the long-term roadmap.
 
-- Disconnected players may not seamlessly resume the same active match
-- This is the highest-priority remaining protocol behavior gap in current docs
+## 3. Operations
 
-## Product Stage Constraints
-
-- Pre-release software: behavior and UX may still change
-- In-memory match lifecycle means server restarts clear active matches
-- Balance and UX are still informed by active playtesting cycles
+- **Telemetry Verbosity**: In high-load scenarios, OTel spans may be sampled to preserve collector throughput. Detailed per-turn traces are guaranteed for ranked matches only.
 
 ## Visibility and Tracking
 
@@ -47,7 +36,3 @@ Why this matters:
 - Runtime context diagram: [[Runtime-Sequence-Diagram]]
 - Match lifecycle context: [[Match-Lifecycle-Diagram]]
 - Detailed tasks and status: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
-- Rules and protocol references:
-  - [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-  - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
-  - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)

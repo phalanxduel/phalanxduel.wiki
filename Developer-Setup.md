@@ -5,13 +5,13 @@ Reliable first local setup for contributors.
 Canonical source:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 Audience: developers
-Last verified: 2026-03-09
+Last verified: 2026-04-27
 
 ## Prerequisites
 
-- Node.js `24.14.0` (engine pinned in `package.json`)
+- Node.js `24` (managed via `mise` or exact engine in `package.json`)
 - `pnpm` via `corepack enable`
-- Optional: Docker (for local observability stack)
+- Optional: Docker (for local observability stack or full verification)
 
 Check:
 
@@ -29,7 +29,15 @@ pnpm typecheck
 pnpm lint
 ```
 
-If those pass, your environment is ready.
+## Local Development Workflow
+
+The recommended workflow uses the native background service manager:
+
+```bash
+rtk pnpm services start all --tmux
+```
+
+See [[Run-and-Test-Playbook]] for more operational details.
 
 ## Common Setup Problems
 

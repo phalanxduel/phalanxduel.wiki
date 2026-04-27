@@ -1,48 +1,40 @@
 # Roadmap: Now / Next / Later
 
-High-level roadmap for audience visibility. Detailed engineering tasks remain in
-canonical repo docs.
+High-level roadmap for audience visibility in the v1.0.0 Era.
 
 Canonical sources:
 - [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
 - [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/FUTURE.md)
+- [CHANGELOG.md](https://github.com/phalanxduel/phalanxduel/blob/main/CHANGELOG.md)
+
 Audience: players, contributors, sponsors
-Last verified: 2026-03-10
+Last verified: 2026-04-27
 
-## Recently Completed
+## 🏆 v1.0.0 Milestone (Achieved)
 
-- Ladder and Elo groundwork landed in the game platform.
-- Auth/invite reliability and local API proxy flow were hardened.
-- Site tutorial, progression framing, and battle calculator alignment shipped.
-- Wiki architecture/process diagrams were expanded for faster technical onboarding.
+- **Deterministic Core**: Fully verified 0% RNG engine.
+- **Matchmaking**: Glicko-2 ratings and public lobbies are live.
+- **Tutorials**: High-fidelity video briefings integrated into the client.
+- **Persistence**: State rehydration and reconnect are production-hardened.
+- **Licensing**: Formalized under AGPLv3/CC.
 
-Historical context: [[Project-Timeline-and-Continuity]]
+## 🚀 Now (v1.1 Stabilization)
 
-## Now
+- **UI Hardening**: Improved deterministic ID traceability for better automation and accessibility.
+- **Observability**: Gameplay telemetry and root-span correlation for deep-match analysis.
+- **Ecosystem**: Maintaining official Go and TypeScript SDKs for bot developers.
 
-- Keep canonical duel gameplay and phase transitions stable and testable
-- Keep website tutorial and battle calculator aligned with canonical rules
-- Continue ladder/auth platform hardening and playtest feedback loops
+## 📡 Next (Ecosystem Expansion)
 
-## Next
+- **Native Mobile**: Hardening the SwiftUI/Android wrappers for "play-anywhere" capability.
+- **Advanced Bots**: Implementation of strategic heuristics beyond current basic AI.
+- **Tournament Mode**: Support for structured, multi-stage competitive events with bracket rehydration.
 
-- Complete reconnect reattachment behavior by player identity
-- Reduce friction around match lifecycle recovery and spectator continuity
-- Continue reliability and operational hardening across game + site
+## 🌌 Later (The Horizon)
 
-## Later
-
-- Higher-level UX polish (animations, presentation improvements)
-- Expanded game support areas from deferred ideas
-- Evaluate broader game/community expansion based on playtest data
-
-## How This Maps To Engineering Work
-
-- Production release window (latest 3 + rollup): [[Production-Release-Updates]]
-- Production-validated closure log: [[Resolved-Limitations]]
-- Detailed backlog and priority: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
-- Deferred mechanics and expansion ideas: [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/FUTURE.md)
-- Intake and workflow states: [[Roadmap-and-Task-Intake]], [[Intake-Lifecycle-Diagram]]
+- **Meta-Progression**: Non-gameplay-impacting cosmetic rewards and rank history persistence.
+- **Custom Scenarios**: Tools for players to design and share tactical "puzzles" using the deterministic engine.
+- **Global Scaling**: Multi-region deployment for ultra-low latency tactical play.
 
 ## How To Help
 

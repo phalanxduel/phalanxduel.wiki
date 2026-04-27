@@ -8,9 +8,9 @@ Canonical sources:
 - [Canonical rules spec (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-03-10
-Project status: pre-alpha active development
-Identity: Vector Command (Brutalism v1.1)
+Last verified: 2026-04-27
+Project status: v1.0.0 Stable (Production)
+Identity: Vector Command v1.2 (Lobby Love Polish)
 
 ## What Is Phalanx: Duel?
 
@@ -33,8 +33,10 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 - Classic v1.0 defaults are live in runtime (4 columns x 2 ranks, draw 12, hand limit 4)
 - Turn flow is deterministic: StartTurn -> AttackPhase -> AttackResolution -> CleanupPhase -> ReinforcementPhase -> DrawPhase -> EndTurn
-- Play modes currently available: PvP, spectator watch, and vs Bot (Easy/Medium)
-- Core win paths are active: LP depletion, card depletion, forfeit, and pass-limit
+- Play modes: PvP (Public/Private), Spectator (Live), and vs Bot (Easy/Medium)
+- Competitive: Global Glicko-2 Matchmaking and Public Lobby system.
+- Cross-Platform: Official Go CLI client and Swift SDK support.
+- Core win paths: LP depletion, card depletion, forfeit, and pass-limit
 
 Read details: [[Project-Status]]
 

@@ -35,6 +35,10 @@
 - [[Play-Now]]
 - [[Playtest-Feedback-Guide]]
 
+## Ecosystem
+- [[Go-SDK-and-CLI]]
+- [[TypeScript-SDK]]
+
 ## Build
 
 - [[Get-Involved]]
