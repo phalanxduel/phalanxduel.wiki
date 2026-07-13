@@ -6,20 +6,22 @@ authoritative behavior from source, not just player-facing summaries.
 Canonical sources:
 - [Game repository (`phalanxduel/phalanxduel`)](https://github.com/phalanxduel/phalanxduel)
 - [Site repository (`phalanxduel/phalanxduel.github.io`)](https://github.com/phalanxduel/phalanxduel.github.io)
-- [Canonical ruleset (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical ruleset](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Schema contracts (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Official site tutorial source (`tutorial.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
 - [Battle calculator source (`battle-calculator.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
 Audience: contributors, integrators, technical evaluators
-Last verified: 2026-04-27
+Last verified: 2026-07-13
 
-## 1. Recent Update Snapshot (2026-04-27)
+## 1. Recent Update Snapshot (2026-07-13)
 
-Phalanx Duel v1.0.0 is officially released. Key production-grade additions:
-- **High-Fidelity Video Tutorials**: WebM briefings integrated into the client and available for manual review.
-- **Native Service Orchestration**: The `bin/services` manager (via `pnpm services`) handles server, client, and admin concurrently.
-- **Observability Mastery**: Migration to an OTel-native stack, deprecating Sentry.
-- **Ecosystem Hardening**: Formalized Go and TypeScript SDKs.
+Phalanx Duel v1.4.0 is live in production. Key additions:
+
+- **Corrected Combat Semantics**: new matches default to rules spec v3.0 while replay dispatch preserves historical behavior.
+- **Authoritative Combat Mathematics**: verified arithmetic provenance drives preview, narration, event details, replay, and post-match proof.
+- **Scientific Assurance**: independent combat checking, liveness properties, replay equivalence, mutation resistance, and observer noninterference.
+- **Presentation Choreography**: deterministic ownership for narration, phase, combat effects, and terminal transitions.
+- **Advanced Bots**: deterministic MCTS strategy and bot-battle benchmarking.
 
 ### Visual Assets
 - [Lobby Quickstart Video](https://github.com/phalanxduel/phalanxduel/blob/main/client/public/tutorials/lobby_quickstart.webm)
@@ -31,7 +33,8 @@ Phalanx Duel v1.0.0 is officially released. Key production-grade additions:
 
 Use this map when game behavior and website wording appear to differ.
 
-- Rules authority: [`docs/RULES.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- Rules authority: [`docs/gameplay/rules.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
+- Assurance vocabulary: [`docs/reference/gameplay-assurance.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/reference/gameplay-assurance.md)
 - Runtime phase graph: [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 - Wiki-rendered state diagram: [[State-Machine-Diagram]]
 - Diagram hub: [[Diagram-Index]]
@@ -54,11 +57,11 @@ Prerequisite: Node.js `24` and `pnpm`.
 ```bash
 cd ../game
 pnpm install
-pnpm test
-rtk pnpm services start all --tmux
+pnpm dev:server
+pnpm dev:client
 ```
 
-The `pnpm services` command is a wrapper for `bin/services` and manages the server, client, and admin concurrently.
+Run the server and client in separate host-native terminals. Database commands and server-starting tooling must use the repository's environment-isolation wrappers.
 
 Local endpoints:
 - Client: `http://localhost:5173`
@@ -87,7 +90,7 @@ Use this sequence to understand behavior quickly, then verify against source:
 2. Open [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/) and test one column interaction.
 3. Confirm result shape with [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/).
 4. Reproduce the same interaction in the local game client (`localhost:5173`).
-5. Resolve any mismatch by checking `docs/RULES.md` and `engine/src/combat.ts`.
+5. Resolve any mismatch by checking `docs/gameplay/rules.md`, `engine/src/combat-math.ts`, and `engine/src/combat.ts`.
 
 Homepage progression context now lives in the site data model:
 - [`_data/homepage.yml` active variant `expectations_conversion_v1`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
@@ -95,7 +98,7 @@ Homepage progression context now lives in the site data model:
 
 ## 5. Rules From a Technical Perspective
 
-### Match defaults (Classic v1.0)
+### Match defaults (game v1.4.0 / rules spec v3.0)
 
 - Board: `rows=2`, `columns=4`
 - Initial draw: `12`
@@ -109,15 +112,16 @@ Source:
 ### Deterministic phase lifecycle
 
 1. `StartTurn`
-2. `AttackPhase`
-3. `AttackResolution`
-4. `CleanupPhase`
-5. `ReinforcementPhase`
-6. `DrawPhase`
-7. `EndTurn`
+2. `DeploymentPhase` (optional)
+3. `AttackPhase`
+4. `AttackResolution`
+5. `CleanupPhase`
+6. `ReinforcementPhase`
+7. `DrawPhase`
+8. `EndTurn`
 
 Source:
-- [`docs/RULES.md` section 4](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [`docs/gameplay/rules.md` section 4](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [`engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 
 ### Attack legality
@@ -135,7 +139,8 @@ Source:
 - Aces + face-card destroy eligibility are mode-gated and implemented in combat logic
 
 Source:
-- [`docs/RULES.md` sections 8-11](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [`docs/gameplay/rules.md` sections 8-12](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
+- [[Gameplay-Assurance-and-Combat-Mathematics]]
 - [`engine/src/combat.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/combat.ts)
 
 ### Victory checks
@@ -217,7 +222,7 @@ Key site files:
 - Conditional script loader: [`_layouts/default.html`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_layouts/default.html)
 
 Calculator modes:
-- `canonical_v1_0` (default)
+- `current_v3_0` (default; game v1.4.0)
 - `legacy_reference` (historical prototype comparison)
 - `intro_rules` (compatibility alias to canonical)
 
@@ -240,7 +245,7 @@ cd ../site
 
 ### A) Change rule behavior
 
-1. Update `docs/RULES.md`.
+1. Update `docs/gameplay/rules.md`.
 2. Update engine (`turns.ts`, `combat.ts`, `state-machine.ts`).
 3. Update architecture docs if transition semantics changed.
 4. Update tests in `engine/tests`.
@@ -301,5 +306,5 @@ cd ../site
 ```
 
 Rule adjudication authority:
-- Use `../game/docs/RULES.md` and `../game/engine/src/*` as final authority.
+- Use `../game/docs/gameplay/rules.md` and `../game/engine/src/*` as final authority.
 - Treat site tutorial/calculator as player and validation surfaces that must track canonical behavior.

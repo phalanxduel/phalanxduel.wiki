@@ -10,7 +10,7 @@ Canonical sources:
 - [Site history page (`/history/`)](https://phalanxduel.com/history/)
 - [Site design journey (`/history/notebook/`)](https://phalanxduel.com/history/notebook/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-04-27
+Last verified: 2026-07-13
 
 ## Scope
 
@@ -39,6 +39,8 @@ This synthesis uses commit histories from all local projects under
 | 2026-03-04 to 2026-03-06 | `game`: flexible match params/grid, bot play, persistent storage, auth/gamertag groundwork (`15864fa1`, `8d346760`, `049425bd`, `72fff5e3`) | Platform evolves from fixed prototype behavior to configurable/flexible implementation. |
 | 2026-03-08 to 2026-03-09 | `game`: Elo/ladder and join/auth reliability (`b3f708b7` -> `c60545b3`); `site`: tutorial/calculator canon pass (`7ca38f2`, `37c7778`, `4cffa4a`); `wiki`: diagram/runbook expansion (`7abafdc` -> `595b6a1`) | Culmination: production virtual tabletop accepts friendly players, supports live games, and documents the system with current operational context. |
 | 2026-04-20 to 2026-04-27 | `game`: v1.0.0 Stable release series. Global AGPLv3 rewrite, high-fidelity video tutorials, deterministic ID hardening, state rehydration, and Go/TS SDK formalization. | Milestone: Phalanx Duel v1.0.0 is officially released. The system is legally, technically, and operationally hardened for global competition. |
+| 2026-05-06 to 2026-05-08 | `game`: v1.2.0 and v1.3.0 semantic event, combat explanation, playability-gate, recovery, and documentation hardening. | The platform moves from stable runtime to explainable, consistently verified play. |
+| 2026-07-13 | `game`: v1.4.0 (`3f11ea8e`) corrected rules semantics, arithmetic provenance, independent combat verification, liveness/replay/knowledge assurance, MCTS, and presentation choreography. | Production now exposes not only deterministic outcomes but the scoped evidence and formulas behind them. Staging is retired in favor of immutable-image promotion and direct production verification. |
 
 ## Notebook -> Implementation Chain
 

@@ -4,45 +4,48 @@ Current maturity snapshot for Phalanx: Duel.
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [CHANGELOG.md](https://github.com/phalanxduel/phalanxduel/blob/main/CHANGELOG.md)
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-04-27
-Status: v1.0.0 Stable (Production)
+Last verified: 2026-07-13
+Status: v1.4.0 Stable (Production)
 
 ## What Works Today
 
 - End-to-end deterministic core loop is playable (deployment, attack, cleanup, reinforcement, draw)
-- Canonical v1.0 rules are implemented in `@phalanxduel/engine` and documented in `docs/RULES.md`
+- Competitive rules spec v3.0 is implemented in `@phalanxduel/engine` and documented in `docs/gameplay/rules.md`
 - Live play modes are available: PvP, spectator watch flow, and bot matches (Easy/Medium)
 - CI guardrails for docs/FSM consistency and schema/rules checks are active
 - Site now includes an official tutorial flow and an expanded battle calculator + unit-test surface for rule education and verification
+- Combat explanations are engine-authored and carry arithmetic provenance through preview, narration, events, replay, and post-match proof
+- Independent assurance covers the declared combat domain, match liveness, replay semantics, and observer-relative knowledge
+- Deterministic MCTS and bot-battle benchmarking support stronger solo play and bounded balance experiments
 
-## Recently Completed (2026-03-08 to 2026-03-09)
+## Recently Completed (v1.4.0, 2026-07-13)
 
-- Ladder and Elo groundwork shipped in the game platform (`elo_snapshots`, ladder service, ladder API routes, stats history).
-- Reliability fixes landed for auth cookie flow, invite-join empty screen behavior, and `/api` proxying in local client development.
-- Site tutorial, homepage progression blocks, and battle calculator logic/tests were aligned to canonical engine behavior.
-- Wiki added a diagram-first architecture index and expanded system, lifecycle, API, ERD, and telemetry visual references.
+- Corrected combat semantics and versioned rules dispatch were aligned across engine, replay, API, and client projections.
+- The combat witness and proof UI shipped across previews, narration, event details, and the game-over screen.
+- Narration, phase, effect, and terminal choreography now use deterministic cue ownership with reduced-motion support.
+- The high-impact combo banner moved to a non-interactive overlay and no longer shifts the battlefield.
+- The production pipeline promotes the tested immutable GHCR image directly; staging is retired.
 
 See full continuity detail: [[Project-Timeline-and-Continuity]]
 
 ## Known Limitations
 
-- Reconnect behavior is not fully implemented for player socket reattachment by
-  `playerId`; reconnect attempts can hit `MATCH_FULL` in current behavior
-- Matches are in-memory; server restarts clear active matches
-- Additional polish and production-hardening tasks remain
+- The browser remains the primary fully supported visual client; native wrappers are experimental.
+- Exhaustive combat evidence is bounded to the declared competitive domain and does not prove balance or optimal strategy.
+- Production is currently a single canonical environment; there is no staging validation tier.
 
-See: [[Known-Limitations]] and [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+See: [[Known-Limitations]] and [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 
 ## Stability Expectations
 
 - Suitable for active development playtesting
 - Protocol and rules are documented and increasingly stable
-- Breaking changes are still possible while the project is pre-release
+- Rules changes require explicit versioning and replay-compatibility decisions
 
 ## Continuity: Decision -> Delivery
 
@@ -56,7 +59,7 @@ See: [[Known-Limitations]] and [TODO.md](https://github.com/phalanxduel/phalanxd
 - Production-validated closure log: [[Resolved-Limitations]]
 - High-level roadmap: [[Roadmap-Now-Next-Later]]
 - Historical continuity timeline: [[Project-Timeline-and-Continuity]]
-- Detailed backlog: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- Detailed backlog: [`backlog/tasks`](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - Rule integrity and docs/FSM checks: [`pnpm rules:check`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
 
 ## How You Can Help Right Now

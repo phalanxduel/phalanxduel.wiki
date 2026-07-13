@@ -4,11 +4,11 @@ How to try Phalanx: Duel quickly as a player or evaluator.
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Tactical Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: players, playtesters, sponsors
-Last verified: 2026-04-07
+Last verified: 2026-07-13
 
 ## Quick Start (Hosted)
 
@@ -33,17 +33,17 @@ Then open `http://localhost:5173` in two tabs.
 1. Player 1 enters a name and clicks **INITIALIZE_MATCH**.
 2. Player 2 enters a name, pastes Match ID, and clicks **JOIN_LINK**.
 3. Both players execute formation deployment until each grid has all 8 battlefield slots filled.
-4. Combat engagement begins and follows the 7-phase deterministic turn loop.
+4. Combat engagement follows the deterministic 8-phase lifecycle, including optional deployment and system transit phases.
 5. Win by Core (LP) depletion, total card neutralization, forfeit, or pass-limit.
 
 Optional warm-up path:
 - Run through the [Tactical Briefing](https://phalanxduel.com/learn/getting-started/) once.
-- Use the [Combat Lab](https://phalanxduel.com/tools/battle-calculator/) in `Canonical v1.0` mode for suit/boundary spot checks.
+- Use the [Combat Lab](https://phalanxduel.com/tools/battle-calculator/) in `Current v1.4.0 Rules` mode for suit/boundary spot checks.
 
 ## What To Expect (Early Phase)
 
 - Core gameplay loop is playable and testable.
-- Rough edges still exist; reconnect behavior is still being hardened.
+- Combat narration, damage proof, reconnect, and persistence are production-hardened; secondary UX and ecosystem work continues.
 - Design/balance is under active iteration.
 
 ## Quick Rules
@@ -54,11 +54,12 @@ Optional warm-up path:
 - Suit boundaries resolve in canonical order: Shield -> Weapon -> Clamp.
 - Pass-limit loss is active at 3 consecutive or 5 total passes by one player.
 
-Read full rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+Read full rules: [gameplay/rules.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 
 Player context:
 - [Tactical Briefing](https://phalanxduel.com/learn/getting-started/)
-- [Rules v1.0 Summary](https://phalanxduel.com/learn/rules/)
+- [Rules v3.0 Summary](https://phalanxduel.com/learn/rules/)
+- [Gameplay Assurance](https://phalanxduel.com/learn/gameplay-assurance/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
 - [Combat Lab](https://phalanxduel.com/tools/battle-calculator/)
 - [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
@@ -67,5 +68,5 @@ Player context:
 ## If Something Breaks
 
 - Check server health (`/health`)
-- Recreate match if server restarted (matches are in-memory)
+- Rejoin with the same persisted player identity if a connection or process restarts
 - File feedback or bug reports: [[Playtest-Feedback-Guide]]

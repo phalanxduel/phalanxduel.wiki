@@ -5,12 +5,12 @@ in active development.
 
 Canonical sources:
 - [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
-- [Canonical rules spec (`docs/RULES.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules spec](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-04-27
-Project status: v1.0.0 Stable (Production)
-Identity: Vector Command v1.2 (Lobby Love Polish)
+Last verified: 2026-07-13
+Project status: v1.4.0 Stable (Production)
+Identity: Vector Command v1.4 (Explainable Combat)
 
 ## What Is Phalanx: Duel?
 
@@ -31,11 +31,13 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 ## Current Gameplay Snapshot
 
-- **Classic v1.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
-- **Cumulative Mode** (Beta) now available for carryover damage testing.
+- **Game v1.4.0 / rules spec v3.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
+- **Damage modes**: Classic resets surviving-card damage; Cumulative preserves it between attacks.
 - **Competitive**: Global Glicko-2 Matchmaking and Public Lobby system (Beta).
 - **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli`) and SDK support.
 - **Observability**: OpenTelemetry native instrumentation across Server and Go Client.
+- **Explainability**: Engine-authored arithmetic witnesses drive previews, narration, events, replay, and post-match proof.
+- **Assurance**: Independent combat checks, liveness properties, replay equivalence, and observer-safe projections qualify correctness claims.
 - **Core win paths**: LP depletion, card depletion, forfeit, and pass-limit.
 
 Read details: [[Project-Status]]
@@ -50,8 +52,7 @@ System and component diagrams: [[System-Context-Diagram]], [[Container-Architect
 ```mermaid
 stateDiagram-v2
     [*] --> StartTurn
-    StartTurn --> DeploymentPhase: system init
-    StartTurn --> AttackPhase: system init
+    StartTurn --> DeploymentPhase: optional deployment
     StartTurn --> AttackPhase: system advance
     DeploymentPhase --> AttackPhase: deploy complete
     AttackPhase --> AttackResolution: attack
@@ -69,7 +70,8 @@ stateDiagram-v2
 
 - [Tactical Briefing](https://phalanxduel.com/learn/getting-started/)
 - [Briefing](https://phalanxduel.com/learn/getting-started/)
-- [Rules v1.0 Summary](https://phalanxduel.com/learn/rules/)
+- [Rules v3.0 Summary](https://phalanxduel.com/learn/rules/)
+- [Gameplay Assurance](https://phalanxduel.com/learn/gameplay-assurance/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
 - [Suits and Strategy](https://phalanxduel.com/suits-strategy/)
 - [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/)
@@ -86,6 +88,7 @@ stateDiagram-v2
 - Want to try the game: [[Play-Now]]
 - Want short role-based onboarding paths: [[Quick-Start-Paths]]
 - Want a technical end-to-end walkthrough (run game + site, rules, APIs, battle calculator internals, extension points): [[Technical-Tutorial]]
+- Want the proof boundary and combat formulas: [[Gameplay-Assurance-and-Combat-Mathematics]]
 - Want historical continuity from early decisions to current execution: [[Project-Timeline-and-Continuity]]
 - Want current production release context (latest 3 + rollup): [[Production-Release-Updates]]
 - Want architecture/process visuals first: [[Diagram-Index]]

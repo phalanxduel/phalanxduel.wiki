@@ -3,7 +3,7 @@
 Task intake process for maintainers and contributors.
 
 Canonical source:
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 Audience: maintainers and contributors
 Last verified: 2026-03-09
 
@@ -41,4 +41,4 @@ Last verified: 2026-03-09
 ## Public-Facing Roadmap Companion
 
 Use [[Roadmap-Now-Next-Later]] for audience-level summary and narrative.
-Use [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md) for engineering detail.
+Use [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks) for engineering detail.

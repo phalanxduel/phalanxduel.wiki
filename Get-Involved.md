@@ -4,7 +4,7 @@ Choose the contribution path that fits your interest and available time.
 
 Canonical sources:
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
 Audience: players, contributors, supporters
 Last verified: 2026-03-09
@@ -62,4 +62,4 @@ See: [[Sponsorship-and-Support]]
 - Tighten docs where first-time users get stuck
 - Add tests around uncovered gameplay edge cases
 
-Current backlog context: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+Current backlog context: [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)

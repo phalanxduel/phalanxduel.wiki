@@ -3,7 +3,7 @@
 Rule mapping discipline and review expectations.
 
 Canonical sources:
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
 - [State machine](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 - [Rules/FSM consistency check](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
@@ -15,7 +15,7 @@ Last verified: 2026-03-09
 
 ## Required Rule Change Procedure
 
-1. Add or update rule ID in `docs/RULES.md`
+1. Add or update the stable rule ID in `docs/gameplay/rules.md` and `docs/gameplay/rule-evidence.json`
 2. If turn/phase semantics changed, update `docs/system/ARCHITECTURE.md` and `engine/src/state-machine.ts`
 3. Add or adjust engine tests for the changed behavior
 4. Run:
@@ -43,7 +43,7 @@ A PR changing rule behavior should be blocked unless:
 
 If the changed rule affects combat or suit/boundary semantics:
 
-1. Update game authority first (`docs/RULES.md`, `engine/src/*`, `engine/tests/*`)
+1. Update game authority first (`docs/gameplay/rules.md`, `engine/src/*`, `engine/tests/*`)
 2. Update site calculator behavior (`assets/js/battle-resolver.js`)
 3. Update site calculator assertions (`assets/js/battle-calculator.qunit.js`)
 4. Run site pipeline and QUnit checks:

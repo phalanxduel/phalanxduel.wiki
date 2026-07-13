@@ -4,18 +4,18 @@ Phalanx: Duel is a two-player deterministic tactical combat game that uses a sta
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
-- [Rules v1.0 summary (site)](https://phalanxduel.com/learn/rules/)
+- [Rules v3.0 summary (site)](https://phalanxduel.com/learn/rules/)
 
 Audience: curious visitors, players, sponsors
-Last verified: 2026-04-27
+Last verified: 2026-07-13
 
-## 🛡️ The Phalanx v1.0 Philosophy
+## 🛡️ The Phalanx v1.4 Philosophy
 
 We stripped away the RNG of traditional card games. In Phalanx, identical inputs produce identical outcomes. Every combat result is hashable, verifiable, and mathematically inevitable. Your victory is a result of tactical positioning and deployment, not a lucky draw.
 
-## ⚔️ Key Features (v1.0)
+## ⚔️ Key Features (v1.4.0)
 
 - **Deterministic Core**: 0% RNG. Every match is reproducible and verifiable.
 - **Cross-Platform Play**: Battle via Web, Go CLI, or experimental Mobile clients.
@@ -23,11 +23,13 @@ We stripped away the RNG of traditional card games. In Phalanx, identical inputs
 - **Cascade Damage**: A unique tactical flow where damage breaches ranks and collapses formations.
 - **Integrated Tutorials**: High-fidelity video briefings (WebM) built directly into the game client.
 - **Observability**: Production-grade telemetry (OTel/LGTM) for every tactical engagement.
+- **Proof of Damage**: Engine-authored arithmetic witnesses explain previews, narration, events, replay, and terminal outcomes.
+- **Assurance**: Independent reference checks and scoped evidence distinguish what is proved from what is observed.
 
 ## 🃏 The Core Loop
 
 1. **Deployment**: Players fill their 4x2 grid, establishing their defensive phalanx and offensive reach.
-2. **Phase Combat**: Every turn follows a strict sequence: StartTurn → Attack → Resolution → Cleanup → Reinforcement → Draw → EndTurn.
+2. **Phase Combat**: Every turn follows StartTurn → optional Deployment → Attack → Resolution → Cleanup → Reinforcement → Draw → EndTurn.
 3. **The Cascade**: Attacks flow front → back. Suits modify kinetic energy (e.g., Diamonds provide armor; Clubs add blunt impact).
 4. **Win Paths**: Matches end by life-point depletion, total deck exhaustion, forfeit, or pass-limit.
 
@@ -42,5 +44,6 @@ We stripped away the RNG of traditional card games. In Phalanx, identical inputs
 - Try it: [[Play-Now]]
 - Understand current maturity: [[Project-Status]]
 - Visual maps first: [[Diagram-Index]]
-- Deep dive into rules: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- Deep dive into rules: [gameplay/rules.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
+- Understand the proof boundary: [[Gameplay-Assurance-and-Combat-Mathematics]]
 - Player context pages: [Briefing](https://phalanxduel.com/learn/getting-started/), [Quick Reference](https://phalanxduel.com/quick-reference/)

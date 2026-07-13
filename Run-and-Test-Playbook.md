@@ -7,7 +7,7 @@ see [[Technical-Tutorial]].
 
 Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
@@ -78,7 +78,7 @@ Optional helper:
 
 ## Rule Change Loop (TDD-first)
 
-1. Update rule in `docs/RULES.md`
+1. Update the rule and stable evidence ID in `docs/gameplay/rules.md`
 2. Update `docs/system/ARCHITECTURE.md` and `engine/src/state-machine.ts` if phase/transition behavior changed
 3. Write failing test first
 4. Implement minimal code

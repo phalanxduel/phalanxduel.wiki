@@ -1,33 +1,33 @@
 # Roadmap: Now / Next / Later
 
-High-level roadmap for audience visibility in the v1.0.0 Era.
+High-level roadmap following the v1.4.0 production release.
 
 Canonical sources:
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [FUTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/FUTURE.md)
 - [CHANGELOG.md](https://github.com/phalanxduel/phalanxduel/blob/main/CHANGELOG.md)
 
 Audience: players, contributors, sponsors
-Last verified: 2026-04-27
+Last verified: 2026-07-13
 
-## 🏆 v1.0.0 Milestone (Achieved)
+## 🏆 v1.4.0 Milestone (Live)
 
-- **Deterministic Core**: Fully verified 0% RNG engine.
+- **Explainable Core**: Deterministic combat now carries engine-authored arithmetic provenance.
 - **Matchmaking**: Glicko-2 ratings and public lobbies are live.
-- **Tutorials**: High-fidelity video briefings integrated into the client.
+- **Scientific Assurance**: Independent combat checks, replay/liveness properties, mutation resistance, and observer-safe projections.
 - **Persistence**: State rehydration and reconnect are production-hardened.
 - **Licensing**: Formalized under AGPLv3/CC.
 
-## 🚀 Now (v1.1 Stabilization)
+## 🚀 Now (Post-v1.4 Validation)
 
-- **UI Hardening**: Improved deterministic ID traceability for better automation and accessibility.
-- **Observability**: Gameplay telemetry and root-span correlation for deep-match analysis.
-- **Ecosystem**: Maintaining official Go and TypeScript SDKs for bot developers.
+- **Balance Evidence**: Expand reproducible MCTS and bot-versus-bot experiments with explicit uncertainty.
+- **Accessibility**: Continue responsive, reduced-motion, keyboard, and screen-reader refinement.
+- **Documentation Fidelity**: Keep the game, public site, and wiki synchronized to versioned authority.
 
 ## 📡 Next (Ecosystem Expansion)
 
 - **Native Mobile**: Hardening the SwiftUI/Android wrappers for "play-anywhere" capability.
-- **Advanced Bots**: Implementation of strategic heuristics beyond current basic AI.
+- **Bot Research**: Compare bounded deterministic search profiles and publish evidence without claiming optimality.
 - **Tournament Mode**: Support for structured, multi-stage competitive events with bracket rehydration.
 
 ## 🌌 Later (The Horizon)

@@ -3,7 +3,7 @@
 How supporters can help accelerate Phalanx: Duel in its early development phase.
 
 Canonical sources:
-- [Roadmap backlog (`TODO.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Roadmap backlog](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Deploy script (`deploy-fly.sh`)](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 Audience: sponsors, supporters, collaborators
 Last verified: 2026-03-09
@@ -28,7 +28,7 @@ project's ability to:
 ## Transparency Commitments
 
 - Public roadmap framing: [[Roadmap-Now-Next-Later]]
-- Detailed backlog and priorities: [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- Detailed backlog and priorities: [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - Clear known limitations: [[Known-Limitations]]
 
 ## Ways To Support

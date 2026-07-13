@@ -3,7 +3,7 @@
 Task lifecycle used by maintainers for roadmap alignment and throughput.
 
 Canonical source:
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 Audience: maintainers and contributors
 Last verified: 2026-03-09
 

@@ -4,10 +4,10 @@ Previously blocking limitations that are now validated in production.
 
 Canonical sources:
 - [Game repository (`phalanxduel/phalanxduel`)](https://github.com/phalanxduel/phalanxduel)
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Status page (`phalanxduel.com/status/`)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-03-10
+Last verified: 2026-07-13
 
 ## Validation Rule
 
@@ -24,9 +24,15 @@ Last verified: 2026-03-10
 | QA simulation skip behavior around deployment/reinforcement flows | `c777e4bd` | Validated in `v0.2.4-rev.2` and later |
 | Reconnect behavior by persisted player identity | `TASK-120`, `TASK-157` | Validated in `v1.0.0` stable release |
 | Match persistence (In-memory cleared on restart) | `TASK-130`, Ledger Persistence | Validated in `v1.0.0` with state rehydration |
+| Combat-rule drift across implementation, prose, replay, and clients | `TASK-249`, `TASK-250`, `211d3657` | Validated in production `v1.4.0` with rules spec v3.0 |
+| Combat results lacked independently checkable arithmetic provenance | `a8505592`, `6a664966`, `287a556f` | Validated in production `v1.4.0` previews, narration, events, replay, and post-match proof |
+| Match liveness and replay semantics lacked explicit evidence | `bec9e5cd` | Validated by the v1.4.0 trust gates and production release pipeline |
+| Player/bot/spectator projections could not state noninterference evidence | `44aba985` | Observer-safe knowledge checks shipped in `v1.4.0` |
+| Narration, effects, phase changes, and game-over could overlap | `69811aed` | Deterministic presentation ownership shipped in `v1.4.0` |
+| High-impact combo feedback shifted the game board | `d473e143` | Layout-stable overlay shipped in `v1.4.0` |
 
 ## Still Active
 
-- None (High Priority). Platform has reached v1.0 stability.
+- No currently documented production-blocking limitation. See the scoped non-claims in [[Known-Limitations]].
 
 See: [[Known-Limitations]]

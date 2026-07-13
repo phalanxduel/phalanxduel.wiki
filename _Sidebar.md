@@ -8,6 +8,7 @@
 - [[Quick-Start-Paths]]
 - [[Diagram-Index]]
 - [[Technical-Tutorial]]
+- [[Gameplay-Assurance-and-Combat-Mathematics]]
 - [[State-Machine-Diagram]]
 - [[Project-Status]]
 - [[Production-Release-Updates]]

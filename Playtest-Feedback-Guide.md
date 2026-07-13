@@ -4,8 +4,8 @@ How to provide useful feedback for gameplay, balance, and UX during early
 project phases.
 
 Canonical sources:
-- [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md)
-- [TODO.md](https://github.com/phalanxduel/phalanxduel/blob/main/TODO.md)
+- [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
+- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
 - [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
@@ -25,7 +25,7 @@ Include:
 - Match setup (hosted/local, browser, timestamp, mode: PvP/Bot/Spectator)
 - Steps to reproduce (numbered and exact)
 - Expected vs actual behavior
-- Rule references when relevant (section numbers from `docs/RULES.md`)
+- Rule references when relevant (stable `PD-RULE-*` identifiers from `docs/gameplay/rules.md`)
 - Screenshots or console/network snippets if available
 
 ## Playtest Report Template

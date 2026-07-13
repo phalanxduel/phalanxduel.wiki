@@ -8,7 +8,7 @@ Canonical sources:
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Server WS handlers (`server/src/app.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 Audience: developers, technical evaluators, sponsors
-Last verified: 2026-03-10
+Last verified: 2026-07-13
 
 ## Start With Diagrams
 
@@ -30,17 +30,16 @@ Last verified: 2026-03-10
 
 ## North Star Status Labels (Owner: Mike)
 
-- `stable`: deterministic core loop, canonical rules/spec mapping, baseline WS contracts
-- `in flux`: reconnect by persisted player identity, durability/recovery polish
-- `experimental`: ladder/ranking expansion patterns beyond current validated baseline
+- `stable`: deterministic core loop, canonical rules/spec mapping, WS contracts, persisted-identity reconnect, ledger recovery, replay integrity, and calculation provenance
+- `experimental`: native clients, custom geometries, tournament formats, and population-wide balance claims
 
 ## Runtime Flow
 
 1. Client sends intent over WebSocket
 2. Server validates action against current state
 3. Engine computes next state (or rejects)
-4. Server records transition context and emits telemetry
-5. Server broadcasts filtered state to players/spectators
+4. Server verifies and records transition context, arithmetic provenance, replay evidence, and telemetry
+5. Server broadcasts observer-safe projections to players and delayed spectators
 
 ## Protocol at a Glance
 
@@ -61,8 +60,7 @@ Server -> Client messages include:
 
 ## Current Caveat
 
-Reconnect by persisted player identity is still limited in the current runtime
-join path.
+Raw `GameState` is internal authority. Clients, competitive bots, and spectators consume role-specific projections; custom clients must not assume access to hidden state.
 
 See: [[Known-Limitations]]
 
@@ -71,5 +69,5 @@ See: [[Known-Limitations]]
 - Full architecture details: [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
 - Site/runtime state flow: [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - Contract schema source: [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
-- Rules and rules/FSM consistency check: [RULES.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/RULES.md), [`verify-doc-fsm-consistency.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/ci/verify-doc-fsm-consistency.ts)
+- Rules and evidence checks: [gameplay/rules.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md), [Gameplay Assurance Charter](https://github.com/phalanxduel/phalanxduel/blob/main/docs/reference/gameplay-assurance.md)
 - API-first technical guide: [[Technical-Tutorial]]
