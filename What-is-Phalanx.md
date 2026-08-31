@@ -9,13 +9,28 @@ Canonical sources:
 - [Rules v3.0 summary (site)](https://phalanxduel.com/learn/rules/)
 
 Audience: curious visitors, players, sponsors
-Last verified: 2026-07-13
+Last verified: 2026-08-31
 
-## 🛡️ The Phalanx v1.4 Philosophy
+## 🛡️ The Phalanx v1.5 Philosophy
 
 We stripped away the RNG of traditional card games. In Phalanx, identical inputs produce identical outcomes. Every combat result is hashable, verifiable, and mathematically inevitable. Your victory is a result of tactical positioning and deployment, not a lucky draw.
 
-## ⚔️ Key Features (v1.4.0)
+## From Notebook to System
+
+The game began as a physical design exercise at Camp Tesomas in July 2022:
+standard playing cards supplied the components, while a notebook captured the
+formation, suit roles, and damage-chain ideas. Tabletop play made the rules
+concrete. A Ruby implementation followed, providing the first executable
+model. The current TypeScript engine preserves that tactical core while adding
+server authority, replayable state, explainable combat, and clients that can
+observe or play the same deterministic match.
+
+This history matters to the architecture: the digital system is not a separate
+game layered on top of the original idea. It is the latest testable expression
+of the same formation-first design. See [[Project-Timeline-and-Continuity]] for
+the dated artifact trail.
+
+## ⚔️ Key Features (v1.5.0)
 
 - **Deterministic Core**: 0% RNG. Every match is reproducible and verifiable.
 - **Cross-Platform Play**: Battle via Web, Go CLI, or experimental Mobile clients.

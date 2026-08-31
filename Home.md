@@ -8,9 +8,9 @@ Canonical sources:
 - [Canonical rules spec](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-07-13
-Project status: v1.4.0 Stable (Production)
-Identity: Vector Command v1.4 (Explainable Combat)
+Last verified: 2026-08-31
+Project status: v1.5.0 Stable (Production)
+Identity: Vector Command v1.5 (Explainable Combat)
 
 ## What Is Phalanx: Duel?
 
@@ -20,7 +20,25 @@ cards, deterministic rules, and a server-authoritative multiplayer engine.
 Start here: [[What-is-Phalanx]]
 Technical deep dive: [[Technical-Tutorial]]
 
-## Continuity Snapshot (2022-07-09 -> 2026-03-09)
+## The Project Story
+
+Phalanx: Duel is a small tabletop idea that grew by successive acts of
+clarification. In July 2022, a rainy week at Camp Tesomas turned a standard
+deck, a notebook, and a desire for tactical play into the first formation
+sketches. Friendly tabletop matches pressure-tested those rules. The project
+was first called Panoplia, then renamed Phalanx as its identity and language
+settled.
+
+The next step was translation: a hand-written Ruby implementation made the
+combat model executable and testable. The modern TypeScript/server-authoritative
+line then turned that rules experiment into a cross-platform virtual tabletop,
+with a web client, bot play, a Go CLI, persistent matches, replay evidence, and
+OpenTelemetry diagnostics. The site preserves the notebook and player-facing
+story; this wiki explains how the resulting system is built and operated.
+
+Follow the full continuity record: [[Project-Timeline-and-Continuity]].
+
+## Continuity Snapshot (2022-07-09 -> 2026-08-31)
 
 - The project began with Camp Tesomas notebook prototypes and friendly tabletop matches in July 2022.
 - A hand-written Ruby implementation proved the notebook concepts in code before the modern rebuild era.
@@ -31,7 +49,7 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 ## Current Gameplay Snapshot
 
-- **Game v1.4.0 / rules spec v3.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
+- **Game v1.5.0 / rules spec v3.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
 - **Damage modes**: Classic resets surviving-card damage; Cumulative preserves it between attacks.
 - **Competitive**: Global Glicko-2 Matchmaking and Public Lobby system (Beta).
 - **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli`) and SDK support.
@@ -39,6 +57,7 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 - **Explainability**: Engine-authored arithmetic witnesses drive previews, narration, events, replay, and post-match proof.
 - **Assurance**: Independent combat checks, liveness properties, replay equivalence, and observer-safe projections qualify correctness claims.
 - **Core win paths**: LP depletion, card depletion, forfeit, and pass-limit.
+- **Current story**: the 2022 notebook and tabletop prototype remain the design source; the current runtime is its deterministic, explainable, observable implementation.
 
 Read details: [[Project-Status]]
 

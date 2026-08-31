@@ -10,7 +10,7 @@ Canonical sources:
 - [Site history page (`/history/`)](https://phalanxduel.com/history/)
 - [Site design journey (`/history/notebook/`)](https://phalanxduel.com/history/notebook/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-07-13
+Last verified: 2026-08-31
 
 ## Scope
 
@@ -41,6 +41,7 @@ This synthesis uses commit histories from all local projects under
 | 2026-04-20 to 2026-04-27 | `game`: v1.0.0 Stable release series. Global AGPLv3 rewrite, high-fidelity video tutorials, deterministic ID hardening, state rehydration, and Go/TS SDK formalization. | Milestone: Phalanx Duel v1.0.0 is officially released. The system is legally, technically, and operationally hardened for global competition. |
 | 2026-05-06 to 2026-05-08 | `game`: v1.2.0 and v1.3.0 semantic event, combat explanation, playability-gate, recovery, and documentation hardening. | The platform moves from stable runtime to explainable, consistently verified play. |
 | 2026-07-13 | `game`: v1.4.0 (`3f11ea8e`) corrected rules semantics, arithmetic provenance, independent combat verification, liveness/replay/knowledge assurance, MCTS, and presentation choreography. | Production now exposes not only deterministic outcomes but the scoped evidence and formulas behind them. Staging is retired in favor of immutable-image promotion and direct production verification. |
+| 2026-07-22 to 2026-08-31 | `game`: v1.5.0 maintenance and presentation line; local playthrough capture now records the narrated match through the visible game-over report. | The project’s historical and technical story is ready to be demonstrated end-to-end: notebook origin, executable rules, authoritative match, explainable terminal result, and verifiable artifacts. |
 
 ## Notebook -> Implementation Chain
 
