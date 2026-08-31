@@ -6,11 +6,11 @@ Canonical sources:
 - [Roadmap backlog](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Deploy script (`deploy-fly.sh`)](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 Audience: sponsors, supporters, collaborators
-Last verified: 2026-03-09
+Last verified: 2026-08-31
 
 ## Why Support Matters Right Now
 
-Phalanx: Duel is in pre-alpha active development. Sponsorship directly increases the
+Phalanx: Duel is in active development. Sponsorship directly increases the
 project's ability to:
 
 - deliver reliability improvements faster
@@ -33,7 +33,9 @@ project's ability to:
 
 ## Ways To Support
 
-- Financial sponsorship
+- [GitHub Sponsors](https://github.com/sponsors/just3ws)
+- [Buy Me a Coffee](https://buymeacoffee.com/just3ws)
+- Financial sponsorship or a small contribution toward hosting
 - Playtest participation and structured feedback
 - Documentation and developer-experience contributions
 - Community amplification (sharing and introducing contributors)
@@ -43,6 +45,13 @@ project's ability to:
 - GitHub: [phalanxduel/phalanxduel](https://github.com/phalanxduel/phalanxduel)
 - Contact form: [just3ws.com/contact](https://www.just3ws.com/contact/)
 - Direct email: [mike@just3ws.com](mailto:mike@just3ws.com)
+
+## The Maintainer Is Available for Hire
+
+Mike Hall is available for Principal and Staff engineering work in legacy
+modernization, distributed systems, platform resilience, OpenTelemetry, and
+AI/MCP tooling. See the [Principal resume](https://www.just3ws.com/resumes/mike-hall-principal-software-engineer/)
+or [advisory engagements](https://www.just3ws.com/engagements/).
 
 ## Also See
 

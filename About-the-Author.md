@@ -7,12 +7,15 @@ Reference sources:
 - [just3ws.github.io/contact](https://www.just3ws.com/contact/)
 - [just3ws.github.io profile data](https://github.com/just3ws/just3ws.github.io/blob/main/_data/resume/profile.yml)
 Audience: community, sponsors, contributors
-Last verified: 2026-02-19
+Last verified: 2026-08-31
 
 ## Mike Hall
 
-Mike Hall is a staff software engineer focused on building durable systems,
-clear operational workflows, and documentation that respects reader context.
+Mike Hall is a Principal Software Engineer and Systems Architect focused on
+legacy modernization, distributed systems, platform resilience, OpenTelemetry,
+and privacy-conscious AI/MCP tooling. He is available for hire for Principal
+and Staff engineering, architecture, modernization, and technical enablement
+work.
 
 ## Operating Principles
 
@@ -34,3 +37,5 @@ Phalanx: Duel is being developed with an emphasis on:
 - Contact: [just3ws.com/contact](https://www.just3ws.com/contact/)
 - GitHub: [github.com/just3ws](https://github.com/just3ws)
 - LinkedIn: [linkedin.com/in/just3ws](https://www.linkedin.com/in/just3ws/)
+- Principal resume: [mike-hall-principal-software-engineer](https://www.just3ws.com/resumes/mike-hall-principal-software-engineer/)
+- Advisory engagements: [just3ws.com/engagements](https://www.just3ws.com/engagements/)

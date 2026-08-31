@@ -9,8 +9,8 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-07-13
-Status: v1.4.0 Stable (Production)
+Last verified: 2026-08-31
+Status: v1.5.0 Stable (Production)
 
 ## What Works Today
 
@@ -23,13 +23,13 @@ Status: v1.4.0 Stable (Production)
 - Independent assurance covers the declared combat domain, match liveness, replay semantics, and observer-relative knowledge
 - Deterministic MCTS and bot-battle benchmarking support stronger solo play and bounded balance experiments
 
-## Recently Completed (v1.4.0, 2026-07-13)
+## Recently Completed (v1.5.0, 2026-08-31)
 
 - Corrected combat semantics and versioned rules dispatch were aligned across engine, replay, API, and client projections.
 - The combat witness and proof UI shipped across previews, narration, event details, and the game-over screen.
 - Narration, phase, effect, and terminal choreography now use deterministic cue ownership with reduced-motion support.
 - The high-impact combo banner moved to a non-interactive overlay and no longer shifts the battlefield.
-- The production pipeline promotes the tested immutable GHCR image directly; staging is retired.
+- Production is the deployed environment; staging is retired. The current pipeline uses source-based Fly deployment after CI/build verification.
 
 See full continuity detail: [[Project-Timeline-and-Continuity]]
 
