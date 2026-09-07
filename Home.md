@@ -8,7 +8,7 @@ Canonical sources:
 - [Canonical rules spec](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-08-31
+Last verified: 2026-09-07
 Project status: v1.5.0 Stable (Production)
 Identity: Vector Command v1.5 (Explainable Combat)
 

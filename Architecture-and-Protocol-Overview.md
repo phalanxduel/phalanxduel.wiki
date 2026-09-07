@@ -3,12 +3,13 @@
 High-level technical map for developers and evaluators.
 
 Canonical sources:
-- [ARCHITECTURE.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/ARCHITECTURE.md)
-- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
+- [FULL_STACK.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/architecture/FULL_STACK.md)
+- [Architecture Principles](https://github.com/phalanxduel/phalanxduel/blob/main/docs/architecture/principles.md)
+- [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/architecture/site-flow.md)
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Server WS handlers (`server/src/app.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 Audience: developers, technical evaluators, sponsors
-Last verified: 2026-07-13
+Last verified: 2026-09-07
 
 ## Start With Diagrams
 

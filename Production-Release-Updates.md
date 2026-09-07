@@ -20,6 +20,18 @@ Last verified: 2026-07-13
 
 ## Latest 3 Production Releases (Detailed)
 
+### 2026-09-07 - `v1.5.0`
+
+Production evidence:
+
+- Replay / Historical Rewatch schema serialization and unredacted action log recovery (fast-json-stringify tuple normalization)
+- Canonical Full Stack Architecture & Operational Blueprint (`docs/architecture/FULL_STACK.md`)
+- Tournament operations suite: live network top (`bin/phx-tournament-top`), LAN diagnostics with firewall auditing (`bin/phx-tournament-check`), and Tournament Runbook (`docs/ops/TOURNAMENT_RUNBOOK.md`)
+- Live runtime & analytics terminal monitor (`bin/phx-top` / `pnpm top`) and multi-repo cinematic Gource visualization runner (`bin/phx-gource`)
+- macOS SwiftBar pulse integration (`phalanxduel-pulse`) with live telemetry
+- Cleaned root clutter: relocated historical Godot prototypes and experiments under local gitignored `artifacts/` (-168k lines / 60MB)
+- Automated playthrough matrix verification (12/12) and 24/24 database isolation assertions
+
 ### 2026-07-13 - `v1.4.0` (`3f11ea8e`)
 
 Production evidence:
@@ -39,18 +51,13 @@ Production evidence:
 - Formal playability gate for UI and engine changes
 - Recovery, workspace, documentation, and container-build hardening
 
-### 2026-05-06 - `v1.2.0`
-
-- Semantic event normalization and cause tags
-- Atmospheric cinematic UI
-- CI and workspace hardening
-
 ## Mainline Since Latest Release
 
 No unreleased gameplay claim is listed here. Backlog-only bookkeeping after the release tag does not change the deployed artifact.
 
 ## Historical Rollup (Superseded Detailed Entries)
 
+- 2026-05-06: `v1.2.0` added semantic event normalization, cause tags, atmospheric cinematic UI, and CI hardening.
 - 2026-02-21 to 2026-03-08: `v0.2.3` through `v0.3.0` established production
   deploy cadence and stabilized runtime boot/deploy behavior.
 - 2026-04-15 to 2026-04-28: `v1.0.0` and `v1.1.0` established the stable product, REST/SDK automation, CLI, and visual signal model.
