@@ -9,6 +9,11 @@ Canonical sources:
 Audience: developers, reviewers, technical evaluators
 Last verified: 2026-03-09
 
+## Player, Partner & Investor Overviews
+
+- [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) — Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop) and **Platform & Investor Overview** (multi-surface ecosystem, cryptographic anti-cheat moat, AI/MCP arena, horizontal scaling economics)
+- [Audience Diagrams Source (`AUDIENCE_DIAGRAMS.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md) — Canonical Mermaid source in the game repository
+
 ## Runtime and Rules
 
 - [[System-Context-Diagram]]
