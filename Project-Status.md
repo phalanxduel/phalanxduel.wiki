@@ -9,14 +9,16 @@ Canonical sources:
 - [SITE_FLOW.md](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/SITE_FLOW.md)
 - [Status page (site)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors
-Last verified: 2026-09-07
+Last verified: 2026-11-21
 Status: v1.5.0 Stable (Production)
 
 ## What Works Today
 
 - End-to-end deterministic core loop is playable (deployment, attack, cleanup, reinforcement, draw)
 - Competitive rules spec v3.0 is implemented in `@phalanxduel/engine` and documented in `docs/gameplay/rules.md`
-- Live play modes are available: PvP, spectator watch flow, and bot matches (Easy/Medium)
+- Live play modes are available: PvP, spectator watch flow, local LAN tournaments, and 8 bot tiers (`scout` through `champion` MCTS)
+- Curated Groma C4 architecture maps (`groma/`) and Graphify knowledge graph (`graphify-out/`) are verified in CI alongside 2,355,388 exhaustive combat reference proofs
+- Automated tutorial production harness (`scripts/tutorials/`) maps 22 mixed 9:16 Shorts and 16:9 Long-Form episodes paired with `phalanxduel.com/learn/` and `media-pipeline` staging
 - CI guardrails for docs/FSM consistency and schema/rules checks are active
 - Site now includes an official tutorial flow and an expanded battle calculator + unit-test surface for rule education and verification
 - Combat explanations are engine-authored and carry arithmetic provenance through preview, narration, events, replay, and post-match proof

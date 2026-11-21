@@ -8,7 +8,7 @@ Canonical sources:
 - [Canonical rules spec](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-09-07
+Last verified: 2026-11-21
 Project status: v1.5.0 Stable (Production)
 Identity: Vector Command v1.5 (Explainable Combat)
 
@@ -54,6 +54,8 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 - **Competitive**: Global Glicko-2 Matchmaking and Public Lobby system (Beta).
 - **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli`) and SDK support.
 - **Observability**: OpenTelemetry native instrumentation across Server and Go Client.
+- **Architecture Maps**: Curated Groma C4 architecture ([`groma/index.md`](https://github.com/phalanxduel/phalanxduel/blob/main/groma/index.md)) and Graphify knowledge graph ([`graphify-out/GRAPH_REPORT.md`](https://github.com/phalanxduel/phalanxduel/blob/main/graphify-out/GRAPH_REPORT.md)).
+- **Local Tournaments & Tutorials**: LAN tournament pre-flight & operator runbook (`pnpm tournament:ports`, [`TOURNAMENT_RUNBOOK.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ops/TOURNAMENT_RUNBOOK.md)) plus a 6-season / 22-episode automated tutorial series ([`scripts/tutorials/manifest.json`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/tutorials/manifest.json)) paired with `phalanxduel.com/learn/`.
 - **Explainability**: Engine-authored arithmetic witnesses drive previews, narration, events, replay, and post-match proof.
 - **Assurance**: Independent combat checks, liveness properties, replay equivalence, and observer-safe projections qualify correctness claims.
 - **Core win paths**: LP depletion, card depletion, forfeit, and pass-limit.
