@@ -6,7 +6,9 @@ Canonical sources:
 - [`server/src/app.ts` REST & WebSocket handlers](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 - [`server/src/match.ts` create/join/watch](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
 Audience: developers and protocol implementers
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
 ## Mermaid (Discovery, Create, Join & Watch Bootstrap)
 

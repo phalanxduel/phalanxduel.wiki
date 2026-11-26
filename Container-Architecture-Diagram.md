@@ -9,7 +9,9 @@ Canonical sources:
 - [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 - [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/)
 Audience: developers and maintainers
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
 ## Mermaid (C4-style Container View)
 

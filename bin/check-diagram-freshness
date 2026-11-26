@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Check version alignment and reconfirmation dates across wiki diagram pages.
+
+Usage:
+  ./bin/check-diagram-freshness [--version vX.Y.Z] [--warn-days 14] [--today YYYY-MM-DD]
+
+Exit codes:
+  0  All diagrams are fresh and version-aligned (may include EXPIRING_SOON warnings)
+  1  One or more diagrams are missing metadata, expired, or version-drifted
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+
+WIKI_DIR = Path(__file__).resolve().parent.parent
+GAME_PKG = WIKI_DIR.parent / "game" / "package.json"
+
+META_PATTERNS = {
+    "version": re.compile(r"^Applies to version:\s*(.+?)\s*$", re.MULTILINE),
+    "verified": re.compile(r"^Last verified:\s*(\d{4}-\d{2}-\d{2})\s*$", re.MULTILINE),
+    "reconfirm": re.compile(r"^Reconfirm by:\s*(\d{4}-\d{2}-\d{2})\s*$", re.MULTILINE),
+}
+
+
+def discover_diagrams(wiki_dir: Path) -> list[Path]:
+    pages = sorted(
+        p
+        for p in wiki_dir.glob("*.md")
+        if "Diagram" in p.name or p.name == "Database-ERD.md"
+    )
+    return pages
+
+
+def detect_expected_version(explicit: str | None) -> str | None:
+    if explicit:
+        return explicit if explicit.startswith("v") else f"v{explicit}"
+    if GAME_PKG.is_file():
+        data = json.loads(GAME_PKG.read_text(encoding="utf-8"))
+        ver = data.get("version")
+        if ver:
+            return f"v{ver}"
+    return None
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Audit wiki diagram freshness and version alignment.")
+    parser.add_argument("--version", help="Expected release version (default: ../game/package.json)")
+    parser.add_argument("--warn-days", type=int, default=14, help="Warn if expiring within N days (default: 14)")
+    parser.add_argument("--today", help="Override today's date (YYYY-MM-DD) for testing")
+    args = parser.parse_args()
+
+    today = dt.date.fromisoformat(args.today) if args.today else dt.date.today()
+    expected_version = detect_expected_version(args.version)
+    pages = discover_diagrams(WIKI_DIR)
+
+    if not pages:
+        print("No diagram pages found.", file=sys.stderr)
+        return 1
+
+    header = f"{'DIAGRAM':<38} {'VERSION':<10} {'VERIFIED':<12} {'RECONFIRM':<12} {'STATUS'}"
+    print(f"Checking {len(pages)} wiki diagram pages (today={today}, target={expected_version or 'any'})")
+    print(header)
+    print("-" * len(header))
+
+    failures = 0
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        ver_m = META_PATTERNS["version"].search(text)
+        verif_m = META_PATTERNS["verified"].search(text)
+        reconf_m = META_PATTERNS["reconfirm"].search(text)
+
+        ver = ver_m.group(1) if ver_m else "-"
+        verif = verif_m.group(1) if verif_m else "-"
+        reconf = reconf_m.group(1) if reconf_m else "-"
+
+        issues: list[str] = []
+        if not (ver_m and verif_m and reconf_m):
+            issues.append("MISSING_META")
+        else:
+            reconf_date = dt.date.fromisoformat(reconf)
+            days_left = (reconf_date - today).days
+            if expected_version and ver != expected_version:
+                issues.append(f"VERSION_DRIFT({ver}!={expected_version})")
+            if days_left < 0:
+                issues.append(f"EXPIRED({abs(days_left)}d)")
+            elif days_left <= args.warn_days:
+                issues.append(f"EXPIRING_SOON({days_left}d)")
+
+        hard_fail = any(
+            i.startswith(("MISSING_META", "VERSION_DRIFT", "EXPIRED")) for i in issues
+        )
+        if hard_fail:
+            failures += 1
+
+        status = ", ".join(issues) if issues else "FRESH"
+        print(f"{page.name:<38} {ver:<10} {verif:<12} {reconf:<12} {status}")
+
+    print("-" * len(header))
+    if failures:
+        print(f"FAIL: {failures}/{len(pages)} diagram(s) require reconfirmation or version update.")
+        return 1
+    print(f"OK: {len(pages)}/{len(pages)} diagrams are fresh and aligned.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

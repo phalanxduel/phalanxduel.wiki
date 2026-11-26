@@ -7,7 +7,9 @@ Canonical sources:
 - [`client/src/instrument.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/client/src/instrument.ts)
 - [`docs/system/TECHNOLOGY_AND_OBSERVABILITY_CATALOG.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/TECHNOLOGY_AND_OBSERVABILITY_CATALOG.md)
 Audience: maintainers, platform contributors
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
 ## Mermaid (Runtime Telemetry Paths)
 

@@ -1,20 +1,28 @@
 # Intake Lifecycle Diagram
 
-Task lifecycle used by maintainers for roadmap alignment and throughput.
+Task lifecycle used by maintainers and agents for roadmap alignment, triage, and throughput.
 
-Canonical source:
-- [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
+Canonical sources:
+- [`backlog/tasks`](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
+- [`docs/agents/triage-labels.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/agents/triage-labels.md)
+- [`docs/agents/backlog-best-practices.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/agents/backlog-best-practices.md)
+
 Audience: maintainers and contributors
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
-## Mermaid (Issue Lifecycle)
+## Mermaid (Issue & Backlog Lifecycle)
 
 ```mermaid
 flowchart LR
-    A[intake] --> B[ready]
-    B --> C[in progress]
-    C --> D[in review]
-    D --> E[done]
+    A[needs-triage / intake] --> B[ready-for-agent or ready-for-human]
+    A -->|clarification needed| N[needs-info]
+    N --> A
+    A -->|out of scope| W[wontfix]
+    B --> C[In Progress]
+    C --> D[In Review / Verification]
+    D --> E[Done]
     D -->|changes requested| C
     B -->|retriage| A
 ```

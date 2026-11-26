@@ -7,7 +7,9 @@ Canonical sources:
 - [`server/src/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/ladder.ts)
 - [Interactive 21-Table Drizzle ERD (`phalanxduel.com/library/`)](https://phalanxduel.com/library/)
 Audience: developers, maintainers, data reviewers
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
 ## Mermaid ERD (Postgres via Drizzle)
 

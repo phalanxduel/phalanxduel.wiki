@@ -1,50 +1,58 @@
 # Runtime Sequence Diagram
 
-Canonical request-to-state-update runtime sequence for the multiplayer engine.
+Canonical request-to-state-update runtime sequence for the multiplayer engine (WebSocket and REST action paths).
 
 Canonical sources:
 - [`server/src/app.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 - [`server/src/match.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
+- [`server/src/match-actor.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match-actor.ts)
 - [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
-- [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
+
 Audience: developers and protocol reviewers
+Applies to version: v1.6.0
 Last verified: 2026-11-26
+Reconfirm by: 2027-02-24
 
 ## Mermaid (Server-Authoritative Action Loop)
 
 ```mermaid
 sequenceDiagram
     autonumber
-    participant C as Client
-    participant S as WS Server
-    participant M as MatchManager
+    participant C as Client (Web / CLI / SwiftUI / MCP)
+    participant S as Fastify WS / REST
+    participant M as LocalMatchManager + MatchActor
     participant E as Engine
+    participant DB as PostgresLedgerStore + EventBus
 
-    C->>S: send createMatch or joinMatch
+    C->>S: createMatch / joinMatch (WS or REST)
     S->>M: createMatch or joinMatch
-    M-->>S: match metadata
-    S-->>C: matchCreated or matchJoined
-    S-->>C: gameState
+    M-->>S: match metadata + playerSecret
+    S-->>C: matchCreated / matchJoined + redacted gameState
 
     loop turn loop
-        C->>S: send action payload
-        S->>M: handleAction
+        C->>S: action payload (/ws or POST /api/matches/:id/action)
+        S->>M: handleAction (authorized via JWT or playerSecret)
         M->>E: validateAction and applyAction
-        E-->>M: postState and transition trace
-        M-->>S: filtered state for each connection
-        S-->>C: gameState or actionError
+        E-->>M: postState + transition trace + canonical hashes
+        M->>DB: append action & state snapshot + publish update
+        M-->>S: Fog-of-War projected state per viewer
+        S-->>C: gameState (or actionError)
     end
 
-    opt disconnect path
+    opt disconnect & reconnect path
         C-xS: socket closed
         S->>M: handleDisconnect
-        M-->>S: player marked disconnected
-        S-->>C: opponentDisconnected
+        M-->>S: player marked disconnected (reconnect window open)
+        S-->>C: opponentDisconnected (to opponent)
+        C->>S: rejoinMatch (matchId, playerId, playerSecret)
+        S->>M: rejoinMatch
+        M-->>S: reattach socket + replay latest projected gameState
+        S-->>C: matchJoined + gameState
     end
 ```
 
 ## Related References
 
 - Phase graph: [[State-Machine-Diagram]]
-- Current reconnect caveat: [[Known-Limitations]]
+- Bootstrap handshake: [[Match-Bootstrap-Sequence-Diagram]]
 - API and protocol details: [[Architecture-and-Protocol-Overview]]
