@@ -25,7 +25,15 @@ Status: v1.6.0 Stable (Production)
 - Independent assurance covers the declared combat domain, match liveness, replay semantics, and observer-relative knowledge
 - Deterministic MCTS and bot-battle benchmarking support stronger solo play and bounded balance experiments
 
-## Recently Completed (v1.5.0, 2026-08-31)
+## Recently Completed (v1.6.0, 2026-11-26)
+
+- Adversarial MCTS v2 bot (perspective-flipping UCB1 + 40-ply rollouts; 66% win rate vs Heuristic, 90% Champion vs Soldier) and `sp-mcts` Global Ladder category.
+- Arena polish: 0px-shift locked grid (`minmax(0, 1fr)`), portrait playing-card aspect ratio scaling across laptop/1080p/1440p/4K, inline `PASS`/`SKIP`, `AttackForecastBanner`, Broadcast Spectator mode, and `RewatchGameFrame` layout fixes.
+- Plain HTTP LAN tournament play support (gating Helmet `upgradeInsecureRequests`/`hsts`/`COOP` to TLS production/staging) and Go `duel-cli` v1.6.0 (`-name`, `-join`, `bot-mcts`).
+- Published the Interactive Groma C4 Architecture Map (`phalanxduel.com/library/architecture/`) and 33-episode / 8-season dark-mode video tutorial catalog (`phalanxduel.com/learn/tutorials/`) with `requiredRuleIds` telemetry gates.
+- Aligned all five Phalanx Duel repositories (`game`, `site`, `game-swiftui`, `monitor`, `wiki`) to `v1.6.0`.
+
+## Earlier Milestone (v1.5.0, 2026-09-07)
 
 - Corrected combat semantics and versioned rules dispatch were aligned across engine, replay, API, and client projections.
 - The combat witness and proof UI shipped across previews, narration, event details, and the game-over screen.

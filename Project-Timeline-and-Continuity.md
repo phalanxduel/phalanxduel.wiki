@@ -10,7 +10,7 @@ Canonical sources:
 - [Site history page (`/history/`)](https://phalanxduel.com/history/)
 - [Site design journey (`/history/notebook/`)](https://phalanxduel.com/history/notebook/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-08-31
+Last verified: 2026-11-26
 
 ## Scope
 
@@ -41,7 +41,8 @@ This synthesis uses commit histories from all local projects under
 | 2026-04-20 to 2026-04-27 | `game`: v1.0.0 Stable release series. Global AGPLv3 rewrite, high-fidelity video tutorials, deterministic ID hardening, state rehydration, and Go/TS SDK formalization. | Milestone: Phalanx Duel v1.0.0 is officially released. The system is legally, technically, and operationally hardened for global competition. |
 | 2026-05-06 to 2026-05-08 | `game`: v1.2.0 and v1.3.0 semantic event, combat explanation, playability-gate, recovery, and documentation hardening. | The platform moves from stable runtime to explainable, consistently verified play. |
 | 2026-07-13 | `game`: v1.4.0 (`3f11ea8e`) corrected rules semantics, arithmetic provenance, independent combat verification, liveness/replay/knowledge assurance, MCTS, and presentation choreography. | Production now exposes not only deterministic outcomes but the scoped evidence and formulas behind them. Staging is retired in favor of immutable-image promotion and direct production verification. |
-| 2026-07-22 to 2026-08-31 | `game`: v1.5.0 maintenance and presentation line; local playthrough capture now records the narrated match through the visible game-over report. | The project’s historical and technical story is ready to be demonstrated end-to-end: notebook origin, executable rules, authoritative match, explainable terminal result, and verifiable artifacts. |
+| 2026-07-22 to 2026-09-07 | `game`: v1.5.0 maintenance, replay scrubber, tournament ops suite (`bin/phx-tournament-top`, `bin/phx-tournament-check`, `bin/phx-top`), SwiftBar pulse, and Full Stack Architecture blueprint. | The platform gains full local tournament operations, longitudinal observability, and replay recovery. |
+| 2026-11-25 to 2026-11-26 | `game`: v1.6.0 (`a19292cc`..`475a6aa6`) adversarial MCTS v2 (66% vs Heuristic, 90% Champion vs Soldier), `sp-mcts` ladder, 0px-shift playing-card-ratio arena, Broadcast Spectator layout, LAN HTTP play fix, `duel-cli` v1.6.0 (`-name`, `-join`, `bot-mcts`), and 33-episode / 8-season video tutorial harness with `requiredRuleIds` telemetry gates; `site`: `e2302e7` Interactive Groma C4 Architecture Map (`/library/architecture/`), 33-episode Tutorials hub, single-source `meta.version`, and fast CI Pages deploys; `game-swiftui`: `e8ec115` aligned to `v1.6.0`. | All five Phalanx Duel repositories are aligned on `v1.6.0` with live interactive architecture maps, verified dark-mode video tutorials, and cross-platform play. |
 
 ## Notebook -> Implementation Chain
 

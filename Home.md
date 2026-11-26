@@ -38,12 +38,12 @@ story; this wiki explains how the resulting system is built and operated.
 
 Follow the full continuity record: [[Project-Timeline-and-Continuity]].
 
-## Continuity Snapshot (2022-07-09 -> 2026-08-31)
+## Continuity Snapshot (2022-07-09 -> 2026-11-26)
 
 - The project began with Camp Tesomas notebook prototypes and friendly tabletop matches in July 2022.
 - A hand-written Ruby implementation proved the notebook concepts in code before the modern rebuild era.
-- The TypeScript platform now runs a production virtual tabletop with live play flows, spectator support, bot modes, and ladder groundwork.
-- Site and wiki layers now preserve historical continuity while documenting current rules, APIs, operations, and onboarding.
+- The TypeScript platform now runs a production virtual tabletop with live play flows, Broadcast Spectator mode, adversarial MCTS v2 bots, 4-category Elo/Glicko-2 ladders, LAN tournaments, Go `duel-cli`, native SwiftUI client, and MCP agentic gameplay.
+- Site and wiki layers preserve historical continuity alongside the live Interactive Groma C4 Architecture Map, Visual Library SPA, and 33-episode video tutorial catalog.
 
 Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
