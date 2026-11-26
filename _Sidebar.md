@@ -19,6 +19,8 @@
 
 ## Diagrams
 
+- [Interactive C4 Map](https://phalanxduel.com/library/architecture/)
+- [Visual Library SPA](https://phalanxduel.com/library/)
 - [[System-Context-Diagram]]
 - [[Container-Architecture-Diagram]]
 - [[State-Machine-Diagram]]
@@ -34,6 +36,7 @@
 ## Play
 
 - [[Play-Now]]
+- [Video Tutorials (33 Episodes)](https://phalanxduel.com/learn/tutorials/)
 - [[Playtest-Feedback-Guide]]
 
 ## Ecosystem

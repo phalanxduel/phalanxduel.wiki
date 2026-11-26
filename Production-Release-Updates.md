@@ -8,7 +8,7 @@ Canonical sources:
 - [Site repository (`phalanxduel/phalanxduel.github.io`)](https://github.com/phalanxduel/phalanxduel.github.io)
 - [Wiki repository (`phalanxduel/wiki`)](https://github.com/phalanxduel/wiki)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Operating Rule
 
@@ -19,6 +19,16 @@ Last verified: 2026-07-13
 - Source scope is mainline history representing production or direct-to-production work.
 
 ## Latest 3 Production Releases (Detailed)
+
+### 2026-11-25 - `v1.6.0`
+
+Release highlights:
+
+- Adversarial MCTS v2 bot (perspective-flipping UCB1 + 40-ply tactical rollouts; 66% win rate vs Heuristic, 90% Champion vs Soldier) and `sp-mcts` Global Ladder category
+- Arena polish: 0px-shift locked grid (`minmax(0, 1fr)`), portrait playing-card aspect ratio scaling across laptop/1080p/1440p/4K, inline `PASS`/`SKIP`, `AttackForecastBanner`, snappy Game Over transitions, Broadcast Spectator layout, and `RewatchGameFrame` layout fixes
+- LAN tournament HTTP play fix (gating Helmet `upgradeInsecureRequests` / `hsts` / `COOP` to TLS production/staging)
+- Go `duel-cli` v1.6.0 with `-name`, `-join`, and `bot-mcts` support
+- Interactive Groma C4 Architecture Map published at `phalanxduel.com/library/architecture/` and 33-episode / 8-season dark-mode video tutorial catalog with `requiredRuleIds` telemetry gates
 
 ### 2026-09-07 - `v1.5.0`
 
@@ -45,18 +55,13 @@ Production evidence:
 - [Successful production pipeline](https://github.com/phalanxduel/phalanxduel/actions/runs/29279793773)
 - Production health reported version `1.4.0` and commit `3f11ea8e8fad0f0a5c31cc8b25f762cf398a5b89`
 
-### 2026-05-08 - `v1.3.0`
-
-- Combat explanation fidelity and semantic cause tags
-- Formal playability gate for UI and engine changes
-- Recovery, workspace, documentation, and container-build hardening
-
 ## Mainline Since Latest Release
 
 No unreleased gameplay claim is listed here. Backlog-only bookkeeping after the release tag does not change the deployed artifact.
 
 ## Historical Rollup (Superseded Detailed Entries)
 
+- 2026-05-08: `v1.3.0` added combat explanation fidelity, semantic cause tags, formal playability gate, and container-build hardening.
 - 2026-05-06: `v1.2.0` added semantic event normalization, cause tags, atmospheric cinematic UI, and CI hardening.
 - 2026-02-21 to 2026-03-08: `v0.2.3` through `v0.3.0` established production
   deploy cadence and stabilized runtime boot/deploy behavior.

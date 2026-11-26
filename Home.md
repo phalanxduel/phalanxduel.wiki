@@ -8,9 +8,9 @@ Canonical sources:
 - [Canonical rules spec](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Player context site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-11-21
-Project status: v1.5.0 Stable (Production)
-Identity: Vector Command v1.5 (Explainable Combat)
+Last verified: 2026-11-26
+Project status: v1.6.0 Stable (Production)
+Identity: Vector Command v1.6 (Explainable Combat)
 
 ## What Is Phalanx: Duel?
 
@@ -49,13 +49,13 @@ Full timeline and traceability: [[Project-Timeline-and-Continuity]]
 
 ## Current Gameplay Snapshot
 
-- **Game v1.5.0 / rules spec v3.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4).
+- **Game v1.6.0 / rules spec v3.0** defaults are live (4 columns x 2 ranks, draw 12, hand limit 4, 0px-shift playing-card-ratio arena).
 - **Damage modes**: Classic resets surviving-card damage; Cumulative preserves it between attacks.
-- **Competitive**: Global Glicko-2 Matchmaking and Public Lobby system (Beta).
-- **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli`) and SDK support.
-- **Observability**: OpenTelemetry native instrumentation across Server and Go Client.
-- **Architecture Maps**: Interactive [Visual & Platform Library](https://phalanxduel.com/library/) (Players, Platform & Investor Overview, C4, ERD, Topology; source [`AUDIENCE_DIAGRAMS.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md)), curated Groma C4 architecture ([`groma/index.md`](https://github.com/phalanxduel/phalanxduel/blob/main/groma/index.md)), and Graphify knowledge graph ([`graphify-out/GRAPH_REPORT.md`](https://github.com/phalanxduel/phalanxduel/blob/main/graphify-out/GRAPH_REPORT.md)).
-- **Local Tournaments & Tutorials**: LAN tournament pre-flight & operator runbook (`pnpm tournament:ports`, [`TOURNAMENT_RUNBOOK.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ops/TOURNAMENT_RUNBOOK.md)) plus a 6-season / 22-episode automated tutorial series ([`scripts/tutorials/manifest.json`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/tutorials/manifest.json)) paired with `phalanxduel.com/learn/`.
+- **Competitive**: Global Elo & Glicko-2 Matchmaking and 4-category Ladder (`PvP`, `Easy`, `Medium`, `Expert MCTS`, Beta).
+- **Cross-Platform**: Official Go CLI client (`clients/go/duel-cli` via Homebrew / `go install` with `-name`, `-join`, and `bot-mcts`), native SwiftUI macOS client, and MCP agentic gameplay server.
+- **Observability**: OpenTelemetry native instrumentation across Server, Client, and Go CLI (OTel Collector -> Jaeger + OpenObserve).
+- **Architecture Maps**: Interactive [Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/), [Visual & Platform Library SPA](https://phalanxduel.com/library/) (Players, Platform & Investor Overview, ERD, Topology, Package DAG, API Directory; source [`AUDIENCE_DIAGRAMS.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md)), and Graphify knowledge graph ([`graphify-out/GRAPH_REPORT.md`](https://github.com/phalanxduel/phalanxduel/blob/main/graphify-out/GRAPH_REPORT.md)).
+- **Local Tournaments & Tutorials**: LAN tournament pre-flight & operator runbook (`pnpm tournament:ports`, [`TOURNAMENT_RUNBOOK.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ops/TOURNAMENT_RUNBOOK.md)) plus an 8-season / 33-episode automated video tutorial series ([Watch & Read Transcripts](https://phalanxduel.com/learn/tutorials/), manifest [`scripts/tutorials/manifest.json`](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/tutorials/manifest.json)).
 - **Explainability**: Engine-authored arithmetic witnesses drive previews, narration, events, replay, and post-match proof.
 - **Assurance**: Independent combat checks, liveness properties, replay equivalence, and observer-safe projections qualify correctness claims.
 - **Core win paths**: LP depletion, card depletion, forfeit, and pass-limit.
@@ -90,19 +90,19 @@ stateDiagram-v2
 ## Rules and Play Context (Website)
 
 - [Tactical Briefing](https://phalanxduel.com/learn/getting-started/)
-- [Briefing](https://phalanxduel.com/learn/getting-started/)
+- [Video Tutorials & Transcripts (33 Episodes)](https://phalanxduel.com/learn/tutorials/)
 - [Rules v3.0 Summary](https://phalanxduel.com/learn/rules/)
 - [Gameplay Assurance](https://phalanxduel.com/learn/gameplay-assurance/)
 - [Quick Reference](https://phalanxduel.com/quick-reference/)
-- [Suits and Strategy](https://phalanxduel.com/suits-strategy/)
+- [Suits and Strategy](https://phalanxduel.com/mastery/mastery/)
 - [Battle Calculator](https://phalanxduel.com/tools/battle-calculator/)
 - [Battle Calculator Tests](https://phalanxduel.com/battle-calculator-tests/)
 
 ## Website Implementation Context (Technical)
 
 - Homepage entry + section rendering: [`index.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/index.md), [`_data/homepage.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/homepage.yml)
-- Tutorial source: [`tutorial.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
-- Battle calculator source and tests: [`battle-calculator.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md), [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js), [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
+- Video tutorials hub & data: [`learn/tutorials.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/learn/tutorials.md), [`_data/tutorials.yml`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/_data/tutorials.yml)
+- Battle calculator source and tests: [`tools/battle-calculator.md`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tools/battle-calculator.md), [`assets/js/battle-resolver.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js), [`assets/js/battle-calculator.qunit.js`](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
 
 ## Choose Your Path
 

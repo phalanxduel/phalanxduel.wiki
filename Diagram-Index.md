@@ -7,11 +7,12 @@ Canonical sources:
 - [Server runtime entry](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 - [Match orchestration](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
 Audience: developers, reviewers, technical evaluators
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Player, Partner & Investor Overviews
 
-- [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) — Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop) and **Platform & Investor Overview** (multi-surface ecosystem, cryptographic anti-cheat moat, AI/MCP arena, horizontal scaling economics)
+- [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/) — Live drill-down C4 explorer covering systems, containers, and components
+- [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) — Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop), **Platform & Investor Overview**, Database ERD, System Topology, Package DAG, and Fastify API Directory
 - [Audience Diagrams Source (`AUDIENCE_DIAGRAMS.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md) — Canonical Mermaid source in the game repository
 
 ## Runtime and Rules
