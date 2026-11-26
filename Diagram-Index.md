@@ -21,31 +21,31 @@ flowchart TB
     Index["Diagram-Index (You are here)"]
 
     subgraph AutoGen["Auto-Generated Live Views (phalanxduel.com)"]
-        C4["Groma C4 Explorer — /library/architecture/"]
-        Lib["Interactive Docs Library — /library/"]
+        C4["Groma C4 Explorer - /library/architecture/"]
+        Lib["Interactive Docs Library - /library/"]
     end
 
     subgraph System["System & Architecture"]
-        Ctx["System-Context-Diagram — Users, Clients, Server, DB, OTel"]
-        Cont["Container-Architecture-Diagram — Processes, Docker, Ports"]
+        Ctx["System-Context-Diagram - Users, Clients, Server, DB, OTel"]
+        Cont["Container-Architecture-Diagram - Processes, Docker, Ports"]
     end
 
     subgraph Protocol["Gameplay, Protocol & Runtime"]
-        FSM["State-Machine-Diagram — Engine Phases (Rules v3.0)"]
-        Boot["Match-Bootstrap-Sequence-Diagram — Create / Join Handshake"]
-        Run["Runtime-Sequence-Diagram — WS & REST Action + Reconnect Loop"]
-        Life["Match-Lifecycle-Diagram — MatchActor, TTLs, Ledger"]
-        API["API-Surface-Diagram — HTTP Routes + /ws Messages"]
+        FSM["State-Machine-Diagram - Engine Phases (Rules v3.0)"]
+        Boot["Match-Bootstrap-Sequence-Diagram - Create / Join Handshake"]
+        Run["Runtime-Sequence-Diagram - WS & REST Action + Reconnect Loop"]
+        Life["Match-Lifecycle-Diagram - MatchActor, TTLs, Ledger"]
+        API["API-Surface-Diagram - HTTP Routes + /ws Messages"]
     end
 
     subgraph DataOps["Data & Observability"]
-        ERD["Database-ERD — Postgres Schema & Ledger"]
-        OTel["Telemetry-Pipeline-Diagram — OTel -> Jaeger & OpenObserve"]
+        ERD["Database-ERD - Postgres Schema & Ledger"]
+        OTel["Telemetry-Pipeline-Diagram - OTel -> Jaeger & OpenObserve"]
     end
 
     subgraph Process["Delivery & Governance"]
-        Intake["Intake-Lifecycle-Diagram — Triage Labels & Backlog"]
-        Contrib["Contribution-Workflow-Diagram — Gates, Main / PR Delivery"]
+        Intake["Intake-Lifecycle-Diagram - Triage Labels & Backlog"]
+        Contrib["Contribution-Workflow-Diagram - Gates, Main / PR Delivery"]
     end
 
     Index --> AutoGen
@@ -73,16 +73,16 @@ flowchart TB
 
 ## Player, Partner & Investor Overviews (Auto-Generated)
 
-- [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/) — Live drill-down C4 explorer covering systems, containers, and components
-- [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) — Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop), **Platform & Investor Overview**, Database ERD, System Topology, Package DAG, and Fastify API Directory
-- [Audience Diagrams Source (`AUDIENCE_DIAGRAMS.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md) — Canonical Mermaid source in the game repository
+- [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/) - Live drill-down C4 explorer covering systems, containers, and components
+- [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) - Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop), **Platform & Investor Overview**, Database ERD, System Topology, Package DAG, and Fastify API Directory
+- [Audience Diagrams Source (`AUDIENCE_DIAGRAMS.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md) - Canonical Mermaid source in the game repository
 
 ## Diagram Freshness & Version Matrix
 
 Every curated wiki diagram carries three machine-checked header fields:
-- `Applies to version:` — target release tag (must match `../game/package.json` on minor/major bumps)
-- `Last verified:` — ISO date (`YYYY-MM-DD`) when the diagram was audited against canonical source code
-- `Reconfirm by:` — ISO expiration/reconfirmation date (default **+90 days**, or immediately on a minor/major release)
+- `Applies to version:` - target release tag (must match `../game/package.json` on minor/major bumps)
+- `Last verified:` - ISO date (`YYYY-MM-DD`) when the diagram was audited against canonical source code
+- `Reconfirm by:` - ISO expiration/reconfirmation date (default **+90 days**, or immediately on a minor/major release)
 
 Run `./bin/check-diagram-freshness` in the wiki repo to audit version drift and upcoming/past reconfirmation dates.
 
