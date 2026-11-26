@@ -1,36 +1,39 @@
 # Telemetry Pipeline Diagram
 
-Evidence-based map of server observability export paths.
+Evidence-based map of Phalanx Duel's OpenTelemetry-native observability pipeline.
 
 Canonical sources:
 - [`server/src/instrument.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/instrument.ts)
-- [`otel-collector-console.yaml`](https://github.com/phalanxduel/phalanxduel/blob/main/otel-collector-console.yaml)
-- [`bin/maint/run-otel-console.sh`](https://github.com/phalanxduel/phalanxduel/blob/main/bin/maint/run-otel-console.sh)
+- [`client/src/instrument.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/client/src/instrument.ts)
+- [`docs/system/TECHNOLOGY_AND_OBSERVABILITY_CATALOG.md`](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/TECHNOLOGY_AND_OBSERVABILITY_CATALOG.md)
 Audience: maintainers, platform contributors
-Last verified: 2026-04-27
+Last verified: 2026-11-26
 
 ## Mermaid (Runtime Telemetry Paths)
 
 ```mermaid
 flowchart LR
-    App[Fastify Server]
-    OTelExporter[OTLP Trace and Metric Exporters]
-    Collector[Local OTel Collector]
-    DebugOut[Debug Exporter Stdout]
-    FileLog[logs/server.log file tail]
+    Client[Web Client RUM]
+    Server[Fastify + WS Server]
+    Admin[Admin Cockpit]
+    Collector[OTel Collector :4318 / :4317]
+    Jaeger[Jaeger Distributed Traces]
+    OpenObserve[OpenObserve Logs & Analytics]
 
-    App --> OTelExporter
-    OTelExporter --> Collector
-    FileLog --> Collector
-    Collector --> DebugOut
+    Client -->|OTLP/HTTP| Collector
+    Server -->|OTLP/HTTP| Collector
+    Admin -->|OTLP/HTTP| Collector
+    Collector --> Jaeger
+    Collector --> OpenObserve
 ```
 
 ## Notes
 
-- OTLP exporters are enabled when `OTEL_EXPORTER_OTLP_ENDPOINT` is present.
-- Local collector receives OTLP traces/metrics and tails `logs/server.log` for logs.
+- All active apps emit OTLP traces, metrics, and logs to the host collector (`http://127.0.0.1:4318` natively; `http://host.docker.internal:4318` from containers).
+- Legacy Sentry and LGTM (Grafana/Tempo/Loki) backends have been completely retired in favor of **otel-collector -> [OpenObserve, Jaeger]**.
 
 ## Related References
 
 - Troubleshooting runbook: [[Observability-and-Debugging]]
 - Runtime flow: [[Runtime-Sequence-Diagram]]
+- Interactive Library Topology: [phalanxduel.com/library/](https://phalanxduel.com/library/)

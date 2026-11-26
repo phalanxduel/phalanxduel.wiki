@@ -5,7 +5,7 @@ Task lifecycle used by maintainers for roadmap alignment and throughput.
 Canonical source:
 - [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 Audience: maintainers and contributors
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Mermaid (Issue Lifecycle)
 

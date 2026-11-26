@@ -10,7 +10,7 @@ Canonical sources:
 - [Rule evidence registry](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rule-evidence.json)
 
 Audience: players, contributors, integrators, evaluators
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Correctness Model
 

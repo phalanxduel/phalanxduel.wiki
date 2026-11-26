@@ -8,7 +8,7 @@ Canonical sources:
 - [CHANGELOG.md](https://github.com/phalanxduel/phalanxduel/blob/main/CHANGELOG.md)
 
 Audience: players, contributors, sponsors
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## 🏆 v1.4.0 Milestone (Live)
 

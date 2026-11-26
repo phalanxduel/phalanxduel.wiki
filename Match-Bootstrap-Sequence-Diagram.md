@@ -3,12 +3,12 @@
 Sequence from match creation to first live state broadcast.
 
 Canonical sources:
-- [`server/src/app.ts` WebSocket handlers](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
+- [`server/src/app.ts` REST & WebSocket handlers](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/app.ts)
 - [`server/src/match.ts` create/join/watch](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
 Audience: developers and protocol implementers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
-## Mermaid (Create Join Watch Bootstrap)
+## Mermaid (Discovery, Create, Join & Watch Bootstrap)
 
 ```mermaid
 sequenceDiagram
@@ -16,34 +16,38 @@ sequenceDiagram
     participant Host as Host Client
     participant Joiner as Join Client
     participant Spectator as Spectator Client
-    participant WS as WS Server
+    participant API as Fastify REST / WS Server
     participant MM as MatchManager
 
-    Host->>WS: createMatch
-    WS->>MM: createMatch
-    MM-->>WS: matchId playerId playerIndex
-    WS-->>Host: matchCreated
+    Host->>API: GET /api/defaults (schemaVersion & constraints)
+    API-->>Host: defaults + versions
+    Host->>API: WS createMatch (or POST /api/matches)
+    API->>MM: createMatch
+    MM-->>API: matchId playerId playerIndex
+    API-->>Host: matchCreated
 
-    Joiner->>WS: joinMatch
-    WS->>MM: joinMatch
+    Joiner->>API: GET /api/matches/lobby (optional discovery)
+    Joiner->>API: WS joinMatch (or POST /api/matches/:id/join)
+    API->>MM: joinMatch
     MM->>MM: initializeGame when both slots filled
-    MM-->>WS: playerId playerIndex
-    WS-->>Joiner: matchJoined
-    WS->>MM: broadcastMatchState
-    MM-->>Host: gameState
-    MM-->>Joiner: gameState
+    MM-->>API: playerId playerIndex
+    API-->>Joiner: matchJoined
+    API->>MM: broadcastMatchState
+    MM-->>Host: gameState (redacted)
+    MM-->>Joiner: gameState (redacted)
 
-    Spectator->>WS: watchMatch
-    WS->>MM: watchMatch
-    MM-->>WS: spectatorId
-    WS-->>Spectator: spectatorJoined
-    WS->>MM: broadcastMatchState
-    MM-->>Spectator: gameState redacted
+    Spectator->>API: WS watchMatch (?watch=matchId)
+    API->>MM: watchMatch
+    MM-->>API: spectatorId
+    API-->>Spectator: spectatorJoined
+    API->>MM: broadcastMatchState
+    MM-->>Spectator: gameState (both sides redacted)
 ```
 
 ## Notes
 
-- Bot matches initialize during `createMatch` and can broadcast state immediately after `matchCreated`.
+- External clients (`duel-cli`, SwiftUI, MCP) validate `schemaVersion` via `GET /api/defaults` before opening `/ws`.
+- Bot matches initialize during `createMatch` and broadcast state immediately after `matchCreated`.
 - Player views receive filtered opponent hidden zones; spectators receive both sides redacted.
 
 ## Related References

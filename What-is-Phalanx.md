@@ -9,7 +9,7 @@ Canonical sources:
 - [Rules v3.0 summary (site)](https://phalanxduel.com/learn/rules/)
 
 Audience: curious visitors, players, sponsors
-Last verified: 2026-08-31
+Last verified: 2026-11-26
 
 ## 🛡️ The Phalanx v1.5 Philosophy
 
@@ -30,14 +30,14 @@ game layered on top of the original idea. It is the latest testable expression
 of the same formation-first design. See [[Project-Timeline-and-Continuity]] for
 the dated artifact trail.
 
-## ⚔️ Key Features (v1.5.0)
+## ⚔️ Key Features (v1.6.0)
 
 - **Deterministic Core**: 0% RNG. Every match is reproducible and verifiable.
 - **Cross-Platform Play**: Battle via Web, Go CLI, or experimental Mobile clients.
 - **Competitive Ladder**: Global Glicko-2 ratings and public lobbies.
 - **Cascade Damage**: A unique tactical flow where damage breaches ranks and collapses formations.
 - **Integrated Tutorials**: High-fidelity video briefings (WebM) built directly into the game client.
-- **Observability**: Production-grade telemetry (OTel/LGTM) for every tactical engagement.
+- **Observability**: Native OpenTelemetry telemetry (`otel-collector -> [OpenObserve, Jaeger]`) for every tactical engagement.
 - **Proof of Damage**: Engine-authored arithmetic witnesses explain previews, narration, events, replay, and terminal outcomes.
 - **Assurance**: Independent reference checks and scoped evidence distinguish what is proved from what is observed.
 

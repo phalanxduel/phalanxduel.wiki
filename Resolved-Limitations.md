@@ -7,7 +7,7 @@ Canonical sources:
 - [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Status page (`phalanxduel.com/status/`)](https://phalanxduel.com/status/)
 Audience: players, contributors, sponsors, evaluators
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Validation Rule
 

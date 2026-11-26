@@ -6,7 +6,7 @@ Canonical sources:
 - [Roadmap backlog](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Deploy script (`deploy-fly.sh`)](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 Audience: sponsors, supporters, collaborators
-Last verified: 2026-08-31
+Last verified: 2026-11-26
 
 ## Why Support Matters Right Now
 

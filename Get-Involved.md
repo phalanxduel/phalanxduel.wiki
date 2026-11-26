@@ -7,7 +7,7 @@ Canonical sources:
 - [Backlog tasks](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Issue templates](https://github.com/phalanxduel/phalanxduel/tree/main/.github/ISSUE_TEMPLATE)
 Audience: players, contributors, supporters
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Player
 

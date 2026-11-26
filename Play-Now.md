@@ -8,7 +8,7 @@ Canonical sources:
 - [Tactical Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [Quick Reference (site)](https://phalanxduel.com/quick-reference/)
 Audience: players, playtesters, sponsors
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Quick Start (Hosted)
 

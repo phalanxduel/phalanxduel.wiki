@@ -8,20 +8,22 @@ Canonical sources:
 - [Collector config](https://github.com/phalanxduel/phalanxduel/blob/main/otel-collector-console.yaml)
 - [Server instrumentation](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/instrument.ts)
 Audience: developers and maintainers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Pipeline Diagram
 
 - [[Telemetry-Pipeline-Diagram]]
 
-## Local Observability Stack
+## Local Observability Stack (`otel-collector -> [OpenObserve, Jaeger]`)
+
+Native apps report OTLP to `http://127.0.0.1:4318` (containers use `http://host.docker.internal:4318`), routing distributed traces to **Jaeger** (`https://jaeger.localhost`) and longitudinal analytics/RUM to **OpenObserve** (`https://o2.localhost`).
+
+For quick standalone stdout inspection without backends:
 
 ```bash
 pnpm otel:console
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318 pnpm dev:server
 ```
-
-By default, this collector profile logs OTEL payloads to console output.
 
 Stop stack:
 

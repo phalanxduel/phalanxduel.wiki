@@ -5,8 +5,9 @@ Authoritative database model for the current server persistence layer.
 Canonical sources:
 - [`server/src/db/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/db/schema.ts)
 - [`server/src/ladder.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/ladder.ts)
+- [Interactive 21-Table Drizzle ERD (`phalanxduel.com/library/`)](https://phalanxduel.com/library/)
 Audience: developers, maintainers, data reviewers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Mermaid ERD (Postgres via Drizzle)
 
@@ -65,7 +66,8 @@ erDiagram
 
 - `users` to `matches` is role-based (`player_1_id`, `player_2_id`), nullable for guest sessions.
 - `matches` stores canonical game payloads as JSONB snapshots and logs.
-- `elo_snapshots` stores rolling ladder snapshots by category (`pvp`, `sp-random`, `sp-heuristic`).
+- `elo_snapshots` stores rolling ladder snapshots by category (`pvp`, `sp-random`, `sp-heuristic`, `sp-mcts`).
+- For the full auto-generated 21-table Drizzle schema (including `player_ratings`, `match_results`, `match_actions`, `seasons`, `achievements`, `cosmetic_products`, and audit logs), inspect the **[Interactive Architecture & Reference Library](https://phalanxduel.com/library/)**.
 
 ## Related References
 

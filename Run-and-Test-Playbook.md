@@ -11,7 +11,7 @@ Canonical sources:
 - [Briefing (site)](https://phalanxduel.com/learn/getting-started/)
 - [CONTRIBUTING.md](https://github.com/phalanxduel/phalanxduel/blob/main/CONTRIBUTING.md)
 Audience: contributors and playtest facilitators
-Last verified: 2026-04-27
+Last verified: 2026-11-26
 
 ## Daily Dev Loop
 

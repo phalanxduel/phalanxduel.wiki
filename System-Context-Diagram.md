@@ -7,7 +7,7 @@ Canonical sources:
 - [`server/src/match.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/match.ts)
 - [`server/src/db/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/db/schema.ts)
 Audience: developers, architects, technical evaluators
-Last verified: 2026-04-27
+Last verified: 2026-11-26
 
 ## Mermaid (C4-style Context)
 

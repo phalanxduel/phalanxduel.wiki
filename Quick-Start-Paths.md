@@ -7,7 +7,7 @@ Canonical sources:
 - [Game repository (`phalanxduel/phalanxduel`)](https://github.com/phalanxduel/phalanxduel)
 - [Site (`phalanxduel.com`)](https://phalanxduel.com)
 Audience: players, contributors, sponsors
-Last verified: 2026-03-10
+Last verified: 2026-11-26
 
 ## Player (10 Minutes)
 

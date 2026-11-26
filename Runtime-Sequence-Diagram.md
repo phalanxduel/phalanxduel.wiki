@@ -8,7 +8,7 @@ Canonical sources:
 - [`engine/src/turns.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/turns.ts)
 - [`shared/src/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 Audience: developers and protocol reviewers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Mermaid (Server-Authoritative Action Loop)
 

@@ -11,7 +11,7 @@ Canonical sources:
 - [Official site tutorial source (`tutorial.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/tutorial.md)
 - [Battle calculator source (`battle-calculator.md`)](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/battle-calculator.md)
 Audience: contributors, integrators, technical evaluators
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## 1. Recent Update Snapshot (2026-07-13)
 

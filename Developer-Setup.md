@@ -5,7 +5,7 @@ Reliable first local setup for contributors.
 Canonical source:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 Audience: developers
-Last verified: 2026-04-27
+Last verified: 2026-11-26
 
 ## Prerequisites
 

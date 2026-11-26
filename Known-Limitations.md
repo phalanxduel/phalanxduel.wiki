@@ -8,7 +8,7 @@ Canonical sources:
 - [Schema contract (`shared/src/schema.ts`)](https://github.com/phalanxduel/phalanxduel/blob/main/shared/src/schema.ts)
 
 Audience: players, playtesters, developers, sponsors
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## 🛡️ Transition to Stability
 

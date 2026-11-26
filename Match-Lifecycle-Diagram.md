@@ -7,7 +7,7 @@ Canonical sources:
 - [`server/src/db/match-repo.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/db/match-repo.ts)
 - [`server/src/db/schema.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/db/schema.ts)
 Audience: developers, maintainers, reviewers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Mermaid (In-Memory Lifecycle + Persistence)
 

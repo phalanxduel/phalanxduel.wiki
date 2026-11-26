@@ -5,7 +5,7 @@ Mermaid state diagram for the canonical Phalanx: Duel phase machine.
 Canonical source:
 - [`../game/engine/src/state-machine.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/engine/src/state-machine.ts)
 Audience: developers, reviewers, integrators
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Mermaid (Canonical Phase Graph)
 

@@ -7,7 +7,7 @@ Canonical sources:
 - [README.md](https://github.com/phalanxduel/phalanxduel/blob/main/README.md)
 - [PULL_REQUEST_TEMPLATE.md](https://github.com/phalanxduel/phalanxduel/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 Audience: contributors and maintainers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Start With Workflow
 

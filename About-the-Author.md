@@ -7,7 +7,7 @@ Reference sources:
 - [just3ws.github.io/contact](https://www.just3ws.com/contact/)
 - [just3ws.github.io profile data](https://github.com/just3ws/just3ws.github.io/blob/main/_data/resume/profile.yml)
 Audience: community, sponsors, contributors
-Last verified: 2026-08-31
+Last verified: 2026-11-26
 
 ## Mike Hall
 

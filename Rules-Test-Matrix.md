@@ -11,7 +11,7 @@ Canonical sources:
 - [Site battle resolver](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-resolver.js)
 - [Site calculator QUnit suite](https://github.com/phalanxduel/phalanxduel.github.io/blob/main/assets/js/battle-calculator.qunit.js)
 Audience: developers and reviewers
-Last verified: 2026-03-09
+Last verified: 2026-11-26
 
 ## Required Rule Change Procedure
 

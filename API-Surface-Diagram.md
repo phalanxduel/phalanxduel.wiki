@@ -10,7 +10,7 @@ Canonical sources:
 - [`server/src/routes/matches.ts`](https://github.com/phalanxduel/phalanxduel/blob/main/server/src/routes/matches.ts)
 
 Audience: integrators, contributors, maintainers
-Last verified: 2026-04-27
+Last verified: 2026-11-26
 
 ## Mermaid (Route and Transport Map)
 

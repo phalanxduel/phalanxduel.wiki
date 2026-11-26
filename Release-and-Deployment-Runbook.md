@@ -7,7 +7,7 @@ Canonical sources:
 - [Production Fly config](https://github.com/phalanxduel/phalanxduel/blob/main/fly.production.toml)
 - [Deployment checklist](https://github.com/phalanxduel/phalanxduel/blob/main/docs/ops/deployment-checklist.md)
 Audience: maintainers
-Last verified: 2026-07-13
+Last verified: 2026-11-26
 
 ## Pre-Release Checklist
 
