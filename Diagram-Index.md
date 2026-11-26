@@ -12,6 +12,65 @@ Applies to version: v1.6.0
 Last verified: 2026-11-26
 Reconfirm by: 2027-02-24
 
+## Meta-Diagram (Map of Diagrams)
+
+How the curated wiki diagrams and live auto-generated architecture views connect from high-level context down to runtime execution, persistence, observability, and delivery:
+
+```mermaid
+flowchart TB
+    Index["Diagram-Index (You are here)"]
+
+    subgraph AutoGen["Auto-Generated Live Views (phalanxduel.com)"]
+        C4["Groma C4 Explorer — /library/architecture/"]
+        Lib["Interactive Docs Library — /library/"]
+    end
+
+    subgraph System["System & Architecture"]
+        Ctx["System-Context-Diagram — Users, Clients, Server, DB, OTel"]
+        Cont["Container-Architecture-Diagram — Processes, Docker, Ports"]
+    end
+
+    subgraph Protocol["Gameplay, Protocol & Runtime"]
+        FSM["State-Machine-Diagram — Engine Phases (Rules v3.0)"]
+        Boot["Match-Bootstrap-Sequence-Diagram — Create / Join Handshake"]
+        Run["Runtime-Sequence-Diagram — WS & REST Action + Reconnect Loop"]
+        Life["Match-Lifecycle-Diagram — MatchActor, TTLs, Ledger"]
+        API["API-Surface-Diagram — HTTP Routes + /ws Messages"]
+    end
+
+    subgraph DataOps["Data & Observability"]
+        ERD["Database-ERD — Postgres Schema & Ledger"]
+        OTel["Telemetry-Pipeline-Diagram — OTel -> Jaeger & OpenObserve"]
+    end
+
+    subgraph Process["Delivery & Governance"]
+        Intake["Intake-Lifecycle-Diagram — Triage Labels & Backlog"]
+        Contrib["Contribution-Workflow-Diagram — Gates, Main / PR Delivery"]
+    end
+
+    Index --> AutoGen
+    Index --> Ctx
+    Index --> Intake
+
+    Ctx --> Cont
+    Ctx -.-> C4
+    Cont --> API
+    Cont --> OTel
+    Cont --> ERD
+
+    API --> Boot
+    API --> Run
+    Boot --> Life
+    Run --> FSM
+    Run --> Life
+    Life --> ERD
+    Run --> OTel
+    ERD -.-> Lib
+    API -.-> Lib
+
+    Intake --> Contrib
+```
+
 ## Player, Partner & Investor Overviews (Auto-Generated)
 
 - [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/) — Live drill-down C4 explorer covering systems, containers, and components
