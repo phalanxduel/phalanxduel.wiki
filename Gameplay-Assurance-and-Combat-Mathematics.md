@@ -9,6 +9,7 @@ Canonical sources:
 - [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Rule evidence registry](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rule-evidence.json)
 - [Formal TLA+ Specification (`PhalanxDuelV3.tla`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/formal/PhalanxDuelV3.tla)
+- [Unbounded Z3 SMT-LIB2 Proofs (`phalanx_duel_proofs.smt2`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/formal/phalanx_duel_proofs.smt2)
 - [Typst Formal Mathematical Specification (`formal-specification.typ`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/print/formal-specification.typ)
 
 Audience: players, contributors, integrators, evaluators
@@ -52,11 +53,13 @@ This is bounded model checking plus a composition argument. It does not prove ba
 ```bash
 rtk pnpm rules:check
 rtk pnpm verify:formal
+rtk pnpm verify:proofs
 rtk pnpm docs:proof:demo
 rtk pnpm qa:replay:verify
 rtk pnpm qa:playthrough:verify
 ```
 
+- `pnpm verify:proofs` (`scripts/ci/verify-smt-proofs.mjs`) runs the Z3 SMT theorem prover on `docs/formal/phalanx_duel_proofs.smt2`, proving 8/8 unbounded theorems over all integers (Shield-Zeroes-Weapon, v3.0 Burst-Dominance, Exact Non-Commutativity Identity, Strict Non-Commutativity iff `0 < d < 2c`, Damage Conservation, Ace Invulnerability Conservation, Liveness Bounded Termination `<= 200`, and Fog-of-War Non-Interference).
 - `pnpm verify:formal` (`scripts/ci/verify-formal-properties.ts`) exhaustively verifies deck values, all 25 face-card eligibility pairs, Ace duality, the exact non-commutativity identity $(S_\delta \circ W)(x) - (W \circ S_\delta)(x) = \min(\delta, \max(0, 2x - \delta))$ across 861 boundary pairs, all 4 quickstart worked examples, liveness policy (`3 / 50 / 200`), and FSM deadlock freedom.
 - `pnpm docs:proof:demo` (`scripts/docs/format-combat-proof.ts`) renders authoritative `CalculationProvenance` witnesses as Unicode, LaTeX, or Typst algebraic derivations.
 
