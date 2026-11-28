@@ -8,9 +8,11 @@ Canonical sources:
 - [Combat Reference Proof Boundary](https://github.com/phalanxduel/phalanxduel/blob/main/docs/quality/combat-reference-proof.md)
 - [Canonical rules](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rules.md)
 - [Rule evidence registry](https://github.com/phalanxduel/phalanxduel/blob/main/docs/gameplay/rule-evidence.json)
+- [Formal TLA+ Specification (`PhalanxDuelV3.tla`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/formal/PhalanxDuelV3.tla)
+- [Typst Formal Mathematical Specification (`formal-specification.typ`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/print/formal-specification.typ)
 
 Audience: players, contributors, integrators, evaluators
-Last verified: 2026-11-26
+Last verified: 2026-11-27
 
 ## Correctness Model
 
@@ -49,8 +51,13 @@ This is bounded model checking plus a composition argument. It does not prove ba
 
 ```bash
 rtk pnpm rules:check
+rtk pnpm verify:formal
+rtk pnpm docs:proof:demo
 rtk pnpm qa:replay:verify
 rtk pnpm qa:playthrough:verify
 ```
+
+- `pnpm verify:formal` (`scripts/ci/verify-formal-properties.ts`) exhaustively verifies deck values, all 25 face-card eligibility pairs, Ace duality, the exact non-commutativity identity $(S_\delta \circ W)(x) - (W \circ S_\delta)(x) = \min(\delta, \max(0, 2x - \delta))$ across 861 boundary pairs, all 4 quickstart worked examples, liveness policy (`3 / 50 / 200`), and FSM deadlock freedom.
+- `pnpm docs:proof:demo` (`scripts/docs/format-combat-proof.ts`) renders authoritative `CalculationProvenance` witnesses as Unicode, LaTeX, or Typst algebraic derivations.
 
 See also: [[Rules-Test-Matrix]], [[Technical-Tutorial]], [[Production-Release-Updates]].

@@ -9,8 +9,8 @@ Canonical sources:
 
 Audience: developers, reviewers, technical evaluators
 Applies to version: v1.6.0
-Last verified: 2026-11-26
-Reconfirm by: 2027-02-24
+Last verified: 2026-11-27
+Reconfirm by: 2027-02-25
 
 ## Meta-Diagram (Map of Diagrams)
 
@@ -76,6 +76,8 @@ flowchart TB
 - [Interactive Groma C4 Architecture Map](https://phalanxduel.com/library/architecture/) - Live drill-down C4 explorer covering systems, containers, and components
 - [Interactive Documentation & Visual Library](https://phalanxduel.com/library/) - Live SPA featuring **For Players** (match lifecycle, combat cascade, ways to play, competitive loop), **Platform & Investor Overview**, Database ERD, System Topology, Package DAG, and Fastify API Directory
 - [Audience Diagrams Source (`AUDIENCE_DIAGRAMS.md`)](https://github.com/phalanxduel/phalanxduel/blob/main/docs/system/AUDIENCE_DIAGRAMS.md) - Canonical Mermaid source in the game repository
+- [Single-Source D2 & Live-Engine Graphviz SVGs (`docs/diagrams/`)](https://github.com/phalanxduel/phalanxduel/tree/main/docs/diagrams) - Build-time SVGs for Turn Lifecycle + Cascade, Authority Ledger + Fog of War, Truth Gate + OpenTelemetry, and live `STATE_MACHINE` DOT (`pnpm docs:diagrams`, `pnpm docs:fsm`)
+- [Typst Formal Spec & Tabletop Print Kit (`docs/print/`)](https://github.com/phalanxduel/phalanxduel/tree/main/docs/print) - Single-source PDFs for the Formal Mathematical Specification, 2-Page Tabletop Quickstart, and Poker-Sized Suit Reference Cards (`pnpm docs:pdf`), plus Marp SCMC slides (`pnpm docs:slides`)
 
 ## Diagram Freshness & Version Matrix
 
