@@ -5,9 +5,9 @@ Background context on project stewardship and communication style.
 Reference sources:
 - [just3ws.github.io/about](https://www.just3ws.com/about/)
 - [just3ws.github.io/contact](https://www.just3ws.com/contact/)
-- [just3ws.github.io profile data](https://github.com/just3ws/just3ws.github.io/blob/main/_data/resume/profile.yml)
+- [just3ws.github.io profile data](https://github.com/just3ws/just3ws.github.io/blob/master/_data/resume/profile.yml)
 Audience: community, sponsors, contributors
-Last verified: 2026-11-26
+Last verified: 2026-12-14
 
 ## Mike Hall
 
@@ -37,5 +37,5 @@ Phalanx: Duel is being developed with an emphasis on:
 - Contact: [just3ws.com/contact](https://www.just3ws.com/contact/)
 - GitHub: [github.com/just3ws](https://github.com/just3ws)
 - LinkedIn: [linkedin.com/in/just3ws](https://www.linkedin.com/in/just3ws/)
-- Principal resume: [mike-hall-principal-software-engineer](https://www.just3ws.com/resumes/mike-hall-principal-software-engineer/)
+- Resume: [just3ws.com/resume](https://www.just3ws.com/resume/)
 - Advisory engagements: [just3ws.com/engagements](https://www.just3ws.com/engagements/)

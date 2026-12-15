@@ -6,7 +6,7 @@ Canonical sources:
 - [Roadmap backlog](https://github.com/phalanxduel/phalanxduel/tree/main/backlog/tasks)
 - [Deploy script (`deploy-fly.sh`)](https://github.com/phalanxduel/phalanxduel/blob/main/scripts/release/deploy-fly.sh)
 Audience: sponsors, supporters, collaborators
-Last verified: 2026-11-26
+Last verified: 2026-12-14
 
 ## Why Support Matters Right Now
 
@@ -50,7 +50,7 @@ project's ability to:
 
 Mike Hall is available for Principal and Staff engineering work in legacy
 modernization, distributed systems, platform resilience, OpenTelemetry, and
-AI/MCP tooling. See the [Principal resume](https://www.just3ws.com/resumes/mike-hall-principal-software-engineer/)
+AI/MCP tooling. See the [resume](https://www.just3ws.com/resume/)
 or [advisory engagements](https://www.just3ws.com/engagements/).
 
 ## Also See
